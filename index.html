@@ -37,6 +37,7 @@
   <!-- Tailwind CSS & FontAwesome -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://js.paystack.co/v2/inline.js"></script>
 
   <script>
     tailwind.config = {
@@ -1972,24 +1973,13 @@
 
             <!-- Action Buttons -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 max-w-md">
-              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20ready%20to%20order%20genuine%20OEM%20spark%20plugs%20for%20my%20vehicle." onclick="event.preventDefault(); openSalesChat();" aria-haspopup="dialog" aria-controls="salesRepChat" class="bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-8 py-4 rounded-xl text-center flex items-center justify-center gap-2.5">
-                <span>GET PRICE ON WHATSAPP</span>
+              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20need%20fitment%20or%20customer%20support%20for%20genuine%20OEM%20spark%20plugs." target="_blank" rel="noopener noreferrer" class="bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-8 py-4 rounded-xl text-center flex items-center justify-center gap-2.5">
+                <span>CONTACT SUPPORT</span>
               </a>
 
               <a href="#wholesale" class="pill-white-3d text-xs font-extrabold uppercase tracking-widest px-8 py-4 rounded-full text-center flex items-center justify-center gap-2">
                 <span>EXPLORE WHOLESALE</span>
               </a>
-            </div>
-
-            <!-- Direct Brand Shortcuts (Bold Sub-Heading + Uniform 2x2 Grid) -->
-            <div class="mt-12 max-w-md w-full">
-              <span class="hero-brand-stock-heading">DIRECT BRAND STOCK:</span>
-              <div class="hero-brand-stock-grid">
-                <a href="#toyota" data-brand-filter="toyota" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('toyota');" class="rounded-full pill-white-3d text-[11px] font-bold">Toyota (Denso)</a>
-                <a href="#honda" data-brand-filter="honda" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('honda');" class="rounded-full pill-white-3d text-[11px] font-bold">Honda (NGK)</a>
-                <a href="#hyundai" data-brand-filter="hyundai" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('hyundai');" class="rounded-full pill-white-3d text-[11px] font-bold">Hyundai (Mobis)</a>
-                <a href="#kia" data-brand-filter="kia" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('kia');" class="rounded-full pill-white-3d text-[11px] font-bold">Kia (Mobis)</a>
-              </div>
             </div>
 
           </div>
@@ -2011,7 +2001,7 @@
             </h2>
           </div>
           <p class="text-xs sm:text-sm text-silverMuted max-w-md font-normal leading-relaxed">
-            Tap any plug card to inspect full OEM specs, confirm fitment via Chassis / VIN, and order on WhatsApp.
+            Shop genuine Denso, NGK, and Hyundai/Kia Mobis iridium spark plugs in Ghana with transparent Cedi pricing, instant Chassis / VIN fitment verification, and secure online checkout.
           </p>
         </div>
 
@@ -2039,7 +2029,7 @@
 
         <div class="mt-6 sm:mt-8 flex justify-center">
           <a href="#catalogue" class="pill-white-3d text-xs font-extrabold uppercase tracking-wider px-6 py-3 inline-flex items-center gap-2">
-            <span>View All 20 OEM Spark Plugs</span>
+            <span>View All OEM Spark Plugs</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -2169,6 +2159,21 @@
       </div>
 
       <div id="plugDetailBody" class="space-y-8"></div>
+    </section>
+
+    <!-- ================= DISCRETE PAGE: DEDICATED LUXURY CHECKOUT ================= -->
+    <section id="checkout" data-page="checkout" class="page-view py-24 sm:py-32 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto" hidden>
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <button type="button" id="checkoutBackBtn" onclick="backToSpecsFromCheckout()" class="pill-white-3d text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 inline-flex items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+          <span aria-hidden="true">&larr;</span>
+          <span>Back to Part Specs</span>
+        </button>
+        <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-silverMuted px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10">
+          Step 2 of 2 &bull; Express Checkout
+        </span>
+      </div>
+
+      <div id="checkoutPageBody" class="space-y-6"></div>
     </section>
 
     <!-- ================= DISCRETE PAGE: CHASSIS FITMENT FINDER ================= -->
@@ -2837,6 +2842,70 @@
       </div>
     </section>
 
+    <!-- ================= DEDICATED PRIVACY & DATA PROTECTION POLICY VIEW ================= -->
+    <section id="privacy-policy" data-page="privacy-policy" class="page-view py-24 sm:py-32 px-4 sm:px-6 lg:px-8 bg-[#050505]" hidden>
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-6">
+          <a href="#home" class="pill-white-3d text-[11px] font-extrabold uppercase tracking-wider px-4 py-2 inline-flex items-center gap-2">
+            <span aria-hidden="true">&larr;</span>
+            <span>Back to Storefront</span>
+          </a>
+        </div>
+
+        <div class="mb-10 scroll-reveal" data-reveal="headline">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="accent-indicator"></span>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">mrkash.net &bull; Customer Trust</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold uppercase text-white tracking-tight mb-3">
+            Privacy &amp; Data Protection Policy
+          </h1>
+          <p class="text-xs sm:text-sm text-silverMuted leading-relaxed max-w-2xl">
+            At <strong class="text-white">MrKash.net (Kash Option Automotive Parts)</strong>, we treat your personal contact information, delivery location, and vehicle identification records with strict confidentiality.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs">
+          <div class="liquid-glass p-6 sm:p-7 rounded-2xl border border-white/10">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">01 &bull; Purpose Limitation</span>
+            <h2 class="text-base font-extrabold uppercase text-white mb-2.5">Information We Collect &amp; Why</h2>
+            <p class="text-silverMuted leading-relaxed">
+              Your full name, phone/WhatsApp number, delivery address, and vehicle fitment details (Make, Model, Year, Engine Capacity, and optional 17-character Chassis / VIN) are collected solely to verify exact OEM part compatibility, process your order, and coordinate delivery across Ghana.
+            </p>
+          </div>
+
+          <div class="liquid-glass p-6 sm:p-7 rounded-2xl border border-white/10">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">02 &bull; Strict Confidentiality</span>
+            <h2 class="text-base font-extrabold uppercase text-white mb-2.5">Zero Data Selling or Renting</h2>
+            <p class="text-silverMuted leading-relaxed">
+              MrKash.net (Kash Option Automotive Parts) never sells, rents, trades, or shares personal or vehicle data with third-party marketers, data brokers, or unrelated external entities.
+            </p>
+          </div>
+
+          <div class="liquid-glass p-6 sm:p-7 rounded-2xl border border-white/10">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">03 &bull; PCI-DSS Encrypted Checkout</span>
+            <h2 class="text-base font-extrabold uppercase text-white mb-2.5">Secure Payment Processing</h2>
+            <p class="text-silverMuted leading-relaxed">
+              All online Card, Mobile Money (MTN, Telecel, AirtelTigo), and Apple Pay transactions are encrypted and processed directly by <strong class="text-white">Paystack</strong> (PCI-DSS Level 1 compliant). No card PINs, CVVs, or mobile wallet credentials are ever stored on site servers.
+            </p>
+          </div>
+
+          <div class="liquid-glass p-6 sm:p-7 rounded-2xl border border-white/10">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">04 &bull; Your Rights</span>
+            <h2 class="text-base font-extrabold uppercase text-white mb-2.5">Customer Control &amp; Support</h2>
+            <p class="text-silverMuted leading-relaxed mb-4">
+              You remain in full control of your information. Contact our support desk anytime to update, correct, or request deletion of your order contact details.
+            </p>
+            <div class="flex flex-wrap gap-3 text-[11px] font-bold">
+              <a href="tel:0240118846" class="text-white hover:text-porscheRed transition-colors">Call: 024 011 8846</a>
+              <span class="text-white/25">&bull;</span>
+              <a href="mailto:info@mrkash.net" class="text-white hover:text-porscheRed transition-colors">Email: info@mrkash.net</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ================= COMPREHENSIVE LUXURY FOOTER (GLOBAL ACROSS ALL ACTIVE PAGES) ================= -->
@@ -2905,10 +2974,31 @@
 
       </div>
 
+      <!-- Privacy & Data Protection Summary -->
+      <div class="scroll-reveal mb-8 rounded-2xl border border-white/10 bg-[#0A0A0E] p-5 sm:p-6" data-reveal="fade-up" data-reveal-delay="50">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2">
+            <i class="fas fa-shield-halved text-porscheRed text-xs" aria-hidden="true"></i>
+            <h4 class="text-xs font-extrabold uppercase tracking-widest text-white">Privacy &amp; Data Protection</h4>
+          </div>
+          <a href="#privacy-policy" class="text-[11px] font-bold uppercase tracking-wider text-porscheRed hover:text-white transition-colors inline-flex items-center gap-1.5">
+            <span>Read Full Privacy Policy</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-[11px] text-silverMuted leading-relaxed">
+          <p><strong class="text-white">Information We Collect:</strong> Name, phone/WhatsApp, delivery address, and vehicle fitment details (Make, Model, Year, Engine, optional VIN) are used solely to verify OEM compatibility and dispatch orders in Ghana.</p>
+          <p><strong class="text-white">Zero Data Selling:</strong> MrKash.net (Kash Option Automotive Parts) never sells, rents, trades, or shares customer or vehicle data with third-party marketers.</p>
+          <p><strong class="text-white">Secure Payments:</strong> All Card, Mobile Money, and Apple Pay checkouts are encrypted and processed directly by Paystack (PCI-DSS compliant); no PINs or card details touch our servers.</p>
+          <p><strong class="text-white">Customer Control:</strong> Contact <a href="tel:0240118846" class="text-white hover:underline">024 011 8846</a> or <a href="mailto:info@mrkash.net" class="text-white hover:underline">info@mrkash.net</a> anytime to update or delete your order contact details.</p>
+        </div>
+      </div>
+
       <!-- Legal & Copyright -->
       <div class="scroll-reveal pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-silverMuted/60" data-reveal="fade-up" data-reveal-delay="100">
         <p>&copy; 2026 KASH OPTION AUTOMOTIVE PARTS &bull; GHANA. All rights reserved. The Right Spark Plug. The Right Fit. Zero Guesswork.</p>
-        <div class="flex gap-6">
+        <div class="flex flex-wrap justify-center gap-6">
+          <a href="#privacy-policy" class="hover:text-white transition-colors">Privacy &amp; Data Protection</a>
           <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20please%20share%20your%20ordering%20and%20returns%20terms." target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Ordering &amp; Returns Policy</a>
           <a href="#faqs" class="hover:text-white transition-colors">Support FAQs</a>
         </div>
@@ -2984,6 +3074,8 @@
 
   <!-- ================= JAVASCRIPT: ROUTING, LIVE SEARCH, FITMENT, OVERLAY & SCROLL REVEAL ================= -->
   <script>
+    const PAYSTACK_PUBLIC_KEY = "pk_test_c8b15127d2c4110eccc9c4ecde760ccec1fc36b4";
+
     /* ================= GLOBAL FAST-SCROLL REVEAL & COMPOSITOR ENGINE ================= */
     const revealConfig = {
       once: true,
@@ -5858,7 +5950,10 @@
       'faq': 'faqs',
       'contact': 'contact',
       'contact-view': 'contact',
+      'privacy-policy': 'privacy-policy',
+      'privacy': 'privacy-policy',
       'product-detail': 'product-detail',
+      'checkout': 'checkout',
       // Brand shortcuts routing to catalogue with brand preselected:
       'toyota': 'catalogue',
       'honda': 'catalogue',
@@ -5873,13 +5968,15 @@
       home: "KASH OPTION | Genuine OEM Spark Plugs in Ghana • Toyota, Honda, Hyundai & Kia",
       catalogue: "OEM Spark Plug Catalogue | KASH OPTION Ghana",
       'product-detail': "OEM Spark Plug Fitment | KASH OPTION Ghana",
+      'checkout': "Secure Checkout | KASH OPTION Ghana",
       fitment: "Chassis Fitment Verification | KASH OPTION Ghana",
       wholesale: "Wholesale Trade Portal | KASH OPTION Ghana",
       trust: "Why KASH OPTION | Authenticity & Direct Sourcing",
       'how-to-order': "How to Order Spark Plugs | KASH OPTION Ghana",
       knowledge: "Technical Knowledge Centre | KASH OPTION Ghana",
       faqs: "Frequently Asked Questions | KASH OPTION Ghana",
-      contact: "Contact & Customer Desk | KASH OPTION Ghana"
+      contact: "Contact & Customer Desk | KASH OPTION Ghana",
+      'privacy-policy': "Privacy & Data Protection Policy | KASH OPTION Ghana"
     };
 
     let currentActivePage = null;
@@ -5890,6 +5987,7 @@
       const normalizedKey = String(pageKey || '').toLowerCase();
       let validPage = routeMap[normalizedKey] || 'home';
       let matchedProduct = null;
+      let matchedCheckoutProduct = null;
       if (normalizedKey.startsWith('product-') && typeof plugDetailCatalog !== 'undefined') {
         const candidateId = normalizedKey.replace(/^product-/, '');
         matchedProduct = plugDetailCatalog.find(p => p.id.toLowerCase() === candidateId) || null;
@@ -5898,6 +5996,14 @@
           activeProductPlugId = matchedProduct.id;
           renderPlugDetailContent(matchedProduct);
         }
+      } else if (normalizedKey.startsWith('checkout-') && typeof plugDetailCatalog !== 'undefined') {
+        const candidateId = normalizedKey.replace(/^checkout-/, '');
+        matchedCheckoutProduct = plugDetailCatalog.find(p => p.id.toLowerCase() === candidateId) || null;
+        if (matchedCheckoutProduct) {
+          validPage = 'checkout';
+          activeProductPlugId = matchedCheckoutProduct.id;
+          renderCheckoutPageContent(matchedCheckoutProduct);
+        }
       }
       if (validPage === 'product-detail' && !matchedProduct && typeof plugDetailCatalog !== 'undefined') {
         const fallbackPlug = plugDetailCatalog.find(p => p.id === activeProductPlugId) || plugDetailCatalog[0];
@@ -5905,6 +6011,14 @@
         if (fallbackPlug && bodyEl && bodyEl.children.length === 0) {
           activeProductPlugId = fallbackPlug.id;
           renderPlugDetailContent(fallbackPlug);
+        }
+      }
+      if (validPage === 'checkout' && !matchedCheckoutProduct && typeof plugDetailCatalog !== 'undefined') {
+        const fallbackPlug = plugDetailCatalog.find(p => p.id === activeProductPlugId) || plugDetailCatalog[0];
+        const checkoutEl = document.getElementById('checkoutPageBody');
+        if (fallbackPlug && checkoutEl && checkoutEl.children.length === 0) {
+          activeProductPlugId = fallbackPlug.id;
+          renderCheckoutPageContent(fallbackPlug);
         }
       }
       const isSamePage = currentActivePage === validPage;
@@ -5948,6 +6062,11 @@
         document.title = fallbackPlug
           ? `${fallbackPlug.partCode} Genuine ${fallbackPlug.brand} OEM Spark Plug (${fallbackPlug.priceLabel}) | KASH OPTION Ghana`
           : pageTitles['product-detail'];
+      } else if (validPage === 'checkout') {
+        const checkoutPlug = matchedCheckoutProduct || (typeof plugDetailCatalog !== 'undefined' && plugDetailCatalog.find(p => p.id === activeProductPlugId));
+        document.title = checkoutPlug
+          ? `Checkout: ${checkoutPlug.partCode} (${checkoutPlug.priceLabel}) | KASH OPTION Ghana`
+          : pageTitles.checkout;
       } else {
         document.title = pageTitles[validPage] || pageTitles.home;
       }
@@ -5955,7 +6074,7 @@
       // Reset cleanly to top on route swaps
       window.scrollTo({
         top: 0,
-        behavior: isSamePage && !brandFilter && !matchedProduct ? 'smooth' : 'instant'
+        behavior: isSamePage && !brandFilter && !matchedProduct && !matchedCheckoutProduct ? 'smooth' : 'instant'
       });
       updateSalesRepVisibility();
 
@@ -5963,8 +6082,14 @@
       if (updateHistory) {
         const hash = validPage === 'home'
           ? '#home'
-          : (validPage === 'product-detail' ? `#product-${activeProductPlugId}` : '#' + (brandFilter || pageKey));
-        history.pushState({ page: validPage, brand: brandFilter || null, plugId: validPage === 'product-detail' ? activeProductPlugId : null }, '', hash);
+          : (validPage === 'product-detail'
+            ? `#product-${activeProductPlugId}`
+            : (validPage === 'checkout' ? `#checkout-${activeProductPlugId}` : '#' + (brandFilter || pageKey)));
+        history.pushState({
+          page: validPage,
+          brand: brandFilter || null,
+          plugId: (validPage === 'product-detail' || validPage === 'checkout') ? activeProductPlugId : null
+        }, '', hash);
       }
 
       // Ensure menu overlay is closed cleanly
@@ -5982,7 +6107,7 @@
       const href = link.getAttribute('href');
       if (!href || href === '#') return;
       const hashKey = href.slice(1).toLowerCase();
-      if (routeMap[hashKey] !== undefined || hashKey.startsWith('product-')) {
+      if (routeMap[hashKey] !== undefined || hashKey.startsWith('product-') || hashKey.startsWith('checkout-')) {
         e.preventDefault();
         const brand = ['toyota', 'honda', 'hyundai', 'kia', 'denso', 'ngk', 'mobis'].includes(hashKey) ? hashKey : null;
         showPage(routeMap[hashKey] === 'catalogue' ? 'catalogue' : hashKey, brand, true);
@@ -7204,190 +7329,27 @@
 
       article.appendChild(specCard);
 
-      // Fast Checkout & Optional Chassis / VIN Verification Form
-      const getModelsForBrand = targetBrand => {
-        const raw = [
-          ...(targetBrand === plug.brand && Array.isArray(plug.models) ? plug.models : []),
-          ...(Array.isArray(vehicleRegistry[targetBrand]) ? vehicleRegistry[targetBrand] : [])
-        ];
-        const out = [];
-        const seen = new Set();
-        raw.forEach(m => {
-          const clean = String(m || '').trim();
-          if (clean && !seen.has(clean.toLowerCase())) {
-            seen.add(clean.toLowerCase());
-            out.push(clean);
-          }
-        });
-        return out;
-      };
-      const brandModels = getModelsForBrand(plug.brand);
-      const makeList = ['Toyota', 'Honda', 'Hyundai', 'Kia'];
-      const yearOptions = [];
-      for (let yr = 2026; yr >= 1995; yr--) {
-        yearOptions.push(String(yr));
-      }
-      const engineOptions = [
-        '1.0L', '1.2L', '1.3L', '1.4L', '1.5L', '1.6L', '1.8L',
-        '2.0L', '2.2L', '2.4L', '2.5L', '2.7L', '3.0L', '3.3L',
-        '3.5L', '4.0L', '4.6L', '4.7L', '5.7L', 'Hybrid / Other'
-      ];
+      // Step 1 Primary CTA: Proceed to Dedicated Checkout View
+      const proceedWrap = document.createElement('div');
+      proceedWrap.id = 'plugProceedOrderWrap';
+      proceedWrap.className = 'pt-1 space-y-2.5';
 
-      const orderCard = document.createElement('section');
-      orderCard.id = 'orderCard';
-      orderCard.className = 'plug-spec-card rounded-2xl p-5 sm:p-6 space-y-4';
-      orderCard.innerHTML = `
-        <div>
-          <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#FF1F1F] block">Quick Checkout</span>
-          <h4 class="text-base sm:text-lg font-extrabold uppercase text-white tracking-tight">Complete Your Order</h4>
-        </div>
-      `;
-
-      const orderForm = document.createElement('form');
-      orderForm.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3.5';
-
-      const makeOptionsHtml = makeList.map(mk =>
-        `<option value="${mk}"${mk === plug.brand ? ' selected' : ''}>${mk}</option>`
-      ).join('');
-
-      const buildModelOptionsHtml = targetBrand => {
-        const list = getModelsForBrand(targetBrand);
-        return [
-          `<option value="">Select ${targetBrand} Model...</option>`,
-          ...list.map(m => `<option value="${m.replace(/"/g, '&quot;')}">${targetBrand} ${m}</option>`),
-          `<option value="Other ${targetBrand} Model">Other ${targetBrand} Model</option>`
-        ].join('');
-      };
-
-      const yearOptionsHtml = [
-        '<option value="">Select Year...</option>',
-        ...yearOptions.map(y => `<option value="${y}">${y}</option>`),
-        '<option value="Other">Other</option>'
-      ].join('');
-
-      const engineOptionsHtml = [
-        '<option value="">Select Engine Capacity...</option>',
-        ...engineOptions.map(e => `<option value="${e}">${e}</option>`)
-      ].join('');
-
-      const defaultCarName = `${plug.brand}${brandModels[0] ? ' ' + brandModels[0] : ''}`.replace(/"/g, '&quot;');
-
-      orderForm.innerHTML = `
-        <div>
-          <label for="orderCustAddress" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Delivery Address</label>
-          <input type="text" id="orderCustAddress" required placeholder="e.g. East Legon, Spintex, or Kumasi Adum" class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none placeholder:text-zinc-500 placeholder:text-xs">
-        </div>
-        <div>
-          <label for="orderCustPhone" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Phone / WhatsApp Number</label>
-          <input type="tel" id="orderCustPhone" required placeholder="e.g. 024 011 8846" class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none placeholder:text-zinc-500 placeholder:text-xs">
-        </div>
-        <div>
-          <label for="orderCustCarName" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Car Name / Make &amp; Model</label>
-          <input type="text" id="orderCustCarName" required value="${defaultCarName}" placeholder="e.g. ${plug.brand} ${brandModels[0] || ''}" class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none placeholder:text-zinc-500 placeholder:text-xs">
-        </div>
-        <div>
-          <label for="orderCustQty" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Quantity (Sets) &bull; Total: <span id="orderTotalEstimate" class="text-white">${plug.priceLabel}</span></label>
-          <input type="number" id="orderCustQty" min="1" max="200" value="1" required class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none">
-        </div>
-        <div>
-          <label for="orderCustMake" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Make</label>
-          <select id="orderCustMake" required class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none">
-            ${makeOptionsHtml}
-          </select>
-        </div>
-        <div>
-          <label for="orderCustModel" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Model</label>
-          <select id="orderCustModel" class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none">
-            ${buildModelOptionsHtml(plug.brand)}
-          </select>
-        </div>
-        <div>
-          <label for="orderCustYear" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Year</label>
-          <select id="orderCustYear" class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none">
-            ${yearOptionsHtml}
-          </select>
-        </div>
-        <div>
-          <label for="orderCustEngine" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Engine Capacity</label>
-          <select id="orderCustEngine" class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none">
-            ${engineOptionsHtml}
-          </select>
-        </div>
-        <div class="sm:col-span-2">
-          <label for="orderCustVin" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">17-Character Chassis / VIN <span class="text-zinc-400 font-semibold normal-case">(Optional &mdash; verifies exact part number fitment)</span></label>
-          <input type="text" id="orderCustVin" placeholder="Optional: e.g. JTDZR42E60J..." class="w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-lg px-3.5 py-2.5 text-base outline-none uppercase font-mono placeholder:normal-case placeholder:font-sans placeholder:text-zinc-500 placeholder:text-xs">
-        </div>
-        <div class="sm:col-span-2 pt-1">
-          <button type="submit" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-3.5 px-5 rounded-xl text-xs font-extrabold uppercase tracking-widest inline-flex items-center justify-center gap-2.5">
-            <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
-            <span>Complete Order</span>
-          </button>
-        </div>
-      `;
-
-      const qtyInput = orderForm.querySelector('#orderCustQty');
-      const totalSpan = orderForm.querySelector('#orderTotalEstimate');
-      if (qtyInput && totalSpan) {
-        qtyInput.addEventListener('input', () => {
-          const qty = Math.max(1, parseInt(qtyInput.value, 10) || 1);
-          const total = qty * plug.priceGhs;
-          totalSpan.textContent = `GH\u00A2${total.toLocaleString('en-US')}`;
-        });
-      }
-
-      const makeSelect = orderForm.querySelector('#orderCustMake');
-      const modelSelect = orderForm.querySelector('#orderCustModel');
-      const carNameInput = orderForm.querySelector('#orderCustCarName');
-      if (makeSelect && modelSelect) {
-        makeSelect.addEventListener('change', () => {
-          const chosenMake = makeSelect.value || plug.brand;
-          modelSelect.innerHTML = buildModelOptionsHtml(chosenMake);
-          if (carNameInput) {
-            carNameInput.value = chosenMake;
-          }
-        });
-        modelSelect.addEventListener('change', () => {
-          const chosenMake = makeSelect.value || plug.brand;
-          const chosenModel = modelSelect.value;
-          if (carNameInput && chosenModel) {
-            carNameInput.value = chosenModel.startsWith('Other ') ? chosenMake : `${chosenMake} ${chosenModel}`;
-          }
-        });
-      }
-
-      orderForm.addEventListener('submit', e => {
-        e.preventDefault();
-        const custAddress = (orderForm.querySelector('#orderCustAddress').value || '').trim();
-        const custPhone = (orderForm.querySelector('#orderCustPhone').value || '').trim();
-        const custCarName = (carNameInput && carNameInput.value || '').trim();
-        const custMake = (makeSelect && makeSelect.value || plug.brand).trim();
-        const custModel = (modelSelect && modelSelect.value || '').trim();
-        const custYear = (orderForm.querySelector('#orderCustYear').value || '').trim();
-        const custEngine = (orderForm.querySelector('#orderCustEngine').value || '').trim();
-        const custVin = (orderForm.querySelector('#orderCustVin').value || '').trim().toUpperCase();
-        const qty = Math.max(1, parseInt(orderForm.querySelector('#orderCustQty').value, 10) || 1);
-        const total = qty * plug.priceGhs;
-        const msg = [
-          '*KASH OPTION SPARK PLUG ORDER*',
-          `*Product:* ${plug.title}`,
-          `*OEM Code:* ${plug.oemNumber}`,
-          `*Unit Price:* ${plug.priceLabel} (${plug.packLabel})`,
-          `*Quantity (Sets):* ${qty}`,
-          `*Total:* GH\u00A2${total.toLocaleString('en-US')}`,
-          `*Delivery Address:* ${custAddress}`,
-          `*Phone / WhatsApp:* ${custPhone}`,
-          `*Car Name:* ${custCarName || `${custMake} ${custModel}`.trim()}`,
-          `*Make / Model:* ${custMake}${custModel ? ' ' + custModel : ''}`,
-          `*Year / Engine:* ${[custYear || 'Not specified', custEngine || 'Not specified'].join(' • ')}`,
-          `*Chassis / VIN (Optional):* ${custVin || 'Not provided'}`,
-          '',
-          'Please confirm my order and delivery dispatch.'
-        ].join('\n');
-        openWhatsAppUrl(`https://wa.me/233240118846?text=${encodeURIComponent(msg)}`);
+      const proceedBtn = document.createElement('button');
+      proceedBtn.type = 'button';
+      proceedBtn.id = 'proceedToOrderBtn';
+      proceedBtn.className = 'w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-6 rounded-2xl text-xs sm:text-sm font-extrabold uppercase tracking-widest inline-flex items-center justify-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-white';
+      proceedBtn.innerHTML = '<span>Proceed to Order</span><span aria-hidden="true" class="text-base leading-none">&rarr;</span>';
+      proceedBtn.addEventListener('click', () => {
+        openPlugCheckoutPage(plug.id);
       });
 
-      orderCard.appendChild(orderForm);
-      article.appendChild(orderCard);
+      const proceedNote = document.createElement('p');
+      proceedNote.className = 'text-center text-[11px] text-silverMuted';
+      proceedNote.textContent = 'Fast 2-step checkout — Pay via Card, Mobile Money, Apple Pay, or WhatsApp.';
+
+      proceedWrap.appendChild(proceedBtn);
+      proceedWrap.appendChild(proceedNote);
+      article.appendChild(proceedWrap);
 
       // Related & Suggested OEM Spark Plugs Section (strictly 3 same-brand products)
       const relatedPlugs = plugDetailCatalog.filter(p => p.brand === plug.brand && p.id !== plug.id).slice(0, 3);
@@ -7429,6 +7391,643 @@
       }
 
       bodyEl.appendChild(article);
+    }
+
+    const CHECKOUT_BRAND_MODELS = {
+      Toyota: [
+        'Camry', 'Corolla', 'Corolla Cross', 'RAV4', 'Vios', 'Avalon',
+        'Yaris', 'Yaris Cross', 'Prius', 'C-HR', 'Highlander', 'Tacoma',
+        'Tundra', '4Runner', 'Sequoia', 'FJ Cruiser', 'Land Cruiser',
+        'Auris', 'Avensis', 'Belta'
+      ],
+      Honda: [
+        'Accord', 'Civic', 'CR-V', 'HR-V', 'Fit', 'Jazz', 'City',
+        'Pilot', 'Odyssey', 'Crosstour'
+      ],
+      Hyundai: [
+        'Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Kona', 'Accent',
+        'Veloster', 'i30', 'i40'
+      ],
+      Kia: [
+        'Sportage', 'Seltos', 'Optima', 'Cerato', 'Rio', 'Soul',
+        'Carens', 'Ceed'
+      ]
+    };
+
+    const CHECKOUT_ENGINE_CAPACITIES = [
+      '1.0L', '1.2L', '1.3L', '1.4L', '1.5L', '1.6L', '1.8L',
+      '2.0L', '2.4L', '2.5L', '2.7L', '3.0L', '3.5L', '4.0L',
+      '4.6L', '5.7L'
+    ];
+
+    function generateOrderConfirmationCode() {
+      const stamp = Date.now().toString(36).toUpperCase().slice(-4);
+      const rand = Math.random().toString(36).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3).padEnd(3, 'K');
+      return `KO-${stamp}${rand}`;
+    }
+
+    function openPlugCheckoutPage(plugId) {
+      const plug = plugDetailCatalog.find(p => p.id === plugId);
+      if (!plug) return;
+      playLuxuryMicroTap();
+      activeProductPlugId = plug.id;
+      showPage(`checkout-${plug.id}`, null, true);
+    }
+
+    function backToSpecsFromCheckout() {
+      playLuxuryMicroTap();
+      const targetId = activeProductPlugId || (plugDetailCatalog[0] && plugDetailCatalog[0].id) || 'toyota-sc20hr11';
+      showPage(`product-${targetId}`, null, true);
+    }
+
+    function renderCheckoutPageContent(plug) {
+      const bodyEl = document.getElementById('checkoutPageBody');
+      if (!bodyEl || !plug) return;
+      bodyEl.innerHTML = '';
+
+      const escHtml = str => String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+
+      // Brand-locked model list: plug's primary models first, then full curated brand list, then vehicleRegistry brand entries
+      const getBrandLockedModels = targetBrand => {
+        const raw = [
+          ...(Array.isArray(plug.models) ? plug.models : []),
+          ...(Array.isArray(CHECKOUT_BRAND_MODELS[targetBrand]) ? CHECKOUT_BRAND_MODELS[targetBrand] : []),
+          ...(Array.isArray(vehicleRegistry[targetBrand]) ? vehicleRegistry[targetBrand] : [])
+        ];
+        const out = [];
+        const seen = new Set();
+        raw.forEach(m => {
+          const clean = String(m || '').trim();
+          if (clean && !seen.has(clean.toLowerCase())) {
+            seen.add(clean.toLowerCase());
+            out.push(clean);
+          }
+        });
+        return out;
+      };
+
+      const brandModels = getBrandLockedModels(plug.brand);
+      const primaryModel = (Array.isArray(plug.models) && plug.models[0]) || brandModels[0] || '';
+
+      const yearOptions = [];
+      for (let yr = 2026; yr >= 2000; yr--) {
+        yearOptions.push(String(yr));
+      }
+
+      const checkoutShell = document.createElement('div');
+      checkoutShell.id = 'checkoutActiveFlow';
+      checkoutShell.className = 'space-y-5';
+
+      // Order Summary Pill (Part Number, Brand, Quantity -/+, Live GH¢ Total)
+      const summaryPill = document.createElement('div');
+      summaryPill.id = 'checkoutSummaryPill';
+      summaryPill.className = 'plug-spec-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4';
+      summaryPill.innerHTML = `
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="w-14 h-14 rounded-xl bg-[#050505] border border-white/15 overflow-hidden shrink-0">
+            <img src="${escHtml((plug.images && plug.images[0]) || 'https://iili.io/oHVNlFS.png')}" alt="${escHtml(plug.brand)} ${escHtml(plug.partCode)}" referrerpolicy="no-referrer" class="w-full h-full object-cover">
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2 mb-0.5">
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#FF1F1F]">${escHtml(plug.brand)}</span>
+              <span class="text-[10px] text-silverMuted">&bull;</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-300">${escHtml(plug.packLabel)}</span>
+            </div>
+            <h2 class="text-base sm:text-lg font-extrabold uppercase text-white tracking-tight truncate">${escHtml(plug.oemNumber)}</h2>
+            <p class="text-[11px] text-silverMuted truncate">${escHtml(plug.title)}</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-between sm:justify-end gap-4 pt-3 sm:pt-0 border-t sm:border-t-0 border-white/10 shrink-0">
+          <div class="inline-flex items-center rounded-full bg-[#09090D] border border-white/15 p-1 gap-1" role="group" aria-label="Quantity selector">
+            <button type="button" id="checkoutQtyMinus" aria-label="Decrease quantity" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#E31818] text-white font-extrabold text-sm flex items-center justify-center transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">&minus;</button>
+            <span id="checkoutQtyDisplay" class="min-w-[3.2rem] text-center text-xs font-extrabold uppercase text-white px-1">1 Set</span>
+            <button type="button" id="checkoutQtyPlus" aria-label="Increase quantity" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#E31818] text-white font-extrabold text-sm flex items-center justify-center transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">+</button>
+          </div>
+          <div class="text-right">
+            <span class="block text-[9px] font-bold uppercase tracking-widest text-silverMuted">Live Total</span>
+            <span id="checkoutTotalDisplay" class="text-lg sm:text-xl font-black text-white tracking-tight">${escHtml(plug.priceLabel)}</span>
+          </div>
+        </div>
+      `;
+
+      // Micro-copy header
+      const introCopy = document.createElement('div');
+      introCopy.className = 'px-1';
+      introCopy.innerHTML = `
+        <h3 class="text-xl sm:text-2xl font-extrabold uppercase text-white tracking-tight">Confirm Fitment &amp; Delivery</h3>
+        <p class="text-xs sm:text-sm text-silverMuted mt-1">Two quick steps to lock in your genuine ${escHtml(plug.brand)} OEM set for express Accra &amp; nationwide dispatch.</p>
+      `;
+
+      const formCard = document.createElement('form');
+      formCard.id = 'checkoutForm';
+      formCard.noValidate = true;
+      formCard.className = 'plug-spec-card rounded-2xl p-5 sm:p-7 space-y-7';
+
+      const baseInputClass = 'w-full bg-[#09090D] border border-white/15 focus:border-[#E31818] text-white rounded-xl px-3.5 py-3 text-base outline-none transition-colors placeholder:text-zinc-500 placeholder:text-xs';
+
+      const modelOptionsHtml = [
+        `<option value="">Select ${escHtml(plug.brand)} Model...</option>`,
+        ...brandModels.map(m => `<option value="${escHtml(m)}"${m === primaryModel ? ' selected' : ''}>${escHtml(plug.brand)} ${escHtml(m)}</option>`)
+      ].join('');
+
+      const yearOptionsHtml = [
+        '<option value="">Select Year...</option>',
+        ...yearOptions.map(y => `<option value="${y}">${y}</option>`)
+      ].join('');
+
+      const engineOptionsHtml = [
+        '<option value="">Select Engine Capacity...</option>',
+        ...CHECKOUT_ENGINE_CAPACITIES.map(e => `<option value="${e}">${e}</option>`)
+      ].join('');
+
+      formCard.innerHTML = `
+        <!-- Section 1: Vehicle Fitment -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-white/10">
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#FF1F1F] block">Step 1</span>
+              <h4 class="text-sm sm:text-base font-extrabold uppercase text-white tracking-tight">1. Vehicle Fitment</h4>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-300 bg-white/5 border border-white/10 px-2.5 py-1 rounded-full">
+              ${escHtml(plug.brand)} Brand-Locked
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="checkoutMake" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Car Make <span class="text-zinc-400 font-semibold normal-case">(Pre-filled)</span></label>
+              <div class="relative">
+                <input type="text" id="checkoutMake" value="${escHtml(plug.brand)}" readonly aria-readonly="true" class="w-full bg-[#0C0C12] border border-white/15 text-white font-bold rounded-xl px-3.5 py-3 text-base outline-none cursor-default">
+                <span class="absolute right-3 top-1/2 -translate-y-1/2 text-[10px] font-bold uppercase tracking-wider text-emerald-400">Locked</span>
+              </div>
+            </div>
+
+            <div>
+              <label for="checkoutModel" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Car Model <span class="text-[#FF1F1F]">*</span></label>
+              <select id="checkoutModel" class="${baseInputClass}">
+                ${modelOptionsHtml}
+              </select>
+              <p id="err-checkoutModel" hidden class="mt-1.5 text-[11px] font-semibold text-[#FF4D4D]"></p>
+            </div>
+
+            <div>
+              <label for="checkoutYear" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Year <span class="text-[#FF1F1F]">*</span></label>
+              <select id="checkoutYear" class="${baseInputClass}">
+                ${yearOptionsHtml}
+              </select>
+              <p id="err-checkoutYear" hidden class="mt-1.5 text-[11px] font-semibold text-[#FF4D4D]"></p>
+            </div>
+
+            <div>
+              <label for="checkoutEngine" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Engine Capacity <span class="text-[#FF1F1F]">*</span></label>
+              <select id="checkoutEngine" class="${baseInputClass}">
+                ${engineOptionsHtml}
+              </select>
+              <p id="err-checkoutEngine" hidden class="mt-1.5 text-[11px] font-semibold text-[#FF4D4D]"></p>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label for="checkoutVin" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Chassis / VIN Number <span class="text-zinc-400 font-semibold normal-case">(Optional &mdash; speeds up 100% fitment check)</span></label>
+              <input type="text" id="checkoutVin" maxlength="17" placeholder="Optional — speeds up 100% fitment check (e.g. JTDZR42E60J...)" class="${baseInputClass} uppercase font-mono placeholder:normal-case placeholder:font-sans">
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Delivery & Contact Details -->
+        <div class="space-y-4">
+          <div class="pb-2.5 border-b border-white/10">
+            <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#FF1F1F] block">Step 2</span>
+            <h4 class="text-sm sm:text-base font-extrabold uppercase text-white tracking-tight">2. Delivery &amp; Contact Details</h4>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="checkoutFullName" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Full Name <span class="text-[#FF1F1F]">*</span></label>
+              <input type="text" id="checkoutFullName" autocomplete="name" placeholder="e.g. Kwame Mensah" class="${baseInputClass}">
+              <p id="err-checkoutFullName" hidden class="mt-1.5 text-[11px] font-semibold text-[#FF4D4D]"></p>
+            </div>
+
+            <div>
+              <label for="checkoutPhone" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Phone / WhatsApp Number <span class="text-[#FF1F1F]">*</span></label>
+              <input type="tel" id="checkoutPhone" autocomplete="tel" placeholder="e.g. 024 011 8846" class="${baseInputClass}">
+              <p id="err-checkoutPhone" hidden class="mt-1.5 text-[11px] font-semibold text-[#FF4D4D]"></p>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label for="checkoutAddress" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Delivery Address / City &amp; Landmark <span class="text-[#FF1F1F]">*</span></label>
+              <input type="text" id="checkoutAddress" autocomplete="street-address" placeholder="e.g. East Legon, Accra (near A&amp;C Mall) or Adum, Kumasi" class="${baseInputClass}">
+              <p id="err-checkoutAddress" hidden class="mt-1.5 text-[11px] font-semibold text-[#FF4D4D]"></p>
+            </div>
+          </div>
+        </div>
+
+        <div id="checkoutGatewayStatus" hidden class="rounded-xl border border-white/15 bg-[#09090D] px-4 py-3 text-xs text-silverMuted"></div>
+
+        <!-- Dual Checkout Actions -->
+        <div class="pt-2 space-y-3">
+          <button type="button" id="checkoutPaystackBtn" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
+            <i class="fas fa-lock text-xs" aria-hidden="true"></i>
+            <span>Pay Now (Card / MoMo / Apple Pay)</span>
+          </button>
+
+          <button type="button" id="checkoutWhatsappBtn" class="w-full pill-white-3d py-3.5 px-5 text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+            <i class="fab fa-whatsapp text-base text-emerald-600" aria-hidden="true"></i>
+            <span>Order on WhatsApp</span>
+          </button>
+
+          <p class="text-center text-[11px] text-silverMuted leading-relaxed pt-1">
+            &#128274; 100% Secure Checkout: Your vehicle, phone, and delivery details are used strictly to verify OEM fitment and dispatch your order. We never sell, rent, or share customer data.
+            <a href="#privacy-policy" class="text-white/90 hover:text-porscheRed underline ml-1">Privacy Policy</a>
+          </p>
+        </div>
+      `;
+
+      const thankYouMount = document.createElement('div');
+      thankYouMount.id = 'checkoutThankYouMount';
+      thankYouMount.hidden = true;
+
+      checkoutShell.appendChild(summaryPill);
+      checkoutShell.appendChild(introCopy);
+      checkoutShell.appendChild(formCard);
+
+      bodyEl.appendChild(checkoutShell);
+      bodyEl.appendChild(thankYouMount);
+
+      // Quantity selector state & handlers
+      let qty = 1;
+      const qtyMinusBtn = summaryPill.querySelector('#checkoutQtyMinus');
+      const qtyPlusBtn = summaryPill.querySelector('#checkoutQtyPlus');
+      const qtyDisplayEl = summaryPill.querySelector('#checkoutQtyDisplay');
+      const totalDisplayEl = summaryPill.querySelector('#checkoutTotalDisplay');
+
+      const syncQtyAndTotal = () => {
+        const totalGhs = qty * plug.priceGhs;
+        if (qtyDisplayEl) qtyDisplayEl.textContent = `${qty} ${qty === 1 ? 'Set' : 'Sets'}`;
+        if (totalDisplayEl) totalDisplayEl.textContent = `GH\u00A2${totalGhs.toLocaleString('en-US')}`;
+      };
+
+      if (qtyMinusBtn) {
+        qtyMinusBtn.addEventListener('click', () => {
+          if (qty > 1) {
+            playLuxuryMicroTap();
+            qty--;
+            syncQtyAndTotal();
+          }
+        });
+      }
+      if (qtyPlusBtn) {
+        qtyPlusBtn.addEventListener('click', () => {
+          if (qty < 200) {
+            playLuxuryMicroTap();
+            qty++;
+            syncQtyAndTotal();
+          }
+        });
+      }
+
+      const modelEl = formCard.querySelector('#checkoutModel');
+      const yearEl = formCard.querySelector('#checkoutYear');
+      const engineEl = formCard.querySelector('#checkoutEngine');
+      const vinEl = formCard.querySelector('#checkoutVin');
+      const fullNameEl = formCard.querySelector('#checkoutFullName');
+      const phoneEl = formCard.querySelector('#checkoutPhone');
+      const addressEl = formCard.querySelector('#checkoutAddress');
+      const gatewayStatusEl = formCard.querySelector('#checkoutGatewayStatus');
+      const paystackBtn = formCard.querySelector('#checkoutPaystackBtn');
+      const whatsappBtn = formCard.querySelector('#checkoutWhatsappBtn');
+
+      const showGatewayStatus = (msg, isError) => {
+        if (!gatewayStatusEl) return;
+        gatewayStatusEl.hidden = false;
+        gatewayStatusEl.className = isError
+          ? 'rounded-xl border border-[#E31818]/60 bg-[#E31818]/12 px-4 py-3 text-xs font-semibold text-red-200'
+          : 'rounded-xl border border-white/15 bg-[#09090D] px-4 py-3 text-xs text-silverMuted';
+        gatewayStatusEl.textContent = msg;
+      };
+
+      const hideGatewayStatus = () => {
+        if (!gatewayStatusEl) return;
+        gatewayStatusEl.hidden = true;
+        gatewayStatusEl.textContent = '';
+      };
+
+      const requiredRules = [
+        {
+          id: 'checkoutModel',
+          el: modelEl,
+          errEl: formCard.querySelector('#err-checkoutModel'),
+          validate: val => val.trim().length > 0,
+          message: 'Select your vehicle model'
+        },
+        {
+          id: 'checkoutYear',
+          el: yearEl,
+          errEl: formCard.querySelector('#err-checkoutYear'),
+          validate: val => val.trim().length > 0,
+          message: 'Select your vehicle year'
+        },
+        {
+          id: 'checkoutEngine',
+          el: engineEl,
+          errEl: formCard.querySelector('#err-checkoutEngine'),
+          validate: val => val.trim().length > 0,
+          message: 'Select your engine capacity'
+        },
+        {
+          id: 'checkoutFullName',
+          el: fullNameEl,
+          errEl: formCard.querySelector('#err-checkoutFullName'),
+          validate: val => val.trim().length >= 2,
+          message: 'Enter your full name'
+        },
+        {
+          id: 'checkoutPhone',
+          el: phoneEl,
+          errEl: formCard.querySelector('#err-checkoutPhone'),
+          validate: val => val.replace(/\D/g, '').length >= 7,
+          message: 'Enter a valid phone / WhatsApp number'
+        },
+        {
+          id: 'checkoutAddress',
+          el: addressEl,
+          errEl: formCard.querySelector('#err-checkoutAddress'),
+          validate: val => val.trim().length >= 3,
+          message: 'Enter delivery address or landmark'
+        }
+      ];
+
+      const setFieldError = (rule, hasError) => {
+        if (!rule || !rule.el) return;
+        if (hasError) {
+          rule.el.className = `${baseInputClass} border-[#E31818] ring-2 ring-[#E31818]/35`;
+          rule.el.setAttribute('aria-invalid', 'true');
+          if (rule.errEl) {
+            rule.errEl.textContent = rule.message;
+            rule.errEl.hidden = false;
+          }
+        } else {
+          rule.el.className = baseInputClass;
+          rule.el.removeAttribute('aria-invalid');
+          if (rule.errEl) {
+            rule.errEl.textContent = '';
+            rule.errEl.hidden = true;
+          }
+        }
+      };
+
+      requiredRules.forEach(rule => {
+        if (!rule.el) return;
+        const evt = rule.el.tagName === 'SELECT' ? 'change' : 'input';
+        rule.el.addEventListener(evt, () => {
+          if (rule.validate(rule.el.value || '')) {
+            setFieldError(rule, false);
+          }
+        });
+      });
+
+      const validateCheckoutForm = () => {
+        let firstInvalid = null;
+        let allValid = true;
+        requiredRules.forEach(rule => {
+          const valid = rule.el ? rule.validate(rule.el.value || '') : false;
+          setFieldError(rule, !valid);
+          if (!valid) {
+            allValid = false;
+            if (!firstInvalid) firstInvalid = rule.el;
+          }
+        });
+
+        if (!allValid && firstInvalid) {
+          showGatewayStatus('Please complete the highlighted required fields above before continuing.', true);
+          if (typeof firstInvalid.scrollIntoView === 'function') {
+            firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          if (typeof firstInvalid.focus === 'function') {
+            firstInvalid.focus({ preventScroll: true });
+          }
+          return null;
+        }
+
+        hideGatewayStatus();
+        const totalGhs = qty * plug.priceGhs;
+        return {
+          make: plug.brand,
+          model: modelEl.value.trim(),
+          year: yearEl.value.trim(),
+          engine: engineEl.value.trim(),
+          vin: (vinEl && vinEl.value ? vinEl.value : '').trim().toUpperCase(),
+          fullName: fullNameEl.value.trim(),
+          phone: phoneEl.value.trim(),
+          address: addressEl.value.trim(),
+          qty,
+          totalGhs,
+          totalFormatted: `GH\u00A2${totalGhs.toLocaleString('en-US')}`
+        };
+      };
+
+      const renderThankYouReceipt = (orderData, confirmNo, paystackRef) => {
+        const waForwardMsg = [
+          '*KASH OPTION PAID ORDER CONFIRMATION*',
+          `*Order Confirmation #:* ${confirmNo}`,
+          `*Paystack Reference:* ${paystackRef}`,
+          `*Part Number:* ${plug.oemNumber}`,
+          `*Item:* ${plug.title}`,
+          `*Quantity:* ${orderData.qty} ${orderData.qty === 1 ? 'Set' : 'Sets'} (${plug.packLabel})`,
+          `*Total Paid:* ${orderData.totalFormatted}`,
+          `*Vehicle Fitment:* ${orderData.make} ${orderData.model} (${orderData.year}, ${orderData.engine})`,
+          `*Optional Chassis / VIN:* ${orderData.vin || 'Not provided'}`,
+          `*Customer:* ${orderData.fullName}`,
+          `*Phone:* ${orderData.phone}`,
+          `*Delivery Address:* ${orderData.address}`,
+          '',
+          'Forwarding my paid confirmation for express dispatch.'
+        ].join('\n');
+        const waForwardUrl = `https://wa.me/233240118846?text=${encodeURIComponent(waForwardMsg)}`;
+
+        checkoutShell.hidden = true;
+        thankYouMount.hidden = false;
+        thankYouMount.innerHTML = `
+          <div id="checkoutThankYouScreen" class="plug-spec-card rounded-2xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-5">
+              <div>
+                <span class="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-widest text-emerald-400">
+                  <i class="fas fa-circle-check" aria-hidden="true"></i>
+                  <span>Payment Confirmed</span>
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold uppercase text-white tracking-tight mt-1">Thank You &mdash; Order Confirmed</h2>
+                <p class="text-xs sm:text-sm text-silverMuted mt-1">Your genuine ${escHtml(plug.brand)} spark plug order is locked in for Accra &amp; nationwide dispatch.</p>
+              </div>
+              <div class="text-left sm:text-right bg-[#09090D] border border-emerald-500/30 rounded-xl px-4 py-2.5">
+                <span class="block text-[9px] font-bold uppercase tracking-widest text-silverMuted">Order Confirmation #</span>
+                <span id="thankYouConfirmNumber" class="font-mono text-sm sm:text-base font-extrabold text-white">${escHtml(confirmNo)}</span>
+              </div>
+            </div>
+
+            <dl class="divide-y divide-white/10 text-xs sm:text-sm">
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Item Ordered:</dt>
+                <dd class="font-bold text-white text-right">${escHtml(plug.title)} (${escHtml(plug.oemNumber)})</dd>
+              </div>
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Quantity:</dt>
+                <dd class="font-semibold text-white text-right">${orderData.qty} ${orderData.qty === 1 ? 'Set' : 'Sets'} (${escHtml(plug.packLabel)})</dd>
+              </div>
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Total Paid:</dt>
+                <dd class="font-extrabold text-emerald-400 text-right">${escHtml(orderData.totalFormatted)}</dd>
+              </div>
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Vehicle Fitment:</dt>
+                <dd class="font-semibold text-white text-right">${escHtml(orderData.make)} ${escHtml(orderData.model)} &bull; ${escHtml(orderData.year)} &bull; ${escHtml(orderData.engine)}</dd>
+              </div>
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Chassis / VIN:</dt>
+                <dd class="font-mono font-semibold text-white text-right">${escHtml(orderData.vin || 'Not provided')}</dd>
+              </div>
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Customer &amp; Phone:</dt>
+                <dd class="font-semibold text-white text-right">${escHtml(orderData.fullName)} &bull; ${escHtml(orderData.phone)}</dd>
+              </div>
+              <div class="py-2.5 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Delivery Address:</dt>
+                <dd class="font-semibold text-white text-right">${escHtml(orderData.address)}</dd>
+              </div>
+            </dl>
+
+            <div class="pt-2 space-y-3">
+              <a id="forwardReceiptWhatsappBtn" href="${waForwardUrl}" target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5">
+                <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
+                <span>Forward Receipt to WhatsApp</span>
+              </a>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" id="thankYouBackToSpecsBtn" class="pill-white-3d text-xs font-extrabold uppercase tracking-wider py-3 px-4">
+                  &larr; Back to Part Specs
+                </button>
+                <button type="button" id="thankYouContinueBtn" class="liquid-glass-btn text-white text-xs font-extrabold uppercase tracking-wider py-3 px-4 rounded-full">
+                  Browse All Plugs
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+
+        const backSpecsBtn = thankYouMount.querySelector('#thankYouBackToSpecsBtn');
+        if (backSpecsBtn) backSpecsBtn.addEventListener('click', backToSpecsFromCheckout);
+        const browseBtn = thankYouMount.querySelector('#thankYouContinueBtn');
+        if (browseBtn) browseBtn.addEventListener('click', () => showPage('catalogue', null, true));
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      // Primary Action: Pay Now (Card / MoMo / Apple Pay) via Paystack InlineJS v2
+      if (paystackBtn) {
+        paystackBtn.addEventListener('click', () => {
+          playLuxuryMicroTap();
+          const data = validateCheckoutForm();
+          if (!data) return;
+
+          const PaystackCtor = window.PaystackPop || (typeof PaystackPop !== 'undefined' ? PaystackPop : null);
+          if (typeof PaystackCtor !== 'function') {
+            showGatewayStatus('Paystack checkout is still loading. Please check your connection and tap Pay Now again, or use Order on WhatsApp below.', true);
+            return;
+          }
+
+          let paymentCompleted = false;
+          let cancelHandled = false;
+          paystackBtn.disabled = true;
+
+          const handleCancelOrClose = () => {
+            if (paymentCompleted || cancelHandled) return;
+            cancelHandled = true;
+            paystackBtn.disabled = false;
+            showGatewayStatus('Payment was cancelled. All your vehicle and delivery details are preserved — tap Pay Now or Order on WhatsApp whenever ready.', false);
+          };
+
+          try {
+            const paystack = new PaystackCtor();
+            // Do NOT restrict channels so Card, Mobile Money, Apple Pay, and all live account channels appear automatically
+            paystack.newTransaction({
+              key: PAYSTACK_PUBLIC_KEY,
+              email: 'orders@mrkash.net',
+              amount: Math.round(data.totalGhs * 100),
+              currency: 'GHS',
+              metadata: {
+                custom_fields: [
+                  { display_name: 'Part Number', variable_name: 'part_number', value: plug.oemNumber },
+                  { display_name: 'Product Name', variable_name: 'product_name', value: plug.title },
+                  { display_name: 'Quantity', variable_name: 'quantity', value: `${data.qty} ${data.qty === 1 ? 'Set' : 'Sets'} (${plug.packLabel})` },
+                  { display_name: 'Total (GHS)', variable_name: 'total_ghs', value: data.totalFormatted },
+                  { display_name: 'Customer Name', variable_name: 'customer_name', value: data.fullName },
+                  { display_name: 'Phone Number', variable_name: 'phone_number', value: data.phone },
+                  { display_name: 'Delivery Address', variable_name: 'delivery_address', value: data.address },
+                  { display_name: 'Car Make', variable_name: 'car_make', value: data.make },
+                  { display_name: 'Model', variable_name: 'car_model', value: data.model },
+                  { display_name: 'Year', variable_name: 'year', value: data.year },
+                  { display_name: 'Engine Capacity', variable_name: 'engine_capacity', value: data.engine },
+                  { display_name: 'Optional Chassis/VIN', variable_name: 'optional_chassis_vin', value: data.vin || 'Not provided' }
+                ]
+              },
+              onSuccess(transaction) {
+                paymentCompleted = true;
+                paystackBtn.disabled = false;
+                const rawRef = (transaction && (transaction.reference || transaction.trxref))
+                  ? String(transaction.reference || transaction.trxref)
+                  : generateOrderConfirmationCode().replace(/^KO-/, '');
+                const confirmNo = rawRef.toUpperCase().startsWith('KO-') ? rawRef : `KO-${rawRef}`;
+                renderThankYouReceipt(data, confirmNo, rawRef);
+              },
+              onCancel() {
+                handleCancelOrClose();
+              },
+              onClose() {
+                handleCancelOrClose();
+              }
+            });
+          } catch (err) {
+            paystackBtn.disabled = false;
+            showGatewayStatus('Unable to launch Paystack right now. Please try again or use Order on WhatsApp.', true);
+          }
+        });
+      }
+
+      // Secondary Action: Order on WhatsApp (strictly gated by identical validation)
+      if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', () => {
+          playLuxuryMicroTap();
+          const data = validateCheckoutForm();
+          if (!data) return;
+
+          const confirmNo = generateOrderConfirmationCode();
+          const waMsg = [
+            '*KASH OPTION SPARK PLUG ORDER*',
+            `*Order Confirmation #:* ${confirmNo}`,
+            `*Part Number:* ${plug.oemNumber}`,
+            `*Product:* ${plug.title}`,
+            `*Quantity:* ${data.qty} ${data.qty === 1 ? 'Set' : 'Sets'} (${plug.packLabel})`,
+            `*Total:* ${data.totalFormatted}`,
+            `*Vehicle Details:* ${data.make} ${data.model} • ${data.year} • ${data.engine}`,
+            `*Optional Chassis / VIN:* ${data.vin || 'Not provided'}`,
+            `*Customer Name:* ${data.fullName}`,
+            `*Phone / WhatsApp:* ${data.phone}`,
+            `*Delivery Address:* ${data.address}`,
+            '',
+            'Please confirm availability and dispatch rider delivery.'
+          ].join('\n');
+
+          openWhatsAppUrl(`https://wa.me/233240118846?text=${encodeURIComponent(waMsg)}`);
+        });
+      }
+
+      // Also guard keyboard Enter submission on the form
+      formCard.addEventListener('submit', e => {
+        e.preventDefault();
+        if (paystackBtn) paystackBtn.click();
+      });
     }
 
     function backToCatalogueFromProduct() {
