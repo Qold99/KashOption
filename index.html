@@ -37,7 +37,6 @@
   <!-- Tailwind CSS & FontAwesome -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <script src="https://js.paystack.co/v2/inline.js"></script>
 
   <script>
     tailwind.config = {
@@ -1484,54 +1483,45 @@
       border-color: rgba(255, 31, 31, 0.85);
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 0 0 2px rgba(255, 31, 31, 0.35), 0 20px 50px rgba(0, 0, 0, 0.78);
     }
-    .plug-more-card,
-    #product-detail .plug-spec-card {
+    .plug-more-card {
       position: relative;
-      background-color: #070709;
-      background-image:
-        linear-gradient(122deg, rgba(255, 255, 255, 0.05) 0%, transparent 40%, rgba(227, 24, 24, 0.04) 100%),
-        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        radial-gradient(circle at top right, rgba(227, 24, 24, 0.22), #0D0D10 55%, #070709 100%);
-      background-size: 100% 100%, 24px 24px, 24px 24px, 100% 100%;
-      border: 1px solid rgba(227, 24, 24, 0.3);
-      box-shadow:
-        0 20px 44px rgba(0, 0, 0, 0.85),
-        0 0 28px rgba(227, 24, 24, 0.12),
-        inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      background-color: #09090D;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
       transform: translate3d(0, 0, 0);
       transition:
-        transform 300ms cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 240ms ease,
-        box-shadow 300ms ease;
-    }
-    .plug-more-card::before,
-    #product-detail .plug-spec-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      padding: 1px;
-      background: linear-gradient(
-        135deg,
-        rgba(227, 24, 24, 0.72) 0%,
-        rgba(255, 255, 255, 0.2) 36%,
-        rgba(255, 255, 255, 0.05) 70%,
-        rgba(227, 24, 24, 0.5) 100%
-      );
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
-      z-index: 1;
+        transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 220ms ease,
+        box-shadow 220ms ease;
     }
     .plug-more-card:hover {
-      transform: translate3d(0, -3px, 0);
-      border-color: rgba(227, 24, 24, 0.62);
+      transform: translate3d(0, -2px, 0);
+      border-color: rgba(227, 24, 24, 0.52);
       box-shadow:
-        0 26px 56px rgba(0, 0, 0, 0.92),
-        0 0 38px rgba(227, 24, 24, 0.22),
-        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+        0 20px 44px rgba(0, 0, 0, 0.86),
+        0 0 28px rgba(227, 24, 24, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+    #product-detail .plug-spec-card {
+      position: relative;
+      background: transparent;
+      border-top: 1px solid rgba(255, 255, 255, 0.10);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+      border-left: none;
+      border-right: none;
+      border-radius: 0;
+      padding-left: 0;
+      padding-right: 0;
+      box-shadow: none;
+    }
+    #checkout .plug-spec-card {
+      position: relative;
+      background-color: #0A0A0E;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
     }
     /* ================= 3D FLAGSHIP COMMERCIAL RELIABILITY SHOWCASE CARD ================= */
     .flagship-showcase-card {
@@ -2001,7 +1991,7 @@
             </h2>
           </div>
           <p class="text-xs sm:text-sm text-silverMuted max-w-md font-normal leading-relaxed">
-            Shop genuine Denso, NGK, and Hyundai/Kia Mobis iridium spark plugs in Ghana with transparent Cedi pricing, instant Chassis / VIN fitment verification, and secure online checkout.
+            Shop genuine Denso, NGK, and Hyundai/Kia Mobis iridium spark plugs in Ghana with transparent Cedi pricing, instant Chassis / VIN fitment verification, and direct WhatsApp ordering.
           </p>
         </div>
 
@@ -2556,9 +2546,9 @@
               <span aria-hidden="true" class="step-watermark">04</span>
               <div class="relative z-10">
                 <span class="oem-eyebrow text-porscheRed font-extrabold text-xs block mb-3 uppercase tracking-widest">Step 04</span>
-                <h3 class="text-sm font-bold uppercase text-white mb-2">Tap Complete Order</h3>
+                <h3 class="text-sm font-bold uppercase text-white mb-2">Tap Complete Order on WhatsApp</h3>
                 <p class="text-xs text-silverMuted leading-relaxed">
-                  Tap Complete Order to dispatch your checkout summary straight to WhatsApp (024 011 8846) for fast Accra or regional delivery.
+                  Tap Complete Order on WhatsApp to send your verified order summary straight to 024 011 8846 for fast Accra or regional delivery.
                 </p>
               </div>
             </div>
@@ -2883,10 +2873,10 @@
           </div>
 
           <div class="liquid-glass p-6 sm:p-7 rounded-2xl border border-white/10">
-            <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">03 &bull; PCI-DSS Encrypted Checkout</span>
-            <h2 class="text-base font-extrabold uppercase text-white mb-2.5">Secure Payment Processing</h2>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">03 &bull; Direct Order Desk</span>
+            <h2 class="text-base font-extrabold uppercase text-white mb-2.5">Direct WhatsApp Ordering</h2>
             <p class="text-silverMuted leading-relaxed">
-              All online Card, Mobile Money (MTN, Telecel, AirtelTigo), and Apple Pay transactions are encrypted and processed directly by <strong class="text-white">Paystack</strong> (PCI-DSS Level 1 compliant). No card PINs, CVVs, or mobile wallet credentials are ever stored on site servers.
+              Orders are submitted directly to our official WhatsApp orders desk (<strong class="text-white">024 011 8846</strong>) so our team can confirm vehicle fitment before arranging delivery and payment (Mobile Money, Bank Transfer, or Cash on Delivery). No card PINs or payment credentials are ever collected on this website.
             </p>
           </div>
 
@@ -2989,7 +2979,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-[11px] text-silverMuted leading-relaxed">
           <p><strong class="text-white">Information We Collect:</strong> Name, phone/WhatsApp, delivery address, and vehicle fitment details (Make, Model, Year, Engine, optional VIN) are used solely to verify OEM compatibility and dispatch orders in Ghana.</p>
           <p><strong class="text-white">Zero Data Selling:</strong> MrKash.net (Kash Option Automotive Parts) never sells, rents, trades, or shares customer or vehicle data with third-party marketers.</p>
-          <p><strong class="text-white">Secure Payments:</strong> All Card, Mobile Money, and Apple Pay checkouts are encrypted and processed directly by Paystack (PCI-DSS compliant); no PINs or card details touch our servers.</p>
+          <p><strong class="text-white">Direct WhatsApp Orders:</strong> Orders go straight to our official desk (<a href="https://wa.me/233240118846" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">024 011 8846</a>) to verify fitment and arrange delivery; no card details or PINs are collected on site.</p>
           <p><strong class="text-white">Customer Control:</strong> Contact <a href="tel:0240118846" class="text-white hover:underline">024 011 8846</a> or <a href="mailto:info@mrkash.net" class="text-white hover:underline">info@mrkash.net</a> anytime to update or delete your order contact details.</p>
         </div>
       </div>
@@ -3074,7 +3064,6 @@
 
   <!-- ================= JAVASCRIPT: ROUTING, LIVE SEARCH, FITMENT, OVERLAY & SCROLL REVEAL ================= -->
   <script>
-    const PAYSTACK_PUBLIC_KEY = "pk_test_c8b15127d2c4110eccc9c4ecde760ccec1fc36b4";
 
     /* ================= GLOBAL FAST-SCROLL REVEAL & COMPOSITOR ENGINE ================= */
     const revealConfig = {
@@ -7272,7 +7261,7 @@
 
       const priceStrip = document.createElement('div');
       priceStrip.className = 'flex flex-wrap items-center gap-3';
-      priceStrip.innerHTML = `<span class="text-2xl sm:text-3xl font-black text-white tracking-tight">${plug.priceLabel}</span><span class="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold uppercase tracking-wider text-zinc-200">${plug.packLabel}</span><span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-[11px] font-bold uppercase tracking-wider text-emerald-300">Ready in Accra</span>`;
+      priceStrip.innerHTML = `<span class="text-2xl sm:text-3xl font-black text-white tracking-tight tabular-nums">${plug.priceLabel}</span><span class="px-3 py-1 rounded-full bg-white/[0.06] border border-white/10 text-[11px] font-bold uppercase tracking-wider text-zinc-200">${plug.packLabel}</span><span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/30 text-[11px] font-bold uppercase tracking-wider text-emerald-300">Ready in Accra</span>`;
 
       const seoHeading = document.createElement('h3');
       seoHeading.className = 'text-lg sm:text-2xl font-extrabold uppercase text-white leading-snug tracking-tight';
@@ -7290,10 +7279,10 @@
       heroGrid.appendChild(summaryCol);
       article.appendChild(heroGrid);
 
-      // Technical OEM Specifications Card (purely technical specs)
+      // Technical OEM Specifications (Minimalist Hairline Spec List)
       const specCard = document.createElement('div');
       specCard.id = 'plugConsolidatedSpecCard';
-      specCard.className = 'plug-spec-card rounded-2xl p-4 sm:p-6 space-y-5';
+      specCard.className = 'plug-spec-card py-6 space-y-4';
 
       const specHeader = document.createElement('h4');
       specHeader.className = 'text-xs font-extrabold uppercase tracking-widest text-[#FF1F1F]';
@@ -7301,7 +7290,7 @@
       specCard.appendChild(specHeader);
 
       const specDl = document.createElement('dl');
-      specDl.className = 'grid grid-cols-1 md:grid-cols-2 gap-x-8 divide-y divide-white/10 text-xs';
+      specDl.className = 'grid grid-cols-1 md:grid-cols-2 gap-x-10 divide-y divide-white/[0.08] text-xs';
       [
         ['OEM Part Number', plug.oemNumber],
         ['Brand & Maker', `${plug.brand} \u2022 ${plug.oemMaker}`],
@@ -7314,12 +7303,12 @@
         ['Pack Size', plug.packLabel]
       ].forEach(([label, val]) => {
         const row = document.createElement('div');
-        row.className = 'py-2.5 flex justify-between items-start gap-3';
+        row.className = 'py-3 flex justify-between items-start gap-4';
         const dt = document.createElement('dt');
         dt.className = 'text-silverMuted shrink-0';
         dt.textContent = label + ':';
         const dd = document.createElement('dd');
-        dd.className = 'font-semibold text-white text-right';
+        dd.className = 'font-semibold text-white text-right tabular-nums';
         dd.textContent = val;
         row.appendChild(dt);
         row.appendChild(dd);
@@ -7345,7 +7334,7 @@
 
       const proceedNote = document.createElement('p');
       proceedNote.className = 'text-center text-[11px] text-silverMuted';
-      proceedNote.textContent = 'Fast 2-step checkout — Pay via Card, Mobile Money, Apple Pay, or WhatsApp.';
+      proceedNote.textContent = 'Fast 2-step checkout \u2014 Confirm vehicle & delivery details to order directly on WhatsApp (024 011 8846).';
 
       proceedWrap.appendChild(proceedBtn);
       proceedWrap.appendChild(proceedNote);
@@ -7628,16 +7617,11 @@
 
         <div id="checkoutGatewayStatus" hidden class="rounded-xl border border-white/15 bg-[#09090D] px-4 py-3 text-xs text-silverMuted"></div>
 
-        <!-- Dual Checkout Actions -->
+        <!-- Single Direct WhatsApp Checkout Action -->
         <div class="pt-2 space-y-3">
-          <button type="button" id="checkoutPaystackBtn" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
-            <i class="fas fa-lock text-xs" aria-hidden="true"></i>
-            <span>Pay Now (Card / MoMo / Apple Pay)</span>
-          </button>
-
-          <button type="button" id="checkoutWhatsappBtn" class="w-full pill-white-3d py-3.5 px-5 text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
-            <i class="fab fa-whatsapp text-base text-emerald-600" aria-hidden="true"></i>
-            <span>Order on WhatsApp</span>
+          <button type="button" id="checkoutWhatsappBtn" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
+            <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
+            <span>Complete Order on WhatsApp</span>
           </button>
 
           <p class="text-center text-[11px] text-silverMuted leading-relaxed pt-1">
@@ -7647,16 +7631,16 @@
         </div>
       `;
 
-      const thankYouMount = document.createElement('div');
-      thankYouMount.id = 'checkoutThankYouMount';
-      thankYouMount.hidden = true;
+      const orderConfirmMount = document.createElement('div');
+      orderConfirmMount.id = 'checkoutOrderConfirmMount';
+      orderConfirmMount.hidden = true;
 
       checkoutShell.appendChild(summaryPill);
       checkoutShell.appendChild(introCopy);
       checkoutShell.appendChild(formCard);
 
       bodyEl.appendChild(checkoutShell);
-      bodyEl.appendChild(thankYouMount);
+      bodyEl.appendChild(orderConfirmMount);
 
       // Quantity selector state & handlers
       let qty = 1;
@@ -7698,7 +7682,6 @@
       const phoneEl = formCard.querySelector('#checkoutPhone');
       const addressEl = formCard.querySelector('#checkoutAddress');
       const gatewayStatusEl = formCard.querySelector('#checkoutGatewayStatus');
-      const paystackBtn = formCard.querySelector('#checkoutPaystackBtn');
       const whatsappBtn = formCard.querySelector('#checkoutWhatsappBtn');
 
       const showGatewayStatus = (msg, isError) => {
@@ -7830,85 +7813,71 @@
         };
       };
 
-      const renderThankYouReceipt = (orderData, confirmNo, paystackRef) => {
-        const waForwardMsg = [
-          '*KASH OPTION PAID ORDER CONFIRMATION*',
-          `*Order Confirmation #:* ${confirmNo}`,
-          `*Paystack Reference:* ${paystackRef}`,
-          `*Part Number:* ${plug.oemNumber}`,
-          `*Item:* ${plug.title}`,
-          `*Quantity:* ${orderData.qty} ${orderData.qty === 1 ? 'Set' : 'Sets'} (${plug.packLabel})`,
-          `*Total Paid:* ${orderData.totalFormatted}`,
-          `*Vehicle Fitment:* ${orderData.make} ${orderData.model} (${orderData.year}, ${orderData.engine})`,
-          `*Optional Chassis / VIN:* ${orderData.vin || 'Not provided'}`,
-          `*Customer:* ${orderData.fullName}`,
-          `*Phone:* ${orderData.phone}`,
-          `*Delivery Address:* ${orderData.address}`,
-          '',
-          'Forwarding my paid confirmation for express dispatch.'
-        ].join('\n');
-        const waForwardUrl = `https://wa.me/233240118846?text=${encodeURIComponent(waForwardMsg)}`;
-
+      const renderOrderSentConfirmationCard = (orderData, confirmNo, waUrl) => {
         checkoutShell.hidden = true;
-        thankYouMount.hidden = false;
-        thankYouMount.innerHTML = `
-          <div id="checkoutThankYouScreen" class="plug-spec-card rounded-2xl p-6 sm:p-8 space-y-6">
-            <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-5">
+        orderConfirmMount.hidden = false;
+        orderConfirmMount.innerHTML = `
+          <div id="checkoutOrderSentScreen" class="plug-spec-card rounded-2xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/[0.08] pb-5">
               <div>
                 <span class="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-widest text-emerald-400">
-                  <i class="fas fa-circle-check" aria-hidden="true"></i>
-                  <span>Payment Confirmed</span>
+                  <i class="fab fa-whatsapp text-sm" aria-hidden="true"></i>
+                  <span>Sent to WhatsApp</span>
                 </span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold uppercase text-white tracking-tight mt-1">Thank You &mdash; Order Confirmed</h2>
-                <p class="text-xs sm:text-sm text-silverMuted mt-1">Your genuine ${escHtml(plug.brand)} spark plug order is locked in for Accra &amp; nationwide dispatch.</p>
+                <h2 class="text-2xl sm:text-3xl font-extrabold uppercase text-white tracking-tight mt-1">Order Ready on WhatsApp</h2>
+                <p class="text-xs sm:text-sm text-silverMuted mt-1">Your genuine ${escHtml(plug.brand)} order summary has been prepared for our dispatch desk (024 011 8846).</p>
               </div>
-              <div class="text-left sm:text-right bg-[#09090D] border border-emerald-500/30 rounded-xl px-4 py-2.5">
-                <span class="block text-[9px] font-bold uppercase tracking-widest text-silverMuted">Order Confirmation #</span>
-                <span id="thankYouConfirmNumber" class="font-mono text-sm sm:text-base font-extrabold text-white">${escHtml(confirmNo)}</span>
+              <div class="text-left sm:text-right bg-[#060609] border border-white/10 rounded-xl px-4 py-2.5">
+                <span class="block text-[9px] font-bold uppercase tracking-widest text-silverMuted">Order Confirmation ID</span>
+                <span id="orderConfirmNumber" class="font-mono text-sm sm:text-base font-extrabold text-white tabular-nums">${escHtml(confirmNo)}</span>
               </div>
             </div>
 
-            <dl class="divide-y divide-white/10 text-xs sm:text-sm">
-              <div class="py-2.5 flex justify-between items-start gap-4">
-                <dt class="text-silverMuted shrink-0">Item Ordered:</dt>
-                <dd class="font-bold text-white text-right">${escHtml(plug.title)} (${escHtml(plug.oemNumber)})</dd>
+            <dl class="divide-y divide-white/[0.08] text-xs sm:text-sm">
+              <div class="py-3 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Part Number:</dt>
+                <dd class="font-bold text-white text-right">${escHtml(plug.oemNumber)}</dd>
               </div>
-              <div class="py-2.5 flex justify-between items-start gap-4">
+              <div class="py-3 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Product Name:</dt>
+                <dd class="font-semibold text-white text-right">${escHtml(plug.title)}</dd>
+              </div>
+              <div class="py-3 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Quantity:</dt>
-                <dd class="font-semibold text-white text-right">${orderData.qty} ${orderData.qty === 1 ? 'Set' : 'Sets'} (${escHtml(plug.packLabel)})</dd>
+                <dd class="font-semibold text-white text-right tabular-nums">${orderData.qty} ${orderData.qty === 1 ? 'Set' : 'Sets'} (${escHtml(plug.packLabel)})</dd>
               </div>
-              <div class="py-2.5 flex justify-between items-start gap-4">
-                <dt class="text-silverMuted shrink-0">Total Paid:</dt>
-                <dd class="font-extrabold text-emerald-400 text-right">${escHtml(orderData.totalFormatted)}</dd>
+              <div class="py-3 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Total:</dt>
+                <dd class="font-extrabold text-white text-right tabular-nums">${escHtml(orderData.totalFormatted)}</dd>
               </div>
-              <div class="py-2.5 flex justify-between items-start gap-4">
-                <dt class="text-silverMuted shrink-0">Vehicle Fitment:</dt>
+              <div class="py-3 flex justify-between items-start gap-4">
+                <dt class="text-silverMuted shrink-0">Vehicle Details:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.make)} ${escHtml(orderData.model)} &bull; ${escHtml(orderData.year)} &bull; ${escHtml(orderData.engine)}</dd>
               </div>
-              <div class="py-2.5 flex justify-between items-start gap-4">
+              <div class="py-3 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Chassis / VIN:</dt>
                 <dd class="font-mono font-semibold text-white text-right">${escHtml(orderData.vin || 'Not provided')}</dd>
               </div>
-              <div class="py-2.5 flex justify-between items-start gap-4">
+              <div class="py-3 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Customer &amp; Phone:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.fullName)} &bull; ${escHtml(orderData.phone)}</dd>
               </div>
-              <div class="py-2.5 flex justify-between items-start gap-4">
+              <div class="py-3 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Delivery Address:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.address)}</dd>
               </div>
             </dl>
 
             <div class="pt-2 space-y-3">
-              <a id="forwardReceiptWhatsappBtn" href="${waForwardUrl}" target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5">
+              <a id="reopenOrderWhatsappBtn" href="${waUrl}" target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5">
                 <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
-                <span>Forward Receipt to WhatsApp</span>
+                <span>Reopen / Re-send on WhatsApp</span>
               </a>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <button type="button" id="thankYouBackToSpecsBtn" class="pill-white-3d text-xs font-extrabold uppercase tracking-wider py-3 px-4">
+                <button type="button" id="orderSentBackToSpecsBtn" class="pill-white-3d text-xs font-extrabold uppercase tracking-wider py-3 px-4">
                   &larr; Back to Part Specs
                 </button>
-                <button type="button" id="thankYouContinueBtn" class="liquid-glass-btn text-white text-xs font-extrabold uppercase tracking-wider py-3 px-4 rounded-full">
+                <button type="button" id="orderSentBrowseBtn" class="liquid-glass-btn text-white text-xs font-extrabold uppercase tracking-wider py-3 px-4 rounded-full">
                   Browse All Plugs
                 </button>
               </div>
@@ -7916,86 +7885,15 @@
           </div>
         `;
 
-        const backSpecsBtn = thankYouMount.querySelector('#thankYouBackToSpecsBtn');
+        const backSpecsBtn = orderConfirmMount.querySelector('#orderSentBackToSpecsBtn');
         if (backSpecsBtn) backSpecsBtn.addEventListener('click', backToSpecsFromCheckout);
-        const browseBtn = thankYouMount.querySelector('#thankYouContinueBtn');
+        const browseBtn = orderConfirmMount.querySelector('#orderSentBrowseBtn');
         if (browseBtn) browseBtn.addEventListener('click', () => showPage('catalogue', null, true));
 
         window.scrollTo({ top: 0, behavior: 'smooth' });
       };
 
-      // Primary Action: Pay Now (Card / MoMo / Apple Pay) via Paystack InlineJS v2
-      if (paystackBtn) {
-        paystackBtn.addEventListener('click', () => {
-          playLuxuryMicroTap();
-          const data = validateCheckoutForm();
-          if (!data) return;
-
-          const PaystackCtor = window.PaystackPop || (typeof PaystackPop !== 'undefined' ? PaystackPop : null);
-          if (typeof PaystackCtor !== 'function') {
-            showGatewayStatus('Paystack checkout is still loading. Please check your connection and tap Pay Now again, or use Order on WhatsApp below.', true);
-            return;
-          }
-
-          let paymentCompleted = false;
-          let cancelHandled = false;
-          paystackBtn.disabled = true;
-
-          const handleCancelOrClose = () => {
-            if (paymentCompleted || cancelHandled) return;
-            cancelHandled = true;
-            paystackBtn.disabled = false;
-            showGatewayStatus('Payment was cancelled. All your vehicle and delivery details are preserved — tap Pay Now or Order on WhatsApp whenever ready.', false);
-          };
-
-          try {
-            const paystack = new PaystackCtor();
-            // Do NOT restrict channels so Card, Mobile Money, Apple Pay, and all live account channels appear automatically
-            paystack.newTransaction({
-              key: PAYSTACK_PUBLIC_KEY,
-              email: 'orders@mrkash.net',
-              amount: Math.round(data.totalGhs * 100),
-              currency: 'GHS',
-              metadata: {
-                custom_fields: [
-                  { display_name: 'Part Number', variable_name: 'part_number', value: plug.oemNumber },
-                  { display_name: 'Product Name', variable_name: 'product_name', value: plug.title },
-                  { display_name: 'Quantity', variable_name: 'quantity', value: `${data.qty} ${data.qty === 1 ? 'Set' : 'Sets'} (${plug.packLabel})` },
-                  { display_name: 'Total (GHS)', variable_name: 'total_ghs', value: data.totalFormatted },
-                  { display_name: 'Customer Name', variable_name: 'customer_name', value: data.fullName },
-                  { display_name: 'Phone Number', variable_name: 'phone_number', value: data.phone },
-                  { display_name: 'Delivery Address', variable_name: 'delivery_address', value: data.address },
-                  { display_name: 'Car Make', variable_name: 'car_make', value: data.make },
-                  { display_name: 'Model', variable_name: 'car_model', value: data.model },
-                  { display_name: 'Year', variable_name: 'year', value: data.year },
-                  { display_name: 'Engine Capacity', variable_name: 'engine_capacity', value: data.engine },
-                  { display_name: 'Optional Chassis/VIN', variable_name: 'optional_chassis_vin', value: data.vin || 'Not provided' }
-                ]
-              },
-              onSuccess(transaction) {
-                paymentCompleted = true;
-                paystackBtn.disabled = false;
-                const rawRef = (transaction && (transaction.reference || transaction.trxref))
-                  ? String(transaction.reference || transaction.trxref)
-                  : generateOrderConfirmationCode().replace(/^KO-/, '');
-                const confirmNo = rawRef.toUpperCase().startsWith('KO-') ? rawRef : `KO-${rawRef}`;
-                renderThankYouReceipt(data, confirmNo, rawRef);
-              },
-              onCancel() {
-                handleCancelOrClose();
-              },
-              onClose() {
-                handleCancelOrClose();
-              }
-            });
-          } catch (err) {
-            paystackBtn.disabled = false;
-            showGatewayStatus('Unable to launch Paystack right now. Please try again or use Order on WhatsApp.', true);
-          }
-        });
-      }
-
-      // Secondary Action: Order on WhatsApp (strictly gated by identical validation)
+      // Single Primary Action: Complete Order on WhatsApp (strictly gated by validation)
       if (whatsappBtn) {
         whatsappBtn.addEventListener('click', () => {
           playLuxuryMicroTap();
@@ -8005,9 +7903,9 @@
           const confirmNo = generateOrderConfirmationCode();
           const waMsg = [
             '*KASH OPTION SPARK PLUG ORDER*',
-            `*Order Confirmation #:* ${confirmNo}`,
+            `*Order Confirmation ID:* ${confirmNo}`,
             `*Part Number:* ${plug.oemNumber}`,
-            `*Product:* ${plug.title}`,
+            `*Product Name:* ${plug.title}`,
             `*Quantity:* ${data.qty} ${data.qty === 1 ? 'Set' : 'Sets'} (${plug.packLabel})`,
             `*Total:* ${data.totalFormatted}`,
             `*Vehicle Details:* ${data.make} ${data.model} • ${data.year} • ${data.engine}`,
@@ -8019,14 +7917,16 @@
             'Please confirm availability and dispatch rider delivery.'
           ].join('\n');
 
-          openWhatsAppUrl(`https://wa.me/233240118846?text=${encodeURIComponent(waMsg)}`);
+          const waUrl = `https://wa.me/233240118846?text=${encodeURIComponent(waMsg)}`;
+          openWhatsAppUrl(waUrl);
+          renderOrderSentConfirmationCard(data, confirmNo, waUrl);
         });
       }
 
-      // Also guard keyboard Enter submission on the form
+      // Guard keyboard Enter submission on the form
       formCard.addEventListener('submit', e => {
         e.preventDefault();
-        if (paystackBtn) paystackBtn.click();
+        if (whatsappBtn) whatsappBtn.click();
       });
     }
 
