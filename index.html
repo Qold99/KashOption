@@ -1669,20 +1669,35 @@
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
     }
+    @keyframes heroPlugGlide {
+      0% {
+        transform: translate3d(-120%, 0, 0) scale(0.95);
+        opacity: 0;
+      }
+      100% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 1;
+      }
+    }
     .hero-plug-masked-img {
       -webkit-mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
       mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
       filter: contrast(1.2) brightness(1.06) saturate(1.06) drop-shadow(0 0 42px rgba(255, 31, 31, 0.34)) drop-shadow(0 18px 34px rgba(0, 0, 0, 0.82));
+      animation: heroPlugGlide 1.1s cubic-bezier(0.16, 1, 0.3, 1);
+      animation-fill-mode: forwards;
+      will-change: transform, opacity;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
     }
     @keyframes heroPlugStudioDrift {
       0% {
-        transform: translate3d(-4px, 4px, 0) scale(1);
+        transform: translate3d(0, 0, 0) scale(1);
       }
       50% {
-        transform: translate3d(3px, -5px, 0) scale(1.022);
+        transform: translate3d(4px, -5px, 0) scale(1.024);
       }
       100% {
-        transform: translate3d(6px, -2px, 0) scale(1.04);
+        transform: translate3d(-3px, 3px, 0) scale(1.04);
       }
     }
     @keyframes heroCrimsonBreath {
@@ -1700,7 +1715,7 @@
       }
     }
     .hero-plug-motion {
-      animation: heroPlugStudioDrift 16s ease-in-out infinite alternate;
+      animation: heroPlugStudioDrift 16s ease-in-out 1.15s infinite alternate;
       will-change: transform;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
@@ -1875,15 +1890,17 @@
       .sales-status-dot::after,
       .sales-avatar-online-dot::after,
       .sales-typing-dots span,
+      .hero-plug-masked-img,
       .hero-plug-motion,
       .hero-crimson-ambient-glow {
         animation: none !important;
         animation-play-state: paused !important;
       }
+      .hero-plug-masked-img,
       .hero-plug-motion,
       .hero-crimson-ambient-glow {
         transform: none !important;
-        opacity: 1;
+        opacity: 1 !important;
         will-change: auto;
       }
     }
@@ -2150,10 +2167,10 @@
     <div id="home" data-page="home" class="page-view">
 
       <!-- Minimalist Apple-Style Obsidian Hero (Seamless Radial-Masked Spark Plug Blend) -->
-      <section class="relative min-h-[86vh] flex flex-col justify-between pt-28 sm:pt-32 pb-12 sm:pb-16 px-4 sm:px-6 lg:px-8 hero-studio-glow overflow-hidden">
+      <section class="relative min-h-[86vh] flex flex-col justify-between pt-28 sm:pt-32 pb-12 sm:pb-16 px-4 sm:px-6 lg:px-8 hero-studio-glow overflow-hidden overflow-x-hidden">
 
         <!-- Seamless Radial-Masked Spark Plug Emerging From Pure #050505 Obsidian Canvas -->
-        <div class="hero-plug-masked-wrap absolute inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+        <div class="hero-plug-masked-wrap absolute inset-0 z-0 pointer-events-none overflow-hidden overflow-x-hidden" aria-hidden="true">
           <div class="hero-crimson-ambient-glow absolute inset-0 bg-[radial-gradient(ellipse_55%_60%_at_76%_44%,rgba(255,31,31,0.22)_0%,rgba(227,24,24,0.12)_38%,rgba(120,10,10,0.05)_58%,transparent_78%)]"></div>
           <div class="absolute right-[-14%] sm:right-[-4%] lg:right-[2%] top-[-4%] sm:top-[2%] w-[92vw] sm:w-[62vw] lg:w-[48vw] max-w-[660px] h-[52vh] sm:h-[70vh] lg:h-[82vh] flex items-center justify-center opacity-55 sm:opacity-80 lg:opacity-90">
             <div data-parallax="0.14" class="w-full h-full flex items-center justify-center">
@@ -2196,7 +2213,7 @@
                 <span aria-hidden="true">&rarr;</span>
               </a>
 
-              <button type="button" onclick="openSalesChat()" class="pill-white-3d text-xs font-extrabold uppercase tracking-widest px-7 py-4 rounded-full text-center flex items-center justify-center gap-2 whitespace-nowrap">
+              <button type="button" id="heroFindPlugsBtn" onclick="openSalesChat()" class="pill-white-3d text-xs font-extrabold uppercase tracking-widest px-7 py-4 rounded-full text-center flex items-center justify-center gap-2 whitespace-nowrap">
                 <span>FIND PLUGS FOR MY CAR</span>
               </button>
             </div>
@@ -3661,6 +3678,73 @@
       } catch (e) {}
     }
 
+    let salesBubbleClearListenerBound = false;
+
+    function doesSalesBubbleOverlapFindPlugsCta() {
+      try {
+        const homeEl = document.getElementById('home');
+        if (!homeEl || homeEl.hidden) return false;
+        const heroBtn = document.getElementById('heroFindPlugsBtn');
+        if (!heroBtn) return false;
+        const rect = heroBtn.getBoundingClientRect();
+        if (rect.width === 0 && rect.height === 0) return false;
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        const vw = window.innerWidth || document.documentElement.clientWidth;
+        const bubbleTopEdge = vh - 116;
+        const bubbleLeftEdge = Math.max(0, vw - 310);
+        return (
+          rect.bottom > bubbleTopEdge &&
+          rect.top < vh &&
+          rect.right > bubbleLeftEdge
+        );
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function tryShowSalesBubbleNow() {
+      if (salesBubbleDismissed || isCheckoutPageActive()) return false;
+      const widgetEl = document.getElementById('salesRepWidget');
+      const bubbleEl = document.getElementById('salesSpeechBubble');
+      if (
+        !bubbleEl ||
+        !widgetEl ||
+        !widgetEl.classList.contains('is-visible') ||
+        widgetEl.classList.contains('is-chat-open')
+      ) {
+        return false;
+      }
+      if (doesSalesBubbleOverlapFindPlugsCta()) {
+        return false;
+      }
+      bubbleEl.classList.add('is-bubble-open');
+      markSalesBubbleSeenInSession();
+      unbindSalesBubbleClearListener();
+      return true;
+    }
+
+    function onScrollCheckSalesBubbleClear() {
+      if (salesBubbleDismissed) {
+        unbindSalesBubbleClearListener();
+        return;
+      }
+      tryShowSalesBubbleNow();
+    }
+
+    function bindSalesBubbleClearListener() {
+      if (salesBubbleClearListenerBound || salesBubbleDismissed) return;
+      salesBubbleClearListenerBound = true;
+      window.addEventListener('scroll', onScrollCheckSalesBubbleClear, { passive: true });
+      window.addEventListener('resize', onScrollCheckSalesBubbleClear, { passive: true });
+    }
+
+    function unbindSalesBubbleClearListener() {
+      if (!salesBubbleClearListenerBound) return;
+      salesBubbleClearListenerBound = false;
+      window.removeEventListener('scroll', onScrollCheckSalesBubbleClear);
+      window.removeEventListener('resize', onScrollCheckSalesBubbleClear);
+    }
+
     function scheduleSalesBubbleReveal() {
       if (salesBubbleDismissed || isCheckoutPageActive()) return;
       const bubbleEl = document.getElementById('salesSpeechBubble');
@@ -3670,16 +3754,8 @@
       }
       salesBubbleDelayTimer = window.setTimeout(() => {
         salesBubbleDelayTimer = null;
-        const widgetEl = document.getElementById('salesRepWidget');
-        if (
-          !salesBubbleDismissed &&
-          !isCheckoutPageActive() &&
-          widgetEl &&
-          widgetEl.classList.contains('is-visible') &&
-          !widgetEl.classList.contains('is-chat-open')
-        ) {
-          bubbleEl.classList.add('is-bubble-open');
-          markSalesBubbleSeenInSession();
+        if (!tryShowSalesBubbleNow() && !salesBubbleDismissed) {
+          bindSalesBubbleClearListener();
         }
       }, 600);
     }
