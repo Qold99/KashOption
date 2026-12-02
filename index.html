@@ -855,8 +855,9 @@
 
     /* Studio Hero Lighting */
     .hero-studio-glow {
-      background: radial-gradient(circle at 50% 18%, rgba(255, 255, 255, 0.04) 0%, transparent 65%),
-                  radial-gradient(circle at 75% 32%, rgba(227, 24, 24, 0.05) 0%, transparent 55%);
+      background:
+        radial-gradient(ellipse 46% 58% at 75% 44%, rgba(227, 24, 24, 0.24) 0%, rgba(184, 15, 15, 0.10) 42%, transparent 72%),
+        radial-gradient(circle at 75% 42%, rgba(255, 31, 31, 0.14) 0%, transparent 52%);
     }
 
     /* ================= ISOLATED PAGE VIEWS ================= */
@@ -1671,7 +1672,46 @@
     .hero-plug-masked-img {
       -webkit-mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
       mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
-      filter: contrast(1.18) brightness(1.05) saturate(1.02) drop-shadow(0 16px 32px rgba(0, 0, 0, 0.8));
+      filter: contrast(1.2) brightness(1.06) saturate(1.06) drop-shadow(0 0 42px rgba(255, 31, 31, 0.34)) drop-shadow(0 18px 34px rgba(0, 0, 0, 0.82));
+    }
+    @keyframes heroPlugStudioDrift {
+      0% {
+        transform: translate3d(-4px, 4px, 0) scale(1);
+      }
+      50% {
+        transform: translate3d(3px, -5px, 0) scale(1.022);
+      }
+      100% {
+        transform: translate3d(6px, -2px, 0) scale(1.04);
+      }
+    }
+    @keyframes heroCrimsonBreath {
+      0% {
+        opacity: 0.74;
+        transform: translate3d(0, 0, 0) scale(0.985);
+      }
+      50% {
+        opacity: 0.96;
+        transform: translate3d(-5px, -3px, 0) scale(1.025);
+      }
+      100% {
+        opacity: 1;
+        transform: translate3d(4px, 2px, 0) scale(1.055);
+      }
+    }
+    .hero-plug-motion {
+      animation: heroPlugStudioDrift 16s ease-in-out infinite alternate;
+      will-change: transform;
+      transform: translate3d(0, 0, 0);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .hero-crimson-ambient-glow {
+      animation: heroCrimsonBreath 16s ease-in-out infinite alternate;
+      will-change: transform, opacity;
+      transform: translate3d(0, 0, 0);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
     }
     .catalogue-card-interactive {
       cursor: pointer;
@@ -1834,8 +1874,17 @@
       .sales-msg-enter,
       .sales-status-dot::after,
       .sales-avatar-online-dot::after,
-      .sales-typing-dots span {
-        animation: none;
+      .sales-typing-dots span,
+      .hero-plug-motion,
+      .hero-crimson-ambient-glow {
+        animation: none !important;
+        animation-play-state: paused !important;
+      }
+      .hero-plug-motion,
+      .hero-crimson-ambient-glow {
+        transform: none !important;
+        opacity: 1;
+        will-change: auto;
       }
     }
   </style>
@@ -2105,10 +2154,12 @@
 
         <!-- Seamless Radial-Masked Spark Plug Emerging From Pure #050505 Obsidian Canvas -->
         <div class="hero-plug-masked-wrap absolute inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
-          <div class="absolute inset-0 bg-[radial-gradient(ellipse_55%_60%_at_76%_44%,rgba(255,255,255,0.05)_0%,rgba(227,24,24,0.04)_44%,transparent_76%)]"></div>
+          <div class="hero-crimson-ambient-glow absolute inset-0 bg-[radial-gradient(ellipse_55%_60%_at_76%_44%,rgba(255,31,31,0.22)_0%,rgba(227,24,24,0.12)_38%,rgba(120,10,10,0.05)_58%,transparent_78%)]"></div>
           <div class="absolute right-[-14%] sm:right-[-4%] lg:right-[2%] top-[-4%] sm:top-[2%] w-[92vw] sm:w-[62vw] lg:w-[48vw] max-w-[660px] h-[52vh] sm:h-[70vh] lg:h-[82vh] flex items-center justify-center opacity-55 sm:opacity-80 lg:opacity-90">
             <div data-parallax="0.14" class="w-full h-full flex items-center justify-center">
-              <img src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" class="hero-plug-masked-img w-full h-full object-contain object-center">
+              <div class="hero-plug-motion w-full h-full flex items-center justify-center">
+                <img src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" class="hero-plug-masked-img w-full h-full object-contain object-center">
+              </div>
             </div>
           </div>
           <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/80 lg:via-[#050505]/55 to-transparent"></div>
@@ -2153,28 +2204,6 @@
           </div>
         </div>
 
-        <!-- Hero Section Ends Above B2B Trade Callout -->
-      </section>
-
-      <!-- Architectural Commercial B2B Wholesale Callout -->
-      <section class="pb-8 sm:pb-12 pt-2 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="bg-[#0E0E10] border border-[#222225] rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div class="max-w-2xl">
-            <span class="text-[10px] font-bold uppercase tracking-widest text-[#E31818] block mb-2">Trade &amp; Wholesale Supply</span>
-            <h2 class="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-white mb-2">
-              BUY WHOLESALE. GET TRADE PRICING.
-            </h2>
-            <p class="text-xs sm:text-sm text-silverMuted leading-relaxed">
-              Genuine OEM spark plugs for workshops, mechanics, retailers and fleet operators across Ghana.
-            </p>
-          </div>
-          <div class="shrink-0">
-            <a href="#wholesale-quote" class="w-full sm:w-auto bg-[#E31818] hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-6 py-3.5 rounded-xl inline-flex items-center justify-center gap-2.5 whitespace-nowrap">
-              <span>REQUEST WHOLESALE PRICING</span>
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-          </div>
-        </div>
       </section>
 
       <!-- Compact Mobile-First E-Commerce Storefront Catalogue (4 Shuffled Items — 1 Per Brand — by Default) -->
@@ -2232,32 +2261,22 @@
         </div>
       </section>
 
-      <!-- Architectural Commercial Overview Showcase Card -->
-      <section class="pb-20 sm:pb-28 pt-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="flagship-showcase-card p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
-          <div class="scroll-reveal relative z-10 flex items-center gap-6 max-w-2xl" data-reveal="fade-up">
-            <div class="hidden sm:flex items-center justify-center shrink-0 relative">
-              <img src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Spark Plugs Dealer" class="relative h-24 w-auto object-contain filter drop-shadow-[0_14px_24px_rgba(0,0,0,0.65)]">
-            </div>
-            <div>
-              <div class="inline-flex items-center gap-2 mb-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#E31818]" aria-hidden="true"></span>
-                <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed">COMMERCIAL RELIABILITY</span>
-              </div>
-              <h2 class="text-xl sm:text-2xl lg:text-[26px] font-extrabold uppercase tracking-tight text-white mb-2.5 leading-snug">
-                ORIGINAL IRIDIUM &amp; WHOLESALE SPARK PLUGS GHANA
-              </h2>
-              <p class="text-xs sm:text-sm text-silverMuted leading-relaxed">
-                Direct-sourced OEM spark plugs in Accra for retail drivers, workshops, and stockists&mdash;backed by same-day nationwide dispatch and trade carton pricing.
-              </p>
-            </div>
+      <!-- Architectural Commercial B2B Wholesale Callout -->
+      <section class="pb-16 sm:pb-24 pt-2 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-[#0E0E10] border border-[#222225] rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#E31818] block mb-2">Trade &amp; Wholesale Supply</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-white mb-2">
+              BUY WHOLESALE. GET TRADE PRICING.
+            </h2>
+            <p class="text-xs sm:text-sm text-silverMuted leading-relaxed">
+              Genuine OEM spark plugs for workshops, mechanics, retailers and fleet operators across Ghana.
+            </p>
           </div>
-          <div class="scroll-reveal relative z-10 flex flex-wrap sm:flex-nowrap items-center gap-3.5 w-full md:w-auto" data-reveal="fade-up" data-reveal-delay="100">
-            <a href="#catalogue" class="flagship-pill-white text-xs font-extrabold uppercase tracking-wider px-7 py-3.5 rounded-full whitespace-nowrap text-center flex-1 sm:flex-initial">
-              OPEN CATALOGUE
-            </a>
-            <a href="#fitment-finder" class="flagship-pill-crimson text-xs font-extrabold uppercase tracking-wider px-7 py-3.5 rounded-full whitespace-nowrap text-center flex-1 sm:flex-initial">
-              VERIFY FITMENT
+          <div class="shrink-0">
+            <a href="#wholesale" class="w-full sm:w-auto bg-[#E31818] hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-6 py-3.5 rounded-xl inline-flex items-center justify-center gap-2.5 whitespace-nowrap">
+              <span>REQUEST WHOLESALE PRICING</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
@@ -2467,25 +2486,17 @@
     <section id="wholesale" data-page="wholesale" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 bg-[#050505]" hidden>
       <div class="max-w-7xl mx-auto">
 
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 scroll-reveal" data-reveal="headline">
-          <div class="max-w-3xl">
-            <div class="flex items-center gap-2 mb-3">
-              <span class="accent-indicator"></span>
-              <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Wholesale Trade &bull; Commercial Fleet, Workshop &amp; Dealer Supply</span>
-            </div>
-            <h2 class="text-3xl sm:text-5xl font-extrabold uppercase text-white tracking-tight mb-4">
-              Built for the Trade. Priced for Volume.
-            </h2>
-            <p class="text-xs sm:text-sm text-silverMuted leading-relaxed">
-              KASH OPTION supplies genuine factory-sealed spark plug cartons to auto repair workshops, independent certified mechanics, commercial fleet operators, and retail parts dealers across Abossey Okai, Tema, Kumasi Magazine, Takoradi, Tamale, and all 16 regions of Ghana.
-            </p>
+        <div class="max-w-3xl mb-10 scroll-reveal" data-reveal="headline">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="accent-indicator"></span>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Wholesale Trade &bull; Commercial Fleet, Workshop &amp; Dealer Supply</span>
           </div>
-          <div class="w-full lg:w-auto shrink-0">
-            <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%20Trade%20Desk%2C%20I%20would%20like%20to%20open%20a%20wholesale%20bulk%20order%20inquiry." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-6 py-3.5 rounded-xl inline-flex items-center justify-center text-center gap-2.5 whitespace-nowrap">
-              <i class="fab fa-whatsapp text-base shrink-0" aria-hidden="true"></i>
-              <span>WHATSAPP BULK TRADE DESK</span>
-            </a>
-          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase text-white tracking-tight mb-4">
+            Built for the Trade. Priced for Volume.
+          </h2>
+          <p class="text-xs sm:text-sm text-silverMuted leading-relaxed">
+            KASH OPTION supplies genuine factory-sealed spark plug cartons to auto repair workshops, independent certified mechanics, commercial fleet operators, and retail parts dealers across Abossey Okai, Tema, Kumasi Magazine, Takoradi, Tamale, and all 16 regions of Ghana.
+          </p>
         </div>
 
         <!-- Trade Qualification, Brands, Restock & Distribution Overview -->
@@ -2494,7 +2505,7 @@
             <span class="text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">Who Qualifies</span>
             <h3 class="text-sm font-extrabold uppercase text-white mb-2">Workshops, Mechanics &amp; Fleets</h3>
             <p class="text-silverMuted leading-relaxed">
-              Licensed repair garages, mobile mechanics, ride-hailing/corporate fleet depots, and spare-parts retailers stocking high-turnover OEM lines.
+              Auto shops and mobile mechanics, ride-hailing/corporate fleet depots, and spare-parts retailers stocking high-turnover OEM lines.
             </p>
           </div>
           <div class="bg-[#0E0E10] border border-[#222225] p-6 rounded-2xl">
@@ -2520,65 +2531,45 @@
           </div>
         </div>
 
-        <!-- 3 Tier Volume & MOQ Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <!-- 2 Tier Wholesale Volume & MOQ Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
 
           <div class="scroll-reveal h-full" data-reveal="fade-up" data-reveal-delay="0">
-            <div class="bg-[#0E0E10] border border-[#222225] hover:border-[#323238] transition-colors p-6 rounded-2xl flex flex-col justify-between h-full">
-              <div>
-                <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-1.5">Tier 01 &bull; Starter Pack</span>
-                <h3 class="text-xl font-bold uppercase text-white mb-2">Single Pack &mdash; 4 Pieces</h3>
-                <p class="text-xs text-silverMuted leading-relaxed mb-5">
-                  Pre-gapped factory 4-piece pack for individual bay jobs, sample bench testing, or immediate customer repairs.
-                </p>
-                <div class="border-t border-[#222225] pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
-                  <div class="flex justify-between gap-2"><span>MOQ:</span><strong class="text-white">1 Pack (4 Pieces)</strong></div>
-                  <div class="flex justify-between gap-2"><span>Target:</span><strong class="text-white">Mechanics &bull; Trial Orders</strong></div>
-                  <div class="flex justify-between gap-2"><span>Dispatch:</span><strong class="text-white">Same-Day Accra / Regional</strong></div>
-                </div>
-              </div>
-              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20requesting%20a%20quote%20for%20a%204-piece%20starter%20pack%20of%20genuine%20OEM%20spark%20plugs." target="_blank" rel="noopener noreferrer" class="w-full liquid-glass-btn hover:bg-white hover:text-black text-white text-xs font-bold uppercase tracking-wider py-3 rounded-xl text-center">
-                Request Pack Pricing
-              </a>
-            </div>
-          </div>
-
-          <div class="scroll-reveal h-full" data-reveal="fade-up" data-reveal-delay="100">
             <div class="bg-[#0E0E10] border border-[#222225] border-t-2 border-t-[#E31818] hover:border-[#323238] hover:border-t-[#E31818] transition-colors p-6 rounded-2xl flex flex-col justify-between h-full">
               <div>
-                <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-1.5">Tier 02 &bull; Most Popular Trade MOQ</span>
-                <h3 class="text-xl font-bold uppercase text-white mb-2">Workshop Carton &mdash; 40 Plugs / 10 Packs</h3>
+                <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-1.5">Tier 01 &bull; Most Popular Trade MOQ</span>
+                <h3 class="text-xl font-bold uppercase text-white mb-2">Workshop Supply &mdash; 10 Sets (40 Pieces)</h3>
                 <p class="text-xs text-silverMuted leading-relaxed mb-5">
-                  10 packs (40 pieces) of fast-moving Toyota DENSO (SC20HR11 / SC16HR11 / SK20R11), Honda NGK (12290-542-A01), or Hyundai &amp; Kia MOBIS (18846-10060). Mixed SKUs permitted.
+                  10 sets (40 pieces / 4 boxes of 10 plugs) of fast-moving Toyota DENSO (SC20HR11 / SC16HR11 / SK20R11), Honda NGK (12290-542-A01), or Hyundai &amp; Kia MOBIS (18846-10060). Mixed SKUs permitted.
                 </p>
                 <div class="border-t border-[#222225] pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
-                  <div class="flex justify-between gap-2"><span>Wholesale MOQ:</span><strong class="text-white">10 Packs (40 Plugs)</strong></div>
-                  <div class="flex justify-between gap-2"><span>Target:</span><strong class="text-white">Workshops &bull; Mechanics</strong></div>
+                  <div class="flex justify-between gap-2"><span>Wholesale MOQ:</span><strong class="text-white">10 Sets (40 Pieces / 4 Boxes of 10 Plugs)</strong></div>
+                  <div class="flex justify-between gap-2"><span>Target:</span><strong class="text-white">Auto Shops &bull; Mechanics</strong></div>
                   <div class="flex justify-between gap-2"><span>Restock:</span><strong class="text-white">Scheduled Repeat Accounts</strong></div>
                 </div>
               </div>
-              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20requesting%20wholesale%20pricing%20for%20a%20Workshop%20Carton%20(10%20packs%20%2F%2040%20plugs)." target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-bold uppercase tracking-wider py-3 rounded-xl text-center">
+              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20requesting%20wholesale%20pricing%20for%20Tier%2001%20Workshop%20Supply%20(10%20sets%20%2F%2040%20pieces%20%2F%204%20boxes%20of%2010%20plugs)." target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-bold uppercase tracking-wider py-3 rounded-xl text-center">
                 Request Workshop Rate
               </a>
             </div>
           </div>
 
-          <div class="scroll-reveal h-full" data-reveal="fade-up" data-reveal-delay="200">
+          <div class="scroll-reveal h-full" data-reveal="fade-up" data-reveal-delay="100">
             <div class="bg-[#0E0E10] border border-[#222225] hover:border-[#323238] transition-colors p-6 rounded-2xl flex flex-col justify-between h-full">
               <div>
-                <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-1.5">Tier 03 &bull; Distributor Supply</span>
-                <h3 class="text-xl font-bold uppercase text-white mb-2">Distributor Master Case &mdash; 200 Plugs / 50 Packs</h3>
+                <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-1.5">Tier 02 &bull; Distributor Supply</span>
+                <h3 class="text-xl font-bold uppercase text-white mb-2">Distributor Supply &mdash; 25 Sets (100 Pieces)</h3>
                 <p class="text-xs text-silverMuted leading-relaxed mb-5">
-                  Built for spare-parts stores in Abossey Okai / Kumasi Magazine and commercial fleet depots. Deepest margin protection with priority stock reservation.
+                  25 sets (100 pieces / 10 boxes of 10 plugs) built for spare-parts retailers in Abossey Okai / Kumasi Magazine and commercial fleet depots. Deepest margin protection with priority stock reservation.
                 </p>
                 <div class="border-t border-[#222225] pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
-                  <div class="flex justify-between gap-2"><span>Minimum Order:</span><strong class="text-white">50 Packs (200 Plugs)</strong></div>
+                  <div class="flex justify-between gap-2"><span>Minimum Order:</span><strong class="text-white">25 Sets (100 Pieces / 10 Boxes of 10 Plugs)</strong></div>
                   <div class="flex justify-between gap-2"><span>Target:</span><strong class="text-white">Parts Dealers &bull; Fleets</strong></div>
                   <div class="flex justify-between gap-2"><span>Logistics:</span><strong class="text-white">Priority Regional Dispatch</strong></div>
                 </div>
               </div>
-              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20inquiring%20about%20Distributor%20Master%20Case%20pricing%20(50%20packs%20%2F%20200%20plugs)." target="_blank" rel="noopener noreferrer" class="w-full liquid-glass-btn hover:bg-white hover:text-black text-white text-xs font-bold uppercase tracking-wider py-3 rounded-xl text-center">
-                Request Master Case Quote
+              <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20inquiring%20about%20Tier%2002%20Distributor%20Supply%20pricing%20(25%20sets%20%2F%20100%20pieces%20%2F%2010%20boxes%20of%2010%20plugs)." target="_blank" rel="noopener noreferrer" class="w-full liquid-glass-btn hover:bg-white hover:text-black text-white text-xs font-bold uppercase tracking-wider py-3 rounded-xl text-center">
+                Request Distributor Rate
               </a>
             </div>
           </div>
@@ -2610,9 +2601,9 @@
                 <label for="wsVolume" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-2">Requested Volume &amp; Restock</label>
                 <div class="relative">
                   <select id="wsVolume" required class="w-full appearance-none bg-[#121214] border border-[#222225] focus:border-porscheRed text-white rounded-xl px-3.5 pr-9 py-3 text-base outline-none transition-colors text-ellipsis cursor-pointer">
-                    <option value="Workshop Carton (40 Plugs / 10 Packs)">Workshop Carton (40 Plugs / 10 Packs)</option>
-                    <option value="Multi-Carton (80 - 120 Plugs)">Multi-Carton (80 - 120 Plugs)</option>
-                    <option value="Distributor Master Case (200 Plugs / 50 Packs)">Distributor Master Case (200 Plugs / 50 Packs)</option>
+                    <option value="10 Sets (40 Pieces / 4 Boxes of 10 Plugs)">10 Sets (40 Pieces / 4 Boxes of 10 Plugs)</option>
+                    <option value="20 Sets (80 Pieces / 8 Boxes of 10 Plugs)">20 Sets (80 Pieces / 8 Boxes of 10 Plugs)</option>
+                    <option value="25 Sets (100 Pieces / 10 Boxes of 10 Plugs)">25 Sets (100 Pieces / 10 Boxes of 10 Plugs)</option>
                     <option value="Recurring Monthly Fleet Restock">Recurring Monthly Fleet Restock</option>
                   </select>
                   <span aria-hidden="true" class="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-zinc-400 text-xs">&#9662;</span>
@@ -7766,22 +7757,11 @@
         closeSalesChat();
       }
 
-      // Reset cleanly to top on route swaps (or scroll directly to quote form on #wholesale-quote)
-      if (normalizedKey === 'wholesale-quote') {
-        const quoteEl = document.getElementById('wholesale-quote');
-        if (quoteEl && typeof quoteEl.scrollIntoView === 'function') {
-          window.requestAnimationFrame(() => {
-            quoteEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          });
-        } else {
-          window.scrollTo({ top: 0, behavior: 'instant' });
-        }
-      } else {
-        window.scrollTo({
-          top: 0,
-          behavior: isSamePage && !brandFilter && !matchedProduct && !matchedCheckoutProduct && !matchedGuide ? 'smooth' : 'instant'
-        });
-      }
+      // Reset cleanly to top on every route transition (including #wholesale and #wholesale-quote)
+      window.scrollTo({
+        top: 0,
+        behavior: isSamePage && !brandFilter && !matchedProduct && !matchedCheckoutProduct && !matchedGuide ? 'smooth' : 'instant'
+      });
       updateSalesRepVisibility();
 
       // Update browser history using clean indexable paths when served over http(s)
