@@ -582,7 +582,7 @@
       touch-action: pan-y;
       user-select: none;
       -webkit-user-select: none;
-      background: #07070A;
+      background: #F4F4F6;
     }
     .kash-gallery-track {
       display: flex;
@@ -596,14 +596,21 @@
       width: 100%;
       height: 100%;
       position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
     .kash-gallery-slide img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       object-position: center;
+      padding: 8px;
       display: block;
       pointer-events: none;
+    }
+    .kash-gallery-detail .kash-gallery-slide img {
+      padding: 12px;
     }
     .kash-gallery-arrow {
       position: absolute;
@@ -613,8 +620,9 @@
       width: 26px;
       height: 26px;
       border-radius: 9999px;
-      background: rgba(5, 5, 8, 0.78);
+      background: rgba(12, 12, 16, 0.84);
       border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
       color: #FFFFFF;
       display: flex;
       align-items: center;
@@ -635,8 +643,8 @@
       opacity: 1;
       pointer-events: auto;
     }
-    .kash-gallery-arrow.prev { left: 6px; }
-    .kash-gallery-arrow.next { right: 6px; }
+    .kash-gallery-arrow.prev { left: 8px; }
+    .kash-gallery-arrow.next { right: 8px; }
     .kash-product-card,
     .product-item.hover-lift {
       position: relative;
@@ -693,22 +701,23 @@
     .kash-gallery-dots {
       position: absolute;
       left: 50%;
-      bottom: 6px;
+      bottom: 8px;
       transform: translateX(-50%);
       z-index: 4;
       display: flex;
       align-items: center;
       gap: 4px;
-      padding: 3px 6px;
+      padding: 3px 7px;
       border-radius: 9999px;
-      background: rgba(5, 5, 8, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(12, 12, 16, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
     }
     .kash-gallery-dot {
       width: 5px;
       height: 5px;
       border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.36);
+      background: rgba(255, 255, 255, 0.42);
       border: none;
       padding: 0;
       cursor: pointer;
@@ -722,16 +731,17 @@
     }
     .kash-gallery-counter {
       position: absolute;
-      top: 6px;
-      right: 6px;
+      top: 8px;
+      right: 8px;
       z-index: 4;
-      padding: 2px 6px;
+      padding: 2px 7px;
       border-radius: 9999px;
-      background: rgba(5, 5, 8, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(12, 12, 16, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
       font-size: 9px;
       font-weight: 700;
-      color: #E4E4E7;
+      color: #F4F4F5;
       letter-spacing: 0.04em;
       pointer-events: none;
     }
@@ -747,14 +757,15 @@
     .kash-gallery-detail .kash-gallery-arrow.next { right: 10px; }
     .kash-gallery-expand-btn {
       position: absolute;
-      right: 10px;
-      bottom: 10px;
+      right: 8px;
+      bottom: 8px;
       z-index: 5;
-      width: 32px;
-      height: 32px;
+      width: 30px;
+      height: 30px;
       border-radius: 9999px;
-      background: rgba(5, 5, 8, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(12, 12, 16, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
       color: #FFFFFF;
       display: inline-flex;
       align-items: center;
@@ -777,19 +788,19 @@
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 8px;
-      margin-top: 10px;
+      margin-top: 8px;
     }
     .kash-gallery-thumb {
       aspect-ratio: 4 / 3;
       border-radius: 10px;
       overflow: hidden;
-      border: 1.5px solid rgba(255, 255, 255, 0.12);
-      background: #07070A;
-      padding: 0;
+      border: 1.5px solid #2A2A2E;
+      background: #F4F4F6;
+      padding: 4px;
       cursor: pointer;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
-      opacity: 0.68;
+      opacity: 0.78;
       transition: border-color 180ms ease, opacity 180ms ease, transform 180ms ease;
     }
     .kash-gallery-thumb.is-active {
@@ -805,7 +816,8 @@
     .kash-gallery-thumb img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      object-position: center;
       display: block;
     }
     /* Full-Screen Product Image Lightbox */
@@ -2361,19 +2373,19 @@
     </section>
 
     <!-- ================= DISCRETE PAGE: PRODUCT SPECIFICATION VIEW ================= -->
-    <section id="product-detail" data-page="product-detail" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" hidden>
-      <div class="mb-7 flex flex-wrap items-center justify-between gap-3">
-        <button type="button" id="productBackBtn" onclick="backToCatalogueFromProduct()" class="pill-white-3d text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 inline-flex items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+    <section id="product-detail" data-page="product-detail" class="page-view pt-24 sm:pt-28 pb-16 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto" hidden>
+      <div class="mb-4 sm:mb-5 flex items-center justify-between gap-2">
+        <button type="button" id="productBackBtn" onclick="backToCatalogueFromProduct()" class="px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full bg-[#141417] hover:bg-white text-zinc-100 hover:text-[#050505] border border-[#2A2A2E] text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide sm:tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span aria-hidden="true">&larr;</span>
           <span>BACK TO CATALOGUE</span>
         </button>
-        <a href="#plugDetailMoreSection" onclick="event.preventDefault(); const m = document.getElementById('plugDetailMoreSection'); if(m) m.scrollIntoView({ behavior: 'smooth', block: 'start' });" class="liquid-glass-btn text-[11px] font-bold uppercase tracking-wider text-zinc-200 hover:text-white px-4 py-2 rounded-full inline-flex items-center gap-2">
+        <a href="#plugDetailMoreSection" onclick="event.preventDefault(); const m = document.getElementById('plugDetailMoreSection'); if(m) m.scrollIntoView({ behavior: 'smooth', block: 'start' });" class="px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full bg-[#141417] hover:bg-[#1E1E22] text-zinc-300 hover:text-white border border-[#2A2A2E] text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide sm:tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span>Related OEM Plugs</span>
           <span aria-hidden="true">&darr;</span>
         </a>
       </div>
 
-      <div id="plugDetailBody" class="space-y-8"></div>
+      <div id="plugDetailBody" class="space-y-6"></div>
     </section>
 
     <!-- ================= DISCRETE PAGE: STANDALONE KNOWLEDGE ARTICLE VIEW ================= -->
@@ -9434,10 +9446,10 @@
       let activeIndex = 0;
 
       const wrapper = document.createElement('div');
-      wrapper.className = opts.isDetail ? 'space-y-2.5' : '';
+      wrapper.className = opts.isDetail ? 'space-y-2' : 'p-2 pb-0';
 
       const gallery = document.createElement('div');
-      gallery.className = `kash-gallery ${opts.isDetail ? 'kash-gallery-detail aspect-[16/11] rounded-2xl border border-white/15 shadow-[0_14px_38px_rgba(0,0,0,0.65)]' : 'aspect-[4/3] rounded-t-2xl'}`;
+      gallery.className = `kash-gallery ${opts.isDetail ? 'kash-gallery-detail aspect-[4/3] sm:aspect-[14/10] rounded-xl border border-[#222225] shadow-[0_12px_32px_rgba(0,0,0,0.55)]' : 'aspect-[5/4] rounded-xl border border-black/10'}`;
 
       const track = document.createElement('div');
       track.className = 'kash-gallery-track';
@@ -9741,12 +9753,12 @@
       });
 
       const thumbWrap = document.createElement('div');
-      thumbWrap.className = 'w-14 h-14 rounded-xl bg-porscheBlack border border-white/10 overflow-hidden shrink-0';
+      thumbWrap.className = 'w-14 h-14 rounded-xl bg-[#F4F4F6] border border-black/10 overflow-hidden shrink-0 p-1';
       const img = document.createElement('img');
       img.src = (item.images && item.images[0]) || 'https://iili.io/oHVNlFS.png';
       img.alt = buildPlugSeoImageAlt(item);
       img.referrerPolicy = 'no-referrer';
-      img.className = 'w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105';
+      img.className = 'w-full h-full object-contain object-center transition-transform duration-300 group-hover:scale-105';
       thumbWrap.appendChild(img);
 
       const infoWrap = document.createElement('div');
@@ -9788,12 +9800,12 @@
 
       const seoAlt = buildPlugSeoImageAlt(plug);
       const article = document.createElement('article');
-      article.className = 'space-y-8';
+      article.className = 'space-y-6';
 
       // Top Product Photo Gallery (Tap any picture for full-screen view)
       const mediaWrap = document.createElement('div');
       mediaWrap.id = 'plugDetailGalleryWrap';
-      mediaWrap.className = 'max-w-2xl mx-auto w-full';
+      mediaWrap.className = 'max-w-xl mx-auto w-full';
       mediaWrap.appendChild(createSwipeGallery(plug.images, seoAlt, {
         isDetail: true,
         enableLightbox: true,
@@ -9804,7 +9816,7 @@
       // Below Pictures: Eyebrow, Product Title, Woven Compatible Models & Price Strip
       const summaryBlock = document.createElement('div');
       summaryBlock.id = 'plugDetailSummaryBlock';
-      summaryBlock.className = 'pb-6 border-b border-white/10 space-y-4';
+      summaryBlock.className = 'pb-5 border-b border-white/10 space-y-3';
 
       const eyebrowRow = document.createElement('div');
       eyebrowRow.className = 'flex items-center gap-2';
@@ -9843,7 +9855,7 @@
       // Technical OEM Specifications (Minimalist Hairline Spec List — No Repeated Codes or Brand Noise)
       const specCard = document.createElement('div');
       specCard.id = 'plugConsolidatedSpecCard';
-      specCard.className = 'plug-spec-card py-6 space-y-4';
+      specCard.className = 'plug-spec-card py-4 space-y-3';
 
       const specHeader = document.createElement('h4');
       specHeader.className = 'text-xs font-extrabold uppercase tracking-widest text-[#FF1F1F]';
@@ -9863,7 +9875,7 @@
         ['Electrode / Design', plug.electrodeMaterial]
       ].filter(Boolean).forEach(([label, val]) => {
         const row = document.createElement('div');
-        row.className = 'py-3 flex justify-between items-start gap-4';
+        row.className = 'py-2.5 flex justify-between items-start gap-4';
         const dt = document.createElement('dt');
         dt.className = 'text-silverMuted shrink-0';
         dt.textContent = label + ':';
@@ -9881,7 +9893,7 @@
       // Step 1 Primary CTA: Proceed to Dedicated Checkout View + Direct WhatsApp Order Button
       const proceedWrap = document.createElement('div');
       proceedWrap.id = 'plugProceedOrderWrap';
-      proceedWrap.className = 'pt-1 space-y-3';
+      proceedWrap.className = 'pt-0 space-y-2.5';
 
       const proceedBtn = document.createElement('button');
       proceedBtn.type = 'button';
@@ -9925,10 +9937,10 @@
       if (relatedPlugs.length > 0) {
         const moreSection = document.createElement('section');
         moreSection.id = 'plugDetailMoreSection';
-        moreSection.className = 'pt-8 border-t border-white/10 space-y-4';
+        moreSection.className = 'pt-6 border-t border-white/10 space-y-3.5';
 
         const moreHead = document.createElement('div');
-        moreHead.className = 'flex flex-wrap items-center justify-between gap-3';
+        moreHead.className = 'flex flex-wrap items-center justify-between gap-2.5';
         const moreTitle = document.createElement('h4');
         moreTitle.className = 'text-xs sm:text-sm font-extrabold uppercase tracking-wider text-white';
         moreTitle.textContent = `Related & Suggested OEM Spark Plugs (${plug.brand})`;
@@ -9939,16 +9951,16 @@
         moreHead.appendChild(moreHint);
 
         const moreGrid = document.createElement('div');
-        moreGrid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4';
+        moreGrid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5';
         relatedPlugs.forEach(other => {
           moreGrid.appendChild(buildPlugMoreCard(other));
         });
 
         const bottomBackWrap = document.createElement('div');
-        bottomBackWrap.className = 'pt-4 flex justify-start';
+        bottomBackWrap.className = 'pt-2 flex justify-start';
         const bottomBackBtn = document.createElement('button');
         bottomBackBtn.type = 'button';
-        bottomBackBtn.className = 'pill-white-3d text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 inline-flex items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]';
+        bottomBackBtn.className = 'px-3.5 py-2 rounded-full bg-[#141417] hover:bg-white text-zinc-100 hover:text-[#050505] border border-[#2A2A2E] text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]';
         bottomBackBtn.innerHTML = '<span aria-hidden="true">&larr;</span><span>BACK TO CATALOGUE</span>';
         bottomBackBtn.addEventListener('click', backToCatalogueFromProduct);
         bottomBackWrap.appendChild(bottomBackBtn);
@@ -10074,8 +10086,8 @@
       summaryPill.className = 'plug-spec-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4';
       summaryPill.innerHTML = `
         <div class="flex items-center gap-3.5 min-w-0">
-          <div class="w-14 h-14 rounded-xl bg-[#050505] border border-white/15 overflow-hidden shrink-0">
-            <img src="${escHtml((plug.images && plug.images[0]) || 'https://iili.io/oHVNlFS.png')}" alt="${escHtml(buildPlugSeoImageAlt(plug))}" referrerpolicy="no-referrer" class="w-full h-full object-cover">
+          <div class="w-14 h-14 rounded-xl bg-[#F4F4F6] border border-black/10 overflow-hidden shrink-0 p-1">
+            <img src="${escHtml((plug.images && plug.images[0]) || 'https://iili.io/oHVNlFS.png')}" alt="${escHtml(buildPlugSeoImageAlt(plug))}" referrerpolicy="no-referrer" class="w-full h-full object-contain object-center">
           </div>
           <div class="min-w-0">
             <div class="flex flex-wrap items-center gap-2 mb-0.5">
