@@ -1432,22 +1432,33 @@
     }
 
     /* ================= INTERACTIVE SALES FITMENT CHAT POPUP ================= */
-    html.sales-chat-open,
+    html.sales-chat-open {
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
     body.sales-chat-open {
+      position: fixed;
+      left: 0;
+      right: 0;
+      width: 100%;
       overflow: hidden;
       overscroll-behavior: none;
     }
     body.sales-chat-open header,
     body.sales-chat-open main,
-    body.sales-chat-open footer {
+    body.sales-chat-open footer,
+    body.sales-chat-open #kashProductOrderBar {
       pointer-events: none;
       user-select: none;
+      visibility: hidden;
     }
     #salesChatBackdrop {
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
       background: #050505;
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
       z-index: 9998;
       transition:
         opacity 200ms ease,
@@ -1465,7 +1476,7 @@
       left: 0;
       right: 0;
       bottom: 0;
-      width: 100vw;
+      width: 100%;
       height: 100vh;
       height: 100dvh;
       max-height: 100vh;
@@ -1856,9 +1867,14 @@
     }
     /* ================= SEAMLESS OBSIDIAN HERO BLEND & MINIMALIST CATALOGUE ================= */
     #homeHeroFixedBg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
       opacity: var(--hero-bg-opacity, 1);
-      transition: opacity 90ms linear;
-      will-change: opacity;
+      transition: opacity 0.25s ease;
+      will-change: transform, opacity;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
@@ -1883,47 +1899,23 @@
     }
     .hero-plug-masked-img {
       opacity: 1;
+      will-change: transform, opacity;
       -webkit-mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
       mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
-      filter: contrast(1.2) brightness(1.06) saturate(1.06) drop-shadow(0 0 42px rgba(255, 31, 31, 0.34)) drop-shadow(0 18px 34px rgba(0, 0, 0, 0.82));
-      transform: translate3d(0, 0, 0) scale(1);
+      filter: contrast(1.2) brightness(1.06) saturate(1.06) drop-shadow(0 0 42px rgba(255, 31, 31, 0.36)) drop-shadow(0 18px 34px rgba(0, 0, 0, 0.82));
+      transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
     }
-    @keyframes heroPlugStudioDrift {
-      0% {
-        transform: translate3d(0, 0, 0) scale(1);
-      }
-      50% {
-        transform: translate3d(4px, -5px, 0) scale(1.024);
-      }
-      100% {
-        transform: translate3d(-3px, 3px, 0) scale(1.04);
-      }
-    }
-    @keyframes heroCrimsonBreath {
-      0% {
-        opacity: 0.74;
-        transform: translate3d(0, 0, 0) scale(0.985);
-      }
-      50% {
-        opacity: 0.96;
-        transform: translate3d(-5px, -3px, 0) scale(1.025);
-      }
-      100% {
-        opacity: 1;
-        transform: translate3d(4px, 2px, 0) scale(1.055);
-      }
-    }
     .hero-plug-motion {
-      animation: heroPlugStudioDrift 16s ease-in-out infinite alternate;
-      will-change: transform;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
     }
     .hero-crimson-ambient-glow {
-      animation: heroCrimsonBreath 16s ease-in-out infinite alternate;
+      background: radial-gradient(circle at 65% 42%, rgba(227, 24, 24, 0.34) 0%, rgba(160, 12, 12, 0.14) 38%, rgba(5, 5, 5, 0) 72%);
+      opacity: 1;
+      pointer-events: none;
       will-change: transform, opacity;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
@@ -2459,30 +2451,30 @@
   </header>
 
   <main>
-    <!-- ================= ISOLATED LANDING PAGE ================= -->
-    <div id="home" data-page="home" class="page-view relative">
-
-      <!-- Fixed Spark Plug Visual Background Stage (Red Glow Preserved; Foreground Scrolls Over & Dims Smoothly) -->
-      <div id="homeHeroFixedBg" class="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
-        <div class="hero-plug-masked-wrap relative w-full h-full pt-[92px] flex items-center justify-end">
-          <div class="hero-crimson-ambient-glow absolute inset-0 bg-[radial-gradient(ellipse_55%_60%_at_76%_44%,rgba(255,31,31,0.22)_0%,rgba(227,24,24,0.12)_38%,rgba(120,10,10,0.05)_58%,transparent_78%)]"></div>
-          <div class="relative right-[-8%] sm:right-[-2%] lg:right-[2%] w-[88vw] sm:w-[60vw] lg:w-[46vw] max-w-[640px] h-[58vh] sm:h-[66vh] lg:h-[72vh] flex items-center justify-center opacity-90 sm:opacity-95 lg:opacity-100">
-            <div id="heroPlugParallaxWrap" data-parallax="0.14" data-parallax-hero="true" class="w-full h-full flex items-center justify-center">
-              <div class="hero-plug-motion w-full h-full flex items-center justify-center">
-                <img id="heroPlugImg" src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" loading="eager" fetchpriority="high" decoding="sync" class="hero-plug-masked-img w-full h-full object-contain object-center">
-              </div>
+    <!-- Fixed Spark Plug Visual Background Stage (Mounted outside #home page-enter transform so position: fixed never breaks or flickers) -->
+    <div id="homeHeroFixedBg" class="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+      <div class="hero-plug-masked-wrap relative w-full h-full pt-[92px] flex items-center justify-end">
+        <div class="hero-crimson-ambient-glow absolute inset-0"></div>
+        <div class="relative right-[-8%] sm:right-[-2%] lg:right-[2%] w-[88vw] sm:w-[60vw] lg:w-[46vw] max-w-[640px] h-[58vh] sm:h-[66vh] lg:h-[72vh] flex items-center justify-center opacity-95 sm:opacity-100">
+          <div id="heroPlugParallaxWrap" class="w-full h-full flex items-center justify-center">
+            <div class="hero-plug-motion w-full h-full flex items-center justify-center">
+              <img id="heroPlugImg" src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" loading="eager" fetchpriority="high" decoding="sync" referrerpolicy="no-referrer" class="hero-plug-masked-img w-full h-full object-contain object-center">
             </div>
           </div>
-          <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/75 lg:via-[#050505]/45 to-transparent"></div>
-          <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent"></div>
         </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/75 lg:via-[#050505]/45 to-transparent"></div>
+        <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent"></div>
       </div>
+    </div>
 
-      <!-- Minimalist Apple-Style Obsidian Hero (Editorial Copy Scrolls Smoothly Over Fixed Spark Plug Background) -->
-      <section class="relative z-10 min-h-[104vh] sm:min-h-[112vh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 px-4 sm:px-6 lg:px-8 overflow-x-clip">
+    <!-- ================= ISOLATED LANDING PAGE ================= -->
+    <div id="home" data-page="home" class="page-view relative z-[2]">
+
+      <!-- Minimalist Apple-Style Obsidian Hero (Editorial Copy & CTAs Sit Above Fixed Spark Plug Background) -->
+      <section class="relative z-[2] min-h-[104vh] sm:min-h-[112vh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 px-4 sm:px-6 lg:px-8 overflow-x-clip">
 
         <!-- Hero Editorial Copy & Primary CTAs -->
-        <div class="max-w-7xl mx-auto w-full relative z-10 py-6 sm:py-10">
+        <div class="max-w-7xl mx-auto w-full relative z-[2] py-6 sm:py-10">
           <div class="max-w-3xl opacity-100">
 
             <!-- Eyebrow text -->
@@ -2522,7 +2514,7 @@
       </section>
 
       <!-- Compact Mobile-First E-Commerce Storefront Catalogue (6 Shuffled Items Across Manufacturers by Default) -->
-      <section id="homeCatalogueSection" class="relative z-10 pt-6 sm:pt-10 pb-12 sm:pb-20 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <section id="homeCatalogueSection" class="relative z-[2] pt-6 sm:pt-10 pb-12 sm:pb-20 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 gap-4 scroll-reveal" data-reveal="headline">
           <div>
             <div class="flex items-center gap-2 mb-2">
@@ -2724,7 +2716,7 @@
               Don&apos;t Guess Your Spark Plug. Verify Before You Buy.
             </p>
             <p class="text-xs sm:text-sm text-silverMuted leading-relaxed mb-8">
-              Verify your compatible OEM spark plugs instantly using either your 17-character VIN / chassis number or your car make, year, model &amp; engine size below.
+              Enter your 17-character VIN or select your car details below.
             </p>
 
             <div class="space-y-8">
@@ -2744,8 +2736,6 @@
                   </div>
                 </div>
               </form>
-
-              <div class="border-t border-white/[0.07]"></div>
 
               <!-- Form B: Verify by Car Make, Year, Model & Engine -->
               <form id="fitmentVehicleForm" onsubmit="handleVehicleFitmentVerification(event)" class="space-y-3.5">
@@ -2862,10 +2852,10 @@
                 </div>
               </div>
 
-              <div class="pt-4 border-t border-white/[0.07] space-y-2 text-xs text-left max-w-sm mx-auto">
+              <div class="pt-4 space-y-2 text-xs text-left max-w-sm mx-auto">
                 <div class="flex justify-between text-silverMuted"><span>Electrode Technology:</span><strong class="text-white">Fine-Wire Laser Iridium</strong></div>
                 <div class="flex justify-between text-silverMuted"><span>Internal Resistor:</span><strong class="text-white">Calibrated 5.0 k&Omega; Monolithic</strong></div>
-                <div class="flex justify-between text-silverMuted"><span>Technical Verification:</span><strong class="text-white">Free via 024 011 8846</strong></div>
+                <div class="flex justify-between text-silverMuted"><span>Technical Verification:</span><strong class="text-white">Live VIN / OEM Match</strong></div>
               </div>
             </div>
           </div>
@@ -3015,8 +3005,7 @@
 
               <div class="md:col-span-2 pt-2">
                 <button type="submit" class="w-full liquid-cta-primary text-white py-3.5 px-6 rounded-xl text-xs font-extrabold uppercase tracking-widest flex items-center justify-center text-center gap-2">
-                  <i class="fab fa-whatsapp text-sm shrink-0" aria-hidden="true"></i>
-                  <span>WHATSAPP BULK TRADE DESK</span>
+                  <span>Message Wholesale Trade Desk</span>
                 </button>
               </div>
             </form>
@@ -3669,7 +3658,7 @@
       <span class="sales-speech-tail" aria-hidden="true"></span>
     </div>
 
-    <button type="button" onclick="openSalesChat()" aria-haspopup="dialog" aria-controls="salesRepChat" aria-expanded="false" aria-label="Open Kash Auto Sales Bot fitment chat" id="salesRepTriggerBtn" class="sales-avatar-launcher group focus:outline-none focus-visible:ring-2 focus-visible:ring-porscheRed">
+    <button type="button" onclick="openSalesChat()" aria-haspopup="dialog" aria-controls="salesRepChat" aria-expanded="false" aria-label="Open Kash Auto Bot fitment chat" id="salesRepTriggerBtn" class="sales-avatar-launcher group focus:outline-none focus-visible:ring-2 focus-visible:ring-porscheRed">
       <span class="sales-rep-avatar-box">
         <img src="/salesrep.png" alt="KASH OPTION Sales Representative" width="46" height="46" class="sales-rep-avatar-img" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';">
         <span class="sales-ko-fallback" aria-hidden="true">K<span class="text-[#FF1F1F]">O</span></span>
@@ -3691,7 +3680,7 @@
             <span class="sales-ko-fallback" aria-hidden="true">K<span class="text-[#FF1F1F]">O</span></span>
           </div>
           <div class="min-w-0">
-            <h2 id="salesChatTitle" class="text-sm font-extrabold text-white tracking-tight truncate">Kash Auto Sales Bot</h2>
+            <h2 id="salesChatTitle" class="text-sm font-extrabold text-white tracking-tight truncate">Kash Auto Bot</h2>
             <p class="text-[11px] text-zinc-300 flex items-center gap-2 mt-0.5">
               <span class="sales-status-dot" aria-hidden="true"></span>
               <span class="truncate">OEM Spark Plug Specialist</span>
@@ -4453,9 +4442,10 @@
       if (!chatEl) return;
       if (salesChatState.isOpen && window.visualViewport) {
         const vv = window.visualViewport;
+        const clampedHeight = Math.max(320, Math.round(vv.height));
         chatEl.style.top = `${Math.max(0, Math.round(vv.offsetTop || 0))}px`;
-        chatEl.style.height = `${Math.round(vv.height)}px`;
-        chatEl.style.maxHeight = `${Math.round(vv.height)}px`;
+        chatEl.style.height = `${clampedHeight}px`;
+        chatEl.style.maxHeight = `${clampedHeight}px`;
         scrollSalesChatToBottom(false, 0);
       } else {
         chatEl.style.height = '';
@@ -4491,7 +4481,10 @@
         salesLauncherRevealTimer = null;
       }
 
-      salesChatState.savedScrollY = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (!salesChatState.isOpen) {
+        salesChatState.savedScrollY = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+        document.body.style.top = `-${salesChatState.savedScrollY}px`;
+      }
       salesChatState.isOpen = true;
       if (opts.openVin) {
         salesChatState.step = 'chassis';
@@ -4543,6 +4536,8 @@
       if (activeInput && typeof activeInput.blur === 'function') {
         activeInput.blur();
       }
+      const wasOpen = salesChatState.isOpen;
+      const restoreY = salesChatState.savedScrollY || 0;
       salesChatState.isOpen = false;
       salesLauncherUnlocked = true;
       if (salesLauncherRevealTimer) {
@@ -4554,6 +4549,14 @@
       if (backdropEl) backdropEl.classList.remove('is-open');
       document.documentElement.classList.remove('sales-chat-open');
       document.body.classList.remove('sales-chat-open');
+      document.body.style.top = '';
+      if (wasOpen && typeof window.scrollTo === 'function') {
+        try {
+          window.scrollTo({ top: restoreY, left: 0, behavior: 'instant' });
+        } catch (_err) {
+          window.scrollTo(0, restoreY);
+        }
+      }
       if (widgetEl) {
         widgetEl.classList.remove('is-chat-open');
         if (isCheckoutPageActive()) {
@@ -4967,19 +4970,37 @@
       titleLine.className = 'text-xs font-bold text-white leading-snug';
       titleLine.textContent = plugItem.cardTitle || plugItem.title || `${plugItem.brand} ${cleanCode}`;
 
+      const priceRow = document.createElement('div');
+      priceRow.className = 'flex items-baseline gap-1.5 pt-0.5';
+      if (plugItem.priceLabel) {
+        const priceSpan = document.createElement('span');
+        priceSpan.className = 'text-xs font-extrabold text-white tabular-nums';
+        priceSpan.textContent = plugItem.priceLabel;
+        priceRow.appendChild(priceSpan);
+      }
+      if (plugItem.packLabel) {
+        const packSpan = document.createElement('span');
+        packSpan.className = 'text-[10px] text-zinc-400';
+        packSpan.textContent = plugItem.packLabel;
+        priceRow.appendChild(packSpan);
+      }
+
       const actionRow = document.createElement('div');
       actionRow.className = 'flex items-center justify-between gap-2 pt-0.5';
       const brandLabel = document.createElement('span');
       brandLabel.className = 'text-[10px] font-medium text-zinc-400 truncate';
       brandLabel.textContent = plugItem.oemMaker || plugItem.brand || 'Genuine OEM';
       const viewSpan = document.createElement('span');
-      viewSpan.className = 'text-[10px] font-extrabold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors shrink-0';
-      viewSpan.textContent = 'VIEW SPECS \u2192';
+      viewSpan.className = 'text-[10px] font-extrabold uppercase tracking-wider text-[#E31818] group-hover:text-white transition-colors shrink-0';
+      viewSpan.textContent = 'ORDER \u2192';
       actionRow.appendChild(brandLabel);
       actionRow.appendChild(viewSpan);
 
       info.appendChild(eyebrow);
       info.appendChild(titleLine);
+      if (plugItem.priceLabel || plugItem.packLabel) {
+        info.appendChild(priceRow);
+      }
       info.appendChild(actionRow);
 
       card.appendChild(thumbWrap);
@@ -5074,7 +5095,7 @@
         const textShell = createAssistantBubbleShell({ isGrouped: false });
         if (hasSummaryLines) {
           const card = document.createElement('div');
-          card.className = `${safeAssistantText ? 'mb-2.5 pb-2 border-b border-white/15 ' : ''}space-y-1`;
+          card.className = `${safeAssistantText ? 'mb-2.5 pb-1 ' : ''}space-y-1`;
 
           const heading = document.createElement('div');
           heading.className = 'text-[10px] font-bold uppercase tracking-wider text-[#FF1F1F]';
@@ -5141,55 +5162,38 @@
         hasRenderedFirstRow = true;
       }
 
-      // 3. Reference note & WhatsApp CTA in their own SEPARATE block below the cards
-      if (hasPartCaution || shouldShowWaCta) {
+      // 3. Clean business CTA in its own SEPARATE block below the cards
+      if (shouldShowWaCta) {
         const actionShell = createAssistantBubbleShell({
           isGrouped: hasRenderedFirstRow,
           widthClass: 'max-w-[92%] sm:max-w-[84%]'
         });
 
-        if (hasPartCaution) {
-          const cautionBox = document.createElement('p');
-          cautionBox.className = 'sales-part-caution text-[11px] leading-relaxed text-zinc-400';
-          cautionBox.textContent = 'Note: Suggested part numbers are for reference only. Our human WhatsApp team will confirm exact VIN/chassis fitment before dispatch.';
-          actionShell.bubble.appendChild(cautionBox);
-        }
+        const ctaWrap = document.createElement('div');
 
-        if (shouldShowWaCta) {
-          const ctaWrap = document.createElement('div');
-          ctaWrap.className = hasPartCaution ? 'mt-2.5' : '';
+        const waPrefill = (detailsObj && detailsObj.whatsappPrefill) || buildVehicleWhatsAppPrefill('order');
+        const waHref = `https://wa.me/233240118846?text=${encodeURIComponent(waPrefill)}`;
+        const waInlineLink = document.createElement('a');
+        waInlineLink.href = waHref;
+        waInlineLink.target = '_blank';
+        waInlineLink.rel = 'noopener noreferrer';
 
-          const waPrefill = (detailsObj && detailsObj.whatsappPrefill) || buildVehicleWhatsAppPrefill('order');
-          const waHref = `https://wa.me/233240118846?text=${encodeURIComponent(waPrefill)}`;
-          const waInlineLink = document.createElement('a');
-          waInlineLink.href = waHref;
-          waInlineLink.target = '_blank';
-          waInlineLink.rel = 'noopener noreferrer';
+        waInlineLink.className = (detailsObj && detailsObj.isGreenHandoff !== false)
+          ? 'bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-4 rounded-lg inline-flex items-center gap-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300'
+          : 'sales-whatsapp-subtle-btn text-xs font-semibold py-2 px-3.5 rounded-lg inline-flex items-center gap-2 focus:outline-none focus-visible:ring-1 focus-visible:ring-white/60';
 
-          waInlineLink.className = (detailsObj && detailsObj.isGreenHandoff !== false)
-            ? 'bg-emerald-600 hover:bg-emerald-500 text-white border border-emerald-400/40 shadow-[0_6px_18px_rgba(16,185,129,0.28)] text-xs font-bold py-2 px-3.5 rounded-lg inline-flex items-center gap-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300'
-            : 'sales-whatsapp-subtle-btn text-xs font-semibold py-1.5 px-3 rounded-lg inline-flex items-center gap-2 focus:outline-none focus-visible:ring-1 focus-visible:ring-white/60';
+        const waLabel = document.createElement('span');
+        const rawWaLabel = (detailsObj && detailsObj.whatsappLabel)
+          || (hasPartCaution ? 'Message Sales Team to Order' : 'Complete Order on WhatsApp');
+        waLabel.textContent = scrubChatPhoneNumbers(rawWaLabel);
+        waInlineLink.appendChild(waLabel);
 
-          const waIcon = document.createElement('i');
-          waIcon.className = (detailsObj && detailsObj.isGreenHandoff !== false)
-            ? 'fab fa-whatsapp text-sm text-white'
-            : 'fab fa-whatsapp text-sm text-emerald-400';
-          waIcon.setAttribute('aria-hidden', 'true');
+        waInlineLink.addEventListener('click', () => {
+          playLuxuryMicroTap();
+        });
 
-          const waLabel = document.createElement('span');
-          const rawWaLabel = (detailsObj && detailsObj.whatsappLabel)
-            || (hasPartCaution ? 'Verify Fitment & Order on WhatsApp' : 'Complete Order on WhatsApp');
-          waLabel.textContent = scrubChatPhoneNumbers(rawWaLabel);
-          waInlineLink.appendChild(waIcon);
-          waInlineLink.appendChild(waLabel);
-
-          waInlineLink.addEventListener('click', () => {
-            playLuxuryMicroTap();
-          });
-
-          ctaWrap.appendChild(waInlineLink);
-          actionShell.bubble.appendChild(ctaWrap);
-        }
+        ctaWrap.appendChild(waInlineLink);
+        actionShell.bubble.appendChild(ctaWrap);
 
         messagesEl.appendChild(actionShell.row);
         hasRenderedFirstRow = true;
@@ -6234,9 +6238,7 @@
 
     function scrubPlugPricesInChatText(text) {
       return String(text || '')
-        .replace(/\(\s*(?:from\s*)?(?:GH[₵¢]|GHS|\$)\s*[\d,]+(?:\.\d+)?(?:\s*(?:\u2013|-|to)\s*(?:GH[₵¢]|GHS|\$)?\s*[\d,]+(?:\.\d+)?)?\s*(?:per\s+set|\+\+)?\s*\)/gi, '')
-        .replace(/\b(?:GH[₵¢]|GHS)\s*[1-9]\d{2,}(?:\.\d+)?(?:\s*(?:\u2013|-|to)\s*(?:GH[₵¢]|GHS)?\s*[1-9]\d{2,}(?:\.\d+)?)?\b/gi, 'our WhatsApp team')
-        .replace(/,?\s*(?:a\s+)?\**\b20,?000\s*km(?:\s*oem)?\s*warranty\b\**/gi, '')
+        .replace(/,?\s*(?:with\s+)?(?:a\s+)?\**\b20,?000\s*km(?:\s*oem)?\s*warranty\b\**/gi, '')
         .replace(/[ \t]{2,}/g, ' ')
         .trim();
     }
@@ -6245,10 +6247,10 @@
       const clean = scrubPlugPricesInChatText(text);
       const last = normalizeDomText(salesChatState.lastReplyText || '');
       if (last && normalizeDomText(clean) === last) {
-        if (/whatsapp/i.test(clean)) {
-          return "Share your car Make, Model, Year & Engine size\u2014or tap WhatsApp below and our team will handle exact VIN verification right away.";
+        if (/whatsapp|sales team/i.test(clean)) {
+          return "Share your car Make, Model, Year & Engine size\u2014or message our sales team below.";
         }
-        return "Got you! Tell me your car Make, Model, Year & Engine size (or drop your 17-char VIN) whenever you're ready.";
+        return "Share your car Make, Model, Year & Engine size (or 17-char VIN) whenever you're ready.";
       }
       return clean;
     }
@@ -6289,19 +6291,19 @@
 
       const topPlugs = uniquePlugObjs.slice(0, 2);
       const introText = topPlugs.length > 0
-        ? 'Have a look at these recommendations\u2014our WhatsApp team will verify your exact car details before dispatching your plugs.'
-        : 'Our WhatsApp team can verify exact factory spark plug fitment for your car right away.';
+        ? 'Verified OEM spark plugs in stock. Tap a plug below to check price and order.'
+        : 'Message our sales team below with your car details to confirm the verified OEM plug.';
 
       return {
         text: introText,
         nextStep: 'qa',
         showWhatsAppCta: true,
         isGreenHandoff: true,
-        suppressExtraCaution: false,
-        includePartCaution: topPlugs.length > 0,
+        suppressExtraCaution: true,
+        includePartCaution: false,
         recommendedPlugs: topPlugs,
-        whatsappLabel: 'Verify Fitment & Order on WhatsApp',
-        whatsappPrefill: `Hello Kash Option, I need genuine OEM spark plugs for ${q}. Please verify Chassis / VIN fitment and provide final quotation.`
+        whatsappLabel: topPlugs.length > 0 ? 'Message Sales Team to Order' : 'Verify OEM Part on WhatsApp',
+        whatsappPrefill: `Hello Kash Option, I need genuine OEM spark plugs for ${q}. Please confirm availability and order details.`
       };
     }
 
@@ -6488,14 +6490,17 @@
       }
       if (stage === 'complete' && brand && model) {
         const rangeInfo = findMatchingPlugsForFlowSelection(brand, model, year, engine);
+        const topPlugs = (rangeInfo.matches || []).slice(0, 2);
         return {
-          text: 'Have a look at these recommendations\u2014our WhatsApp team will verify your exact car details and confirm current pricing.',
+          text: topPlugs.length > 0
+            ? 'Verified OEM spark plugs ready. Tap any plug below to check price and order.'
+            : `Confirmed **${[year, brand, model, engine].filter(Boolean).join(' ')}**. This OEM plug isn\u2019t in our quick catalog\u2014message our sales team below.`,
           showWhatsAppCta: true,
           isGreenHandoff: true,
-          suppressExtraCaution: false,
-          includePartCaution: true,
-          recommendedPlugs: (rangeInfo.matches || []).slice(0, 2),
-          whatsappLabel: 'Verify Fitment & Order on WhatsApp',
+          suppressExtraCaution: true,
+          includePartCaution: false,
+          recommendedPlugs: topPlugs,
+          whatsappLabel: topPlugs.length > 0 ? 'Message Sales Team to Order' : 'Verify OEM Part on WhatsApp',
           whatsappPrefill: buildCompleteOrderWhatsAppText(rangeInfo),
           inlineControl: { type: 'reset-car', label: 'Check Another Car' }
         };
@@ -6868,13 +6873,14 @@
         if (extracted.year) syncVehicleContextState({ year: extracted.year });
         if (extracted.engine || extracted.engineCode) syncVehicleContextState({ engine: extracted.engine || extracted.engineCode });
         salesChatState.lastBotTopic = 'vin';
+        const vehicleDesc = [extracted.year, extracted.brand, extracted.model, extracted.engine || extracted.engineCode].filter(Boolean).join(' ');
         return {
-          text: `Rather than guessing a part number for your **${[extracted.year, extracted.brand, extracted.model, extracted.engine || extracted.engineCode].filter(Boolean).join(' ')}**, tap WhatsApp below so our team confirms exact factory fitment.`,
+          text: `Confirmed **${vehicleDesc}**. Not in our online catalog\u2014message our sales team below for this OEM spark plug.`,
           nextStep: 'qa',
           showWhatsAppCta: true,
           isGreenHandoff: true,
           suppressExtraCaution: true,
-          whatsappLabel: 'Confirm Exact Fitment on WhatsApp',
+          whatsappLabel: 'Verify OEM Part on WhatsApp',
           whatsappPrefill: buildVehicleWhatsAppPrefill('order', '', q)
         };
       }
@@ -6886,15 +6892,15 @@
         salesChatState.lastRecommendedPlugs = matchedProducts.slice(0, 2);
         return {
           text: matchedProducts.length > 0
-            ? `Chassis / VIN noted. Have a look at these close matches while our WhatsApp team confirms exact factory fitment.`
-            : `Chassis / VIN noted. Tap below to verify exact factory fitment with our WhatsApp team.`,
+            ? `VIN noted. Tap a matching OEM plug below to check price and order.`
+            : `VIN noted. Message our sales team below to confirm the verified OEM plug.`,
           nextStep: 'qa',
           showWhatsAppCta: true,
           isGreenHandoff: true,
-          suppressExtraCaution: false,
-          includePartCaution: matchedProducts.length > 0,
+          suppressExtraCaution: true,
+          includePartCaution: false,
           recommendedPlugs: matchedProducts.slice(0, 2),
-          whatsappLabel: 'Verify Fitment & Order on WhatsApp',
+          whatsappLabel: matchedProducts.length > 0 ? 'Message Sales Team to Order' : 'Verify OEM Part on WhatsApp',
           whatsappPrefill: buildVehicleWhatsAppPrefill('order', previewSummary, q)
         };
       }
@@ -6931,11 +6937,11 @@
       if (intent.isVin) {
         salesChatState.lastBotTopic = 'vin';
         return withOptionalMenu({
-          text: "Same-name trims (like turbo vs. standard engines) can require different reach or heat ranges. Share your **17-character Chassis / VIN** with our WhatsApp team below for exact matching.",
+          text: "Share your **17-character Chassis / VIN** above or message our sales team below for an exact OEM match.",
           nextStep: 'qa',
           showWhatsAppCta: true,
           isGreenHandoff: true,
-          whatsappLabel: 'Verify Fitment & Order on WhatsApp',
+          whatsappLabel: 'Verify OEM Part on WhatsApp',
           whatsappPrefill: buildVehicleWhatsAppPrefill('order', '', q)
         });
       }
@@ -6943,12 +6949,29 @@
       if (intent.isPricing) {
         salesChatState.lastBotTopic = 'pricing';
         const remembered = getRememberedVehicleLabel();
+        const activePlugs = Array.isArray(salesChatState.lastRecommendedPlugs) ? salesChatState.lastRecommendedPlugs.slice(0, 2) : [];
+        if (activePlugs.length > 0) {
+          const priceSummary = activePlugs
+            .map(p => `**${p.brand} ${String(p.partCode || '').replace(/\s*\(B\)$/i, '').trim()}** (${p.priceLabel || 'price on request'}${p.packLabel ? `, ${p.packLabel}` : ''})`)
+            .join(' or ');
+          return {
+            text: `For your${remembered ? ` **${remembered}**` : ' vehicle'}: ${priceSummary}. Tap any card below to order or message our sales team.`,
+            nextStep: 'qa',
+            recommendedPlugs: activePlugs,
+            suppressExtraCaution: true,
+            showWhatsAppCta: true,
+            isGreenHandoff: true,
+            whatsappLabel: 'Message Sales Team to Order',
+            whatsappPrefill: buildVehicleWhatsAppPrefill('price', summarizeMatchedProductsForChat(activePlugs), q)
+          };
+        }
+        const priceRange = getCatalogPriceRangeSummary();
         return {
-          text: `Spark plug pricing is subject to adjustment based on your exact engine fitment and confirmed directly by our WhatsApp team. Share your Make, Model, Year & Engine size (or VIN)${remembered ? ` for your **${remembered}**` : ''} and tap below to confirm live pricing.`,
+          text: `Genuine OEM plug sets range from **${priceRange.label}** per engine set. Share your car Make, Model, Year & Engine size (or 17-char VIN) for the exact price.`,
           nextStep: 'qa',
           showWhatsAppCta: true,
           isGreenHandoff: true,
-          whatsappLabel: 'Confirm Current Price on WhatsApp',
+          whatsappLabel: 'Message Sales Team to Order',
           whatsappPrefill: buildVehicleWhatsAppPrefill('price', '', q),
           inlineControl: resumeDetails && resumeDetails.inlineControl && salesChatState.flowStage !== 'complete' ? resumeDetails.inlineControl : undefined
         };
@@ -7008,6 +7031,8 @@
         partCode: p.partCode,
         oemNumber: p.oemNumber,
         packLabel: p.packLabel,
+        priceGhs: p.priceGhs,
+        priceLabel: p.priceLabel,
         models: Array.isArray(p.models) ? p.models : [],
         threadSize: p.threadSize,
         reach: p.reach,
@@ -7029,8 +7054,8 @@
         },
         sections: index.entries.map(e => ({
           category: e.category,
-          title: scrubPlugPricesInChatText(scrubChatPhoneNumbers(e.title)),
-          summary: scrubPlugPricesInChatText(scrubChatPhoneNumbers(e.body))
+          title: scrubChatPhoneNumbers(e.title),
+          summary: scrubChatPhoneNumbers(e.body)
         }))
       };
     }
@@ -7095,7 +7120,7 @@
       }
 
       const startedAt = Date.now();
-      const targetThinkingDelayMs = 2000;
+      const targetThinkingDelayMs = 300;
       showSalesTypingIndicator('typing...');
 
       let resolvedReply = null;
@@ -7129,34 +7154,35 @@
             if (matchRes.matched && matchRes.plugs.length > 0) {
               salesChatState.lastBotTopic = 'recommendations';
               salesChatState.lastRecommendedPlugs = matchRes.plugs;
-              resolvedReply = 'VIN verified. Below are your recommended OEM spark plugs\u2014our WhatsApp team will confirm exact fitment before delivery.';
+              resolvedReply = `VIN verified for **${vehicleTitle}**. Tap a compatible OEM plug below to check price and order.`;
               resolvedOptions = {
                 recommendedPlugs: matchRes.plugs,
-                includePartCaution: true,
+                includePartCaution: false,
+                suppressExtraCaution: true,
                 showWhatsAppCta: true,
                 isGreenHandoff: true,
-                whatsappLabel: 'Verify Fitment & Order on WhatsApp',
-                whatsappPrefill: `Hello Kash Option, VIN ${raw17Vin} decoded as ${vehicleTitle}${engText ? ` (${engText})` : ''}. Please confirm OEM plug fitment and current pricing.`
+                whatsappLabel: 'Message Sales Team to Order',
+                whatsappPrefill: `Hello Kash Option, VIN ${raw17Vin} decoded as ${vehicleTitle}${engText ? ` (${engText})` : ''}. Please confirm OEM plug order.`
               };
             } else {
               salesChatState.lastBotTopic = 'vin';
-              resolvedReply = `VIN verified for **${vehicleTitle}**. Rather than guessing a part number, tap WhatsApp below and our team will confirm the exact OEM spark plug before delivery.`;
+              resolvedReply = `VIN verified for **${vehicleTitle}**. Not in our online stock\u2014message our sales team below for this OEM part.`;
               resolvedOptions = {
                 suppressExtraCaution: true,
                 showWhatsAppCta: true,
                 isGreenHandoff: true,
-                whatsappLabel: 'Verify Exact Fitment on WhatsApp',
+                whatsappLabel: 'Verify OEM Part on WhatsApp',
                 whatsappPrefill: `Hello Kash Option, VIN ${raw17Vin} decoded as ${vehicleTitle}${engText ? ` (${engText})` : ''}. Please check exact OEM spark plug fitment.`
               };
             }
           } else {
             salesChatState.lastBotTopic = 'vin';
-            resolvedReply = `Got your VIN **${raw17Vin}**. Share your **Year, Make, Model & Engine size**—or tap WhatsApp below so our team confirms exact OEM fitment without guessing.`;
+            resolvedReply = `Got VIN **${raw17Vin}**. Share Year, Make, Model & Engine size, or message our sales team below.`;
             resolvedOptions = {
               suppressExtraCaution: true,
               showWhatsAppCta: true,
               isGreenHandoff: true,
-              whatsappLabel: 'Verify Chassis / VIN on WhatsApp',
+              whatsappLabel: 'Verify OEM Part on WhatsApp',
               whatsappPrefill: `Hello Kash Option, please check OEM spark plug fitment for VIN / Chassis ${raw17Vin}.`
             };
           }
@@ -7164,12 +7190,12 @@
           const chassisClean = cleanQuestion.toUpperCase().trim();
           syncVehicleContextState({ chassis: chassisClean });
           salesChatState.lastBotTopic = 'vin';
-          resolvedReply = `Got your chassis code **${chassisClean}**. Share your **Year, Make, Model & Engine size**—or tap WhatsApp below so our team confirms the exact OEM part number.`;
+          resolvedReply = `Got chassis **${chassisClean}**. Share Year, Make, Model & Engine size, or message our sales team below.`;
           resolvedOptions = {
             suppressExtraCaution: true,
             showWhatsAppCta: true,
             isGreenHandoff: true,
-            whatsappLabel: 'Verify Chassis Code on WhatsApp',
+            whatsappLabel: 'Verify OEM Part on WhatsApp',
             whatsappPrefill: `Hello Kash Option, please verify OEM spark plug fitment for chassis ${chassisClean}.`
           };
         }
@@ -7254,12 +7280,8 @@
                 }
 
                 const recommendsVisualCards = resolvedCards.length > 0;
-                const leaksCodesOrPrice = recommendsVisualCards && (mentionsOemPartNumber(cleanText) || /GH\s*[₵¢]|GH\u00A2|\b\d\.\d\s*L\b/i.test(cleanText));
-                const cleanRecIntro = 'Have a look at these recommendations\u2014our WhatsApp team will verify your exact car details before delivery.';
                 const sanitizedText = scrubPlugPricesInChatText(cleanText);
-                const finalText = (!sanitizedText || leaksCodesOrPrice)
-                  ? (recommendsVisualCards ? cleanRecIntro : '')
-                  : sanitizedText;
+                const finalText = sanitizedText || (recommendsVisualCards ? 'Verified OEM spark plugs in stock. Tap a card below to check price and order.' : '');
                 if (finalText) {
                   const resumeDetails = getFlowResumeInstruction();
                   const suggestsParts = recommendsVisualCards || mentionsOemPartNumber(finalText);
@@ -7272,10 +7294,11 @@
                   }
                   resolvedOptions = {
                     recommendedPlugs: resolvedCards,
-                    includePartCaution: suggestsParts,
+                    includePartCaution: false,
+                    suppressExtraCaution: true,
                     showWhatsAppCta: Boolean(handoffPrefill) || suggestsParts,
                     isGreenHandoff: Boolean(handoffPrefill) || suggestsParts,
-                    whatsappLabel: (handoffPrefill || suggestsParts) ? 'Verify Fitment & Order on WhatsApp' : undefined,
+                    whatsappLabel: recommendsVisualCards ? 'Message Sales Team to Order' : ((handoffPrefill || suggestsParts) ? 'Verify OEM Part on WhatsApp' : undefined),
                     whatsappPrefill: handoffPrefill || (suggestsParts ? buildVehicleWhatsAppPrefill('order', cleanQuestion, cleanQuestion) : undefined),
                     inlineControl: intent.wantsSelectionMenu && salesChatState.flowStage !== 'complete' ? resumeDetails.inlineControl : undefined
                   };
@@ -8298,18 +8321,19 @@
         topPlugs
       );
 
+      const vehicleDesc = [salesChatState.year, salesChatState.brand, salesChatState.model, cleanEngine].filter(Boolean).join(' ');
       const completionText = topPlugs.length > 0
-        ? 'Have a look at these OEM spark plug recommendations\u2014our WhatsApp team confirms your exact car fitment and current pricing.'
-        : `Got your **${[salesChatState.year, salesChatState.brand, salesChatState.model, cleanEngine].filter(Boolean).join(' ')}** details. Tap WhatsApp below so our engineering team confirms the exact factory OEM plug part number without guessing.`;
+        ? `Verified OEM plugs for **${vehicleDesc}**. Tap a card below to check price and order.`
+        : `Confirmed **${vehicleDesc}**. Not listed in quick stock\u2014message our sales team below for this OEM part.`;
 
       scheduleAssistantReply(() => {
         appendSalesChatMessage('assistant', completionText, {
-          includePartCaution: topPlugs.length > 0,
-          suppressExtraCaution: topPlugs.length === 0,
+          includePartCaution: false,
+          suppressExtraCaution: true,
           recommendedPlugs: topPlugs,
           showWhatsAppCta: true,
           isGreenHandoff: true,
-          whatsappLabel: 'Confirm Fitment & Price on WhatsApp',
+          whatsappLabel: topPlugs.length > 0 ? 'Message Sales Team to Order' : 'Verify OEM Part on WhatsApp',
           whatsappPrefill: buildCompleteOrderWhatsAppText({
             matches: topPlugs,
             partSummary: plugListSummary
@@ -8549,7 +8573,7 @@
             ? (dimStartY - homeCatalogueTop) / Math.max(180, dimStartY - dimEndY)
             : (scrollY - vh * 0.65) / Math.max(220, vh * 0.55);
           const dimProgress = Math.max(0, Math.min(1, rawProgress));
-          const bgOpacity = 1 - dimProgress * 0.38;
+          const bgOpacity = 1 - dimProgress * 0.42;
           cachedFixedHeroBgEl.style.setProperty('--hero-bg-opacity', bgOpacity.toFixed(3));
         } else {
           cachedFixedHeroBgEl.style.setProperty('--hero-bg-opacity', '1');
@@ -9608,14 +9632,14 @@
       container.style.scrollMarginTop = '104px';
 
       const summaryCard = document.createElement('div');
-      summaryCard.className = 'bg-[#141518] rounded-2xl p-5 sm:p-6 space-y-4 sales-msg-enter outline-none';
+      summaryCard.className = 'pt-3 space-y-4 sales-msg-enter outline-none';
 
       const header = document.createElement('div');
       header.className = 'flex flex-wrap items-center justify-between gap-2';
 
       const badge = document.createElement('span');
       badge.className = 'font-mono text-[10px] font-bold uppercase tracking-widest text-[#E31818]';
-      badge.textContent = payload.badgeText || 'Fitment Verification Result';
+      badge.textContent = payload.badgeText || 'Fitment Verification';
 
       const subtitle = document.createElement('span');
       subtitle.className = 'text-xs font-semibold text-zinc-400';
@@ -9632,10 +9656,10 @@
 
       if (Array.isArray(payload.metaItems) && payload.metaItems.length > 0) {
         const metaGrid = document.createElement('div');
-        metaGrid.className = 'grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-1';
+        metaGrid.className = 'grid grid-cols-2 sm:grid-cols-3 gap-y-2.5 gap-x-4 pt-1';
         payload.metaItems.forEach(item => {
           const cell = document.createElement('div');
-          cell.className = 'bg-[#0B0C0E] rounded-xl px-3 py-2';
+          cell.className = 'py-0.5';
           const lbl = document.createElement('div');
           lbl.className = 'text-[10px] font-bold uppercase tracking-wider text-zinc-400';
           lbl.textContent = item.label;
@@ -9656,17 +9680,18 @@
         summaryCard.appendChild(notice);
       }
 
-      if (Array.isArray(payload.plugs) && payload.plugs.length > 0) {
+      const hasMatchedPlugs = Array.isArray(payload.plugs) && payload.plugs.length > 0;
+      if (hasMatchedPlugs) {
         const plugsGrid = document.createElement('div');
-        plugsGrid.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1';
+        plugsGrid.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1';
 
         payload.plugs.slice(0, 2).forEach(plug => {
           const cleanCode = String(plug.partCode || '').replace(/\s*\(B\)$/i, '').trim();
           const skuHref = typeof getPlugHref === 'function' ? getPlugHref(plug) : `?part=${getPlugSeoSlug(plug)}`;
           const card = document.createElement('a');
           card.href = skuHref;
-          card.className = 'group bg-[#0B0C0E] hover:bg-[#181A1F] border border-white/[0.06] hover:border-white/20 rounded-xl p-3.5 flex gap-3 items-center cursor-pointer transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E31818]';
-          card.setAttribute('aria-label', `${plug.brand || ''} ${cleanCode} — View Specifications`);
+          card.className = 'group bg-white/[0.03] hover:bg-white/[0.06] rounded-xl p-3 flex gap-3.5 items-center cursor-pointer transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E31818]';
+          card.setAttribute('aria-label', `${plug.brand || ''} ${cleanCode}${plug.priceLabel ? ` ${plug.priceLabel}` : ''} — Order Now`);
           card.addEventListener('click', ev => {
             if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button !== 0) return;
             ev.preventDefault();
@@ -9697,17 +9722,30 @@
           nameLine.className = 'text-xs font-bold text-white leading-snug';
           nameLine.textContent = plug.cardTitle || plug.title || `${plug.brand || ''} ${cleanCode}`;
 
-          const brandLine = document.createElement('div');
-          brandLine.className = 'text-[11px] text-zinc-400';
-          brandLine.textContent = `${plug.brand || ''} \u2022 ${plug.oemMaker || 'Genuine OEM'}`;
+          const priceRow = document.createElement('div');
+          priceRow.className = 'flex items-baseline gap-1.5 pt-0.5';
+          if (plug.priceLabel) {
+            const priceSpan = document.createElement('span');
+            priceSpan.className = 'text-xs font-extrabold text-white tabular-nums';
+            priceSpan.textContent = plug.priceLabel;
+            priceRow.appendChild(priceSpan);
+          }
+          if (plug.packLabel) {
+            const packSpan = document.createElement('span');
+            packSpan.className = 'text-[10px] text-zinc-400';
+            packSpan.textContent = plug.packLabel;
+            priceRow.appendChild(packSpan);
+          }
 
           const viewCue = document.createElement('span');
-          viewCue.className = 'inline-block text-[10px] font-extrabold uppercase tracking-wider text-zinc-300 group-hover:text-white pt-0.5 transition-colors';
-          viewCue.textContent = 'VIEW SPECS \u2192';
+          viewCue.className = 'inline-block text-[10px] font-extrabold uppercase tracking-wider text-[#E31818] group-hover:text-white pt-0.5 transition-colors';
+          viewCue.textContent = 'ORDER NOW \u2192';
 
           body.appendChild(partLine);
           body.appendChild(nameLine);
-          body.appendChild(brandLine);
+          if (plug.priceLabel || plug.packLabel) {
+            body.appendChild(priceRow);
+          }
           body.appendChild(viewCue);
 
           card.appendChild(thumbWrap);
@@ -9718,17 +9756,12 @@
         summaryCard.appendChild(plugsGrid);
       }
 
-      const verifyNote = document.createElement('p');
-      verifyNote.className = 'text-[11px] text-zinc-400 leading-relaxed pt-2 border-t border-white/10';
-      verifyNote.textContent = 'Prices are confirmed directly by our WhatsApp sales desk upon fitment verification.';
-      summaryCard.appendChild(verifyNote);
-
       const waBtn = document.createElement('a');
       waBtn.href = `https://wa.me/233240118846?text=${encodeURIComponent(payload.whatsappText || '')}`;
       waBtn.target = '_blank';
       waBtn.rel = 'noopener noreferrer';
-      waBtn.className = 'w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold uppercase tracking-wider px-5 py-3.5 rounded-xl transition-colors';
-      waBtn.innerHTML = '<i class="fab fa-whatsapp text-sm" aria-hidden="true"></i><span>Confirm Fitment &amp; Price on WhatsApp</span>';
+      waBtn.className = 'w-full sm:w-auto inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold uppercase tracking-wider px-5 py-3.5 rounded-xl transition-colors';
+      waBtn.textContent = payload.ctaLabel || (hasMatchedPlugs ? 'Message Sales Team to Order' : 'Verify OEM Part on WhatsApp');
       summaryCard.appendChild(waBtn);
 
       container.appendChild(summaryCard);
@@ -9818,19 +9851,20 @@
           waLines.push(`*Matched Catalog Plugs:* ${matchRes.plugs.map(p => String(p.partCode || '').replace(/\s*\(B\)$/i, '').trim()).join(', ')}`);
         }
         if (notes) waLines.push(`*Location / Notes:* ${notes}`);
-        waLines.push('', 'Please confirm exact OEM spark plug fitment, availability, and current GHS price.');
+        waLines.push('', 'Please confirm exact OEM spark plug availability and order details.');
 
         renderFitmentFinderResult({
           badgeText: matchRes.matched
-            ? (decoded ? 'VIN Decoded \u2022 OEM Plug Match Ready' : 'OEM Plug Match Ready')
-            : (decoded ? 'VIN Decoded \u2022 Manual Check' : 'Manual Fitment Verification'),
-          subStatus: matchRes.matched ? `${matchRes.plugs.length} Verified Option${matchRes.plugs.length > 1 ? 's' : ''}` : 'Zero Guesswork Policy',
+            ? (decoded ? 'VIN Verified \u2022 In Stock' : 'OEM Match Verified \u2022 In Stock')
+            : (decoded ? 'VIN Verified \u2022 Sales Desk Check' : 'Vehicle Confirmed \u2022 Sales Desk Check'),
+          subStatus: matchRes.matched ? `${matchRes.plugs.length} Verified Option${matchRes.plugs.length > 1 ? 's' : ''}` : 'Direct OEM Sourcing',
           title: vehicleTitle,
           metaItems,
           noticeText: matchRes.matched
-            ? 'These genuine OEM spark plugs match your vehicle details. Our WhatsApp engineering desk confirms exact production-month fitment and current pricing before dispatch.'
-            : 'Rather than guessing a part number, use Make, Year, Model & Engine Size in Form 2 above or tap WhatsApp below so our engineering desk confirms the exact OEM part number and current pricing.',
+            ? 'Tap a verified OEM plug below to check price and order, or message our sales team directly.'
+            : 'This vehicle\u2019s OEM plug isn\u2019t in our quick online catalog\u2014message our sales team below to source it.',
           plugs: matchRes.matched ? matchRes.plugs.slice(0, 2) : [],
+          ctaLabel: matchRes.matched ? 'Message Sales Team to Order' : 'Verify OEM Part on WhatsApp',
           whatsappText: waLines.join('\n')
         });
       } finally {
@@ -12767,7 +12801,6 @@
 
           <div class="pt-1 space-y-3">
             <button type="button" id="checkoutWhatsappBtn" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
-              <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
               <span>CONFIRM ORDER ON WHATSAPP</span>
             </button>
 
@@ -13143,8 +13176,7 @@
             <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/[0.08] pb-5">
               <div>
                 <span class="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-widest text-emerald-400">
-                  <i class="fab fa-whatsapp text-sm" aria-hidden="true"></i>
-                  <span>Sent to WhatsApp</span>
+                  <span>Order Ready for Dispatch</span>
                 </span>
                 <h2 class="text-2xl sm:text-3xl font-extrabold uppercase text-white tracking-tight mt-1">Order Ready on WhatsApp</h2>
                 <p class="text-xs sm:text-sm text-silverMuted mt-1">Your genuine ${escHtml(targetPlug.brand)} order summary has been prepared for our dispatch desk (024 011 8846).</p>
@@ -13196,7 +13228,6 @@
 
             <div class="pt-2 space-y-3">
               <a id="reopenOrderWhatsappBtn" href="${waUrl}" target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5">
-                <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
                 <span>Reopen / Re-send on WhatsApp</span>
               </a>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
