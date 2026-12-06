@@ -36,10 +36,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="https://iili.io/oHVNlFS.png" fetchpriority="high">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" crossorigin>
 
-  <!-- Non-blocking Google Fonts: Plus Jakarta Sans & JetBrains Mono (display=swap) -->
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <!-- Immediate Google Fonts: Plus Jakarta Sans & JetBrains Mono (display=swap) -->
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" crossorigin>
 
   <!-- Tailwind CSS & Non-Blocking FontAwesome -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -1046,21 +1046,18 @@
       }
     }
 
-    /* ================= PORSCHE-INSPIRED FAST-SCROLL GPU REVEAL SYSTEM ================= */
+    /* ================= INSTANT ZERO-DELAY REVEAL & COMPOSITOR SYSTEM ================= */
     .scroll-reveal {
-      opacity: 0;
-      transform: translate3d(0, 18px, 0) scale(0.985);
-      will-change: transform, opacity;
+      opacity: 1;
+      transform: none;
+      will-change: auto;
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
-      transition:
-        opacity 520ms cubic-bezier(0.16, 1, 0.3, 1),
-        transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
-      transition-delay: var(--reveal-delay, 0ms);
+      transition: none;
     }
     .scroll-reveal[data-reveal="fade-up"],
     .scroll-reveal[data-reveal="headline"] {
-      transform: translate3d(0, 18px, 0) scale(0.985);
+      transform: none;
     }
     .scroll-reveal[data-reveal="hero"] {
       opacity: 1;
@@ -1069,15 +1066,12 @@
     }
     .scroll-reveal.is-revealed {
       opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
+      transform: none;
       will-change: auto;
-      transition-delay: var(--reveal-delay, 0ms);
     }
     .scroll-reveal.kash-product-card {
-      will-change: transform, opacity, box-shadow;
+      will-change: auto;
       transition:
-        opacity 520ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-        transform 520ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
         background-color 240ms ease,
         border-color 240ms ease,
         box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1);
@@ -1866,7 +1860,7 @@
       overflow: hidden;
       opacity: var(--hero-bg-opacity, 1);
       transition: opacity 0.25s ease;
-      will-change: transform, opacity;
+      will-change: opacity;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
@@ -2450,7 +2444,7 @@
         <div class="relative right-[-8%] sm:right-[-2%] lg:right-[2%] w-[88vw] sm:w-[60vw] lg:w-[46vw] max-w-[640px] h-[58vh] sm:h-[66vh] lg:h-[72vh] flex items-center justify-center opacity-95 sm:opacity-100">
           <div id="heroPlugParallaxWrap" class="w-full h-full flex items-center justify-center">
             <div class="hero-plug-motion w-full h-full flex items-center justify-center">
-              <img id="heroPlugImg" src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" loading="eager" fetchpriority="high" decoding="sync" referrerpolicy="no-referrer" class="hero-plug-masked-img w-full h-full object-contain object-center">
+              <img id="heroPlugImg" src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" class="hero-plug-masked-img w-full h-full object-contain object-center">
             </div>
           </div>
         </div>
@@ -2553,7 +2547,7 @@
 
         <div id="homeNoResultsMsg" class="hidden p-8 text-center bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] rounded-2xl mt-6">
           <p class="text-white font-bold text-sm mb-2">No Matching Spark Plug Found</p>
-          <p class="text-silverMuted text-xs mb-4">Send your 17-character Chassis / VIN to confirm exact OEM stock and price.</p>
+          <p class="text-silverMuted text-xs mb-4">Send your 17-digit chassis number to confirm exact OEM stock and price.</p>
           <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20want%20to%20verify%20spark%20plug%20availability%20by%20Chassis%20VIN." target="_blank" rel="noopener noreferrer" class="inline-block bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-bold uppercase tracking-wider px-6 py-2.5 rounded-lg">
             Verify Chassis / VIN on WhatsApp
           </a>
@@ -2708,16 +2702,16 @@
               Don&apos;t Guess Your Spark Plug. Verify Before You Buy.
             </p>
             <p class="text-xs sm:text-sm text-silverMuted leading-relaxed mb-8">
-              Enter your 17-character VIN or select your car details below.
+              Enter your 17-digit chassis number or select your car details below.
             </p>
 
             <div class="space-y-8">
-              <!-- Form A: Verify by 17-Character VIN / Chassis Number -->
+              <!-- Form A: Verify by 17-Digit Chassis Number -->
               <form id="fitmentVinForm" onsubmit="handleVinFitmentVerification(event)" class="space-y-3.5">
-                <span class="block text-[10px] font-bold uppercase tracking-widest text-porscheRed">Option 1 &bull; Verify by 17-Char VIN / Chassis</span>
+                <span class="block text-[10px] font-bold uppercase tracking-widest text-porscheRed">Option 1 &bull; Verify by 17-Digit Chassis Number</span>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
                   <div class="sm:col-span-2">
-                    <label for="fitChassis" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">17-Character VIN or Chassis Number</label>
+                    <label for="fitChassis" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">17-Digit Chassis / Frame Number</label>
                     <input type="text" id="fitChassis" placeholder="e.g. 2T1BURHE8JC123456 or NZE141-6012345" class="kash-fitment-field w-full text-white rounded-xl px-3.5 py-2.5 text-sm sm:text-base outline-none uppercase font-mono placeholder:normal-case placeholder:font-sans placeholder:text-silverMuted/40 placeholder:text-xs">
                   </div>
                   <div>
@@ -4644,7 +4638,7 @@
 
       const typingText = document.createElement('span');
       typingText.className = 'text-xs font-medium text-zinc-300';
-      typingText.textContent = customLabel || 'typing...';
+      typingText.textContent = customLabel || 'Kash Auto Bot is typing...';
 
       const dots = document.createElement('div');
       dots.className = 'sales-typing-dots';
@@ -4731,7 +4725,7 @@
     function scheduleAssistantReply(onReady, delayMs, typingLabel) {
       const token = ++salesChatTurnToken;
       ensureSalesChatControlsReady();
-      showSalesTypingIndicator(typingLabel || 'typing...');
+      showSalesTypingIndicator(typingLabel || 'Kash Auto Bot is typing...');
       salesTypingTimer = window.setTimeout(() => {
         salesTypingTimer = null;
         if (token !== salesChatTurnToken) {
@@ -4745,7 +4739,7 @@
         } finally {
           ensureSalesChatControlsReady();
         }
-      }, typeof delayMs === 'number' ? delayMs : 80);
+      }, typeof delayMs === 'number' ? delayMs : 2000);
     }
 
     function scrubChatPhoneNumbers(input) {
@@ -4981,7 +4975,7 @@
       img.src = thumbSrc;
       img.alt = typeof buildPlugSeoImageAlt === 'function' ? buildPlugSeoImageAlt(plugItem) : `${plugItem.brand} ${cleanCode} Spark Plug`;
       img.referrerPolicy = 'no-referrer';
-      img.loading = 'lazy';
+      img.loading = 'eager';
       img.decoding = 'async';
       img.className = 'max-h-full max-w-full w-auto h-auto object-contain object-center transition-transform duration-300 group-hover:scale-105 select-none';
       thumbWrap.appendChild(img);
@@ -5310,7 +5304,7 @@
       } else if (salesChatState.flowStage === 'engine' && salesChatState.model) {
         placeholder = 'Enter engine capacity (e.g. 1.5L, 2.0L) or ask a question...';
       } else if (salesChatState.step === 'chassis') {
-        placeholder = 'Enter your 17-character VIN or chassis number...';
+        placeholder = 'Enter your 17-digit chassis number...';
       }
 
       const existingInput = document.getElementById('salesChatInput');
@@ -5374,10 +5368,10 @@
       renderSalesChatControls();
 
       const welcomeCopy = opts.openVin
-        ? "Ready to verify your chassis or VIN—drop your VIN or chassis code here, or tell me your **Make, Model, Year & Engine** and I'll match the right OEM plugs."
-        : "Welcome to **Kash Auto Bot** at Kash Option (mrkash.net). Tell me your car's **Make, Model, Year & Engine**, pick a brand below, or ask me anything about genuine DENSO, NGK & MOBIS plugs, pricing, or delivery across Ghana.";
+        ? "Ready to check your chassis number! Paste your 17-digit chassis code or share your **Make, Model, Year & Engine** for an exact OEM plug match."
+        : "Welcome to **Kash Auto Bot**! Share your car details or chassis number for an exact OEM plug match, or ask anything about our stock and delivery.";
 
-      showSalesTypingIndicator('typing...');
+      showSalesTypingIndicator('Kash Auto Bot is typing...');
       salesTypingTimer = window.setTimeout(() => {
         salesTypingTimer = null;
         if (token !== salesChatTurnToken) {
@@ -6536,14 +6530,15 @@
         .trim();
     }
 
-    function dedupeRepeatBotReply(text) {
+    function dedupeRepeatBotReply(text, preserveSpecific) {
       const clean = scrubPlugPricesInChatText(text);
+      if (preserveSpecific) return clean;
       const last = normalizeDomText(salesChatState.lastReplyText || '');
       if (last && normalizeDomText(clean) === last) {
-        if (/whatsapp|sales team/i.test(clean)) {
-          return "Share your car Make, Model, Year & Engine size\u2014or message our sales team below.";
+        if (/rider fee|dispatch|delivery|accra|tema/i.test(clean)) {
+          return "Send your exact drop-off neighborhood/landmark, or confirm the exact rider fee directly with our WhatsApp dispatch team below.";
         }
-        return "Share your car Make, Model, Year & Engine size\u2014or ask any question about our spark plugs, pricing, or Ghana delivery.";
+        return "Let me know your car model/chassis number for OEM plug fitment, or tell me which neighborhood you need delivery to.";
       }
       return clean;
     }
@@ -6600,9 +6595,89 @@
       };
     }
 
+    function extractGhanaDeliveryArea(ql) {
+      const accraTemaAreas = [
+        { re: /\beast legon\b/i, label: 'East Legon' },
+        { re: /\bwest legon\b/i, label: 'West Legon' },
+        { re: /\blegon\b/i, label: 'Legon' },
+        { re: /\bairport residential\b/i, label: 'Airport Residential' },
+        { re: /\bairport\b/i, label: 'Airport' },
+        { re: /\bcantonments\b/i, label: 'Cantonments' },
+        { re: /\blabone\b/i, label: 'Labone' },
+        { re: /\bosu\b/i, label: 'Osu' },
+        { re: /\bspintex\b/i, label: 'Spintex' },
+        { re: /\bcommunity\s*18\b|\bcomm\s*18\b/i, label: 'Community 18' },
+        { re: /\bsakumono\b/i, label: 'Sakumono' },
+        { re: /\blashibi\b/i, label: 'Lashibi' },
+        { re: /\bbaatsona\b/i, label: 'Baatsona' },
+        { re: /\btema\b/i, label: 'Tema' },
+        { re: /\bdzorwulu\b/i, label: 'Dzorwulu' },
+        { re: /\broman ridge\b/i, label: 'Roman Ridge' },
+        { re: /\babelemkpe\b/i, label: 'Abelemkpe' },
+        { re: /\bachimota\b/i, label: 'Achimota' },
+        { re: /\bmadina\b/i, label: 'Madina' },
+        { re: /\badenta\b/i, label: 'Adenta' },
+        { re: /\bhaatso\b/i, label: 'Haatso' },
+        { re: /\bashongman\b/i, label: 'Ashongman' },
+        { re: /\bkwabenya\b/i, label: 'Kwabenya' },
+        { re: /\bdome\b/i, label: 'Dome' },
+        { re: /\btaifa\b/i, label: 'Taifa' },
+        { re: /\blapaz\b/i, label: 'Lapaz' },
+        { re: /\bkaneshie\b/i, label: 'Kaneshie' },
+        { re: /\bdansoman\b/i, label: 'Dansoman' },
+        { re: /\bmamprobi\b/i, label: 'Mamprobi' },
+        { re: /\bkorle\s*bu\b/i, label: 'Korle Bu' },
+        { re: /\bcircle\b/i, label: 'Circle' },
+        { re: /\badabraka\b/i, label: 'Adabraka' },
+        { re: /\btesano\b/i, label: 'Tesano' },
+        { re: /\bnima\b/i, label: 'Nima' },
+        { re: /\bkanda\b/i, label: 'Kanda' },
+        { re: /\bteshie\b/i, label: 'Teshie' },
+        { re: /\bnungua\b/i, label: 'Nungua' },
+        { re: /\blabadi\b/i, label: 'Labadi' },
+        { re: /\bashaiman\b/i, label: 'Ashaiman' },
+        { re: /\bklagon\b/i, label: 'Klagon' },
+        { re: /\bprampram\b/i, label: 'Prampram' },
+        { re: /\bkasoa\b/i, label: 'Kasoa' },
+        { re: /\bweija\b/i, label: 'Weija' },
+        { re: /\bgbawe\b/i, label: 'Gbawe' },
+        { re: /\babossey okai\b/i, label: 'Abossey Okai' },
+        { re: /\bawoshie\b/i, label: 'Awoshie' },
+        { re: /\bodorkor\b/i, label: 'Odorkor' },
+        { re: /\baccra\b/i, label: 'Accra' }
+      ];
+      for (const item of accraTemaAreas) {
+        if (item.re.test(ql)) return { label: item.label, zone: 'accra-tema' };
+      }
+      const regionalAreas = [
+        { re: /\bkumasi\b/i, label: 'Kumasi' },
+        { re: /\btakoradi\b/i, label: 'Takoradi' },
+        { re: /\bsekondi\b/i, label: 'Sekondi' },
+        { re: /\btamale\b/i, label: 'Tamale' },
+        { re: /\bsunyani\b/i, label: 'Sunyani' },
+        { re: /\bcape coast\b/i, label: 'Cape Coast' },
+        { re: /\bho\b/i, label: 'Ho' },
+        { re: /\bkoforidua\b/i, label: 'Koforidua' },
+        { re: /\bwa\b/i, label: 'Wa' },
+        { re: /\bbolga(?:tanga)?\b/i, label: 'Bolgatanga' },
+        { re: /\btechiman\b/i, label: 'Techiman' },
+        { re: /\bnkawkaw\b/i, label: 'Nkawkaw' },
+        { re: /\bwinneba\b/i, label: 'Winneba' },
+        { re: /\bobuasi\b/i, label: 'Obuasi' },
+        { re: /\btarkwa\b/i, label: 'Tarkwa' },
+        { re: /\bhohoe\b/i, label: 'Hohoe' },
+        { re: /\bkintampo\b/i, label: 'Kintampo' }
+      ];
+      for (const item of regionalAreas) {
+        if (item.re.test(ql)) return { label: item.label, zone: 'nationwide' };
+      }
+      return null;
+    }
+
     function detectKashIntent(rawQuery) {
       const q = normalizeDomText(rawQuery);
       const ql = q.toLowerCase();
+      const prevTopic = salesChatState.lastBotTopic || 'greeting';
 
       const isHumanHandoff =
         /\b(human|real person|sales person|salesperson|sales rep|representative|agent|customer support|support team|staff|manager|operator|live person|live chat|speak (?:to|with)|talk (?:to|with)|chat (?:with|to) someone|call someone|someone real|real human|connect me)\b/i.test(ql);
@@ -6617,23 +6692,32 @@
 
       const unsupportedBrand = extractUnsupportedBrandFromText(ql);
       const makeHit = detectCatalogVehicleMake(ql);
+      const deliveryArea = extractGhanaDeliveryArea(ql);
 
       const isPricing =
-        /\b(how much|price|prices|pricing|cost|costs|quote|quotes|quotation|cedi|cedis|ghs|ghana cedi|rate|rates|discount|discounts|cheap|cheaper|expensive|affordable|fee)\b/i.test(ql);
+        /\b(how much|price|prices|pricing|cost|costs|quote|quotes|quotation|cedi|cedis|ghs|ghana cedi|rate|rates|discount|discounts|cheap|cheaper|expensive|affordable|fee|fees|charge|charges)\b/i.test(ql);
 
       const isPickupUrgency =
         /\b(pick ?up|walk[- ]?in|send rider|dispatch now|mechanic sent me|my mechanic|need \d+ plugs?|need a set|want to buy|want to order|ready to buy|order now|buy now|available now)\b/i.test(ql) ||
         (/\b(today|right now|urgent|urgently)\b/i.test(ql) && /\b(plug|plugs|set|buy|order|get|collect|deliver|dispatch|rider|open|shop)\b/i.test(ql));
 
       const isDelivery =
-        /\b(deliver|delivery|shipping|ship|dispatch|courier|rider|kumasi|takoradi|tamale|sunyani|cape coast|ho|koforidua|region|regions|outside accra|waybill|stc|vip|how fast|long does delivery)\b/i.test(ql) ||
-        /\bdeliver(?:y|ing)?\s+to\s+(?:tema|accra)\b/i.test(ql);
+        /\b(deliver|delivery|shipping|ship|dispatch|courier|rider|outside accra|waybill|stc|vip|how fast|long does delivery|drop[- ]?off|pin)\b/i.test(ql) ||
+        Boolean(deliveryArea && (isPricing || prevTopic === 'delivery' || /\b(?:to|in|at|for|reach|bring|send)\b/i.test(ql)));
+
+      const isDeliveryCostFollowUp = Boolean(
+        (isDelivery && isPricing) ||
+        (deliveryArea && (isPricing || prevTopic === 'delivery')) ||
+        (prevTopic === 'delivery' && (isPricing || /\b(?:actual|exact|confirm|pin|rider|fee|cost|charge|how much|what about)\b/i.test(ql)))
+      );
 
       const isLocation =
-        /\b(where are you|where're you|where is (?:kash|your|the) (?:shop|store|office|location|place|hub)|your location|shop location|office location|what is your address|your address|where.*located|where.*based|where can i find|visit your shop|directions?|community\s*18|comm\s*18|spintex)\b/i.test(ql) ||
-        (ql.includes('location') && !isDelivery) ||
-        (ql.includes('address') && !/\bemail\b/i.test(ql)) ||
-        /\bfind\s+you\b/i.test(ql);
+        (!isDelivery && !isDeliveryCostFollowUp) && (
+          /\b(where are you|where're you|where is (?:kash|your|the) (?:shop|store|office|location|place|hub)|your location|shop location|office location|what is your address|your address|where.*located|where.*based|where can i find|visit your shop|directions?|community\s*18|comm\s*18|spintex)\b/i.test(ql) ||
+          ql.includes('location') ||
+          (ql.includes('address') && !/\bemail\b/i.test(ql)) ||
+          /\bfind\s+you\b/i.test(ql)
+        );
 
       const isKnowledgeGuide = /\b(knowledge|lecture|lectures|article|articles|guide|guides|how to spot|copper vs iridium|why incorrect heat|teach me|educate|learning)\b/i.test(ql);
       const isWhyKash = /\b(why kash|why choose|pillar|pillars|trust|jiji|marketplace|specialist|reputation|legit)\b/i.test(ql);
@@ -6672,6 +6756,8 @@
       return {
         q,
         ql,
+        deliveryArea,
+        isDeliveryCostFollowUp,
         isHumanHandoff,
         isIdentity,
         isHowToOrder,
@@ -6705,7 +6791,7 @@
         isQuestionShape,
         hasKnownTopic:
           isHumanHandoff || isIdentity || isMenuNavigation || isHowToOrder || Boolean(unsupportedBrand) || isPricing ||
-          isPickupUrgency || isDelivery || isLocation || isKnowledgeGuide || isWhyKash ||
+          isPickupUrgency || isDelivery || isDeliveryCostFollowUp || isLocation || isKnowledgeGuide || isWhyKash ||
           isDefectReturn || isPrivacy || isWholesale || isHoursContact || isPayment ||
           isAuthFake || isSymptomTech || isVin || isConfidenceFollowUp || isWhyFollowUp ||
           isMyCarFollowUp || isReactionFollowUp || wantsSelectionMenu ||
@@ -6879,7 +6965,7 @@
         const remembered = getRememberedVehicleLabel();
         salesChatState.lastBotTopic = 'handoff';
         const handoffText = handoffTurn === 1
-          ? `Happy to connect you directly with our senior sales desk. Tap below and share your Car Model or 17-character Chassis / VIN for quick confirmation.`
+          ? `Happy to connect you directly with our senior sales desk. Tap below and share your Car Model or 17-digit chassis number for quick confirmation.`
           : `Our Community 18 desk is on standby Mon\u2013Sat (${contact.hours}). Use the button below${remembered ? ` with your ${remembered}` : ''} to reach our WhatsApp sales team directly.`;
         return {
           text: handoffText,
@@ -6894,7 +6980,7 @@
       if (intent.isIdentity) {
         salesChatState.lastBotTopic = 'identity';
         return withOptionalMenu({
-          text: `I'm **Kash Auto Bot**, your OEM spark plug specialist at Kash Option (mrkash.net). I decode 17-character VINs, match genuine DENSO, NGK, and MOBIS plugs from our live Ghana catalog, and answer store, pricing, or delivery questions directly.`,
+          text: `I'm **Kash Auto Bot**, your OEM spark plug specialist at Kash Option (mrkash.net). I decode 17-digit chassis numbers, match genuine DENSO, NGK, and MOBIS plugs from our live Ghana catalog, and answer store, pricing, or delivery questions directly.`,
           nextStep: 'qa',
           showWhatsAppCta: false
         });
@@ -6903,7 +6989,7 @@
       if (intent.isMenuNavigation) {
         salesChatState.lastBotTopic = 'menu';
         return withOptionalMenu({
-          text: `Here’s everything on mrkash.net:\n• **Shop All Spark Plugs**: Toyota (DENSO), Honda (NGK), Hyundai & Kia (MOBIS), NGK, DENSO & MOBIS lines\n• **Chassis Fitment Finder**: Instant 17-char VIN or Make/Year/Model/Engine verification\n• **Wholesale Trade**: 10-set Workshop & 25-set Distributor cartons (Abossey Okai / Kumasi Magazine)\n• **Why Kash Option**, **How to Order**, **Knowledge Centre**, **Support FAQs**, **Contact & Orders**, and **Privacy Policy**.`,
+          text: `Here’s everything on mrkash.net:\n• **Shop All Spark Plugs**: Toyota (DENSO), Honda (NGK), Hyundai & Kia (MOBIS), NGK, DENSO & MOBIS lines\n• **Chassis Fitment Finder**: Instant 17-digit chassis or Make/Year/Model/Engine verification\n• **Wholesale Trade**: 10-set Workshop & 25-set Distributor cartons (Abossey Okai / Kumasi Magazine)\n• **Why Kash Option**, **How to Order**, **Knowledge Centre**, **Support FAQs**, **Contact & Orders**, and **Privacy Policy**.`,
           nextStep: 'qa',
           showWhatsAppCta: false,
           skipImplicitPartCards: true
@@ -6970,7 +7056,7 @@
         }
         salesChatState.lastBotTopic = 'fitment';
         return {
-          text: "Tell me your car Make, Model, Year & Engine size—or drop a 17-character VIN—and I'll pull the exact OEM plug match.",
+          text: "Tell me your car Make, Model, Year & Engine size—or drop a 17-digit chassis number—and I'll pull the exact OEM plug match.",
           nextStep: 'qa',
           showWhatsAppCta: false
         };
@@ -6981,8 +7067,8 @@
         const isAffirm = /^(?:got it|gotcha|i see|noted|fair enough|makes sense|true|nice one|okay|ok|alright|aight|ayt|bet|safe|bless)\b/i.test(ql);
         return {
           text: isAffirm
-            ? "Great. Send over your Make, Model, Year & Engine (or 17-char VIN) whenever you're ready, or let me know if you have another question."
-            : "No rush at all—just drop your car details or VIN anytime you want a fast fitment check.",
+            ? "Great. Send over your Make, Model, Year & Engine (or 17-digit chassis number) whenever you're ready, or let me know if you have another question."
+            : "No rush at all—just drop your car details or chassis number anytime you want a fast fitment check.",
           nextStep: 'qa',
           showWhatsAppCta: false
         };
@@ -7032,6 +7118,42 @@
           text: `Drivers and workshops across Ghana choose **Kash Option** for 100% factory-sealed OEM stock (DENSO Japan, NGK Japan, Hyundai/Kia MOBIS), VIN/chassis fitment verification, transparent GH¢ pricing, and same-day dispatch.`,
           nextStep: 'qa',
           showWhatsAppCta: false
+        });
+      }
+
+      if (intent.isDeliveryCostFollowUp || (intent.isDelivery && intent.deliveryArea)) {
+        salesChatState.lastBotTopic = 'delivery';
+        const area = intent.deliveryArea;
+        if (area && area.zone === 'accra-tema') {
+          return withOptionalMenu({
+            text: `**${area.label}** falls under our **30–45 minute Accra & Tema dispatch zone** from Community 18. Rider fees are typically **under GH¢50 or GH¢50** depending on your exact drop-off pin—confirm your exact rider fee directly with our WhatsApp dispatch team below.`,
+            nextStep: 'qa',
+            showWhatsAppCta: true,
+            isGreenHandoff: true,
+            skipImplicitPartCards: true,
+            whatsappLabel: 'Confirm Exact Rider Fee with Dispatch Team',
+            whatsappPrefill: `Hello Kash Option, please confirm the exact rider delivery fee to ${area.label}.`
+          });
+        }
+        if (area && area.zone === 'nationwide') {
+          return withOptionalMenu({
+            text: `**${area.label}** is covered by our **same-day nationwide dispatch** from Accra via parcel delivery. Confirm the exact same-day parcel fee and dispatch timing directly with our WhatsApp team below.`,
+            nextStep: 'qa',
+            showWhatsAppCta: true,
+            isGreenHandoff: true,
+            skipImplicitPartCards: true,
+            whatsappLabel: 'Confirm Same-Day Dispatch Fee with Sales Team',
+            whatsappPrefill: `Hello Kash Option, please confirm the exact same-day delivery fee to ${area.label}.`
+          });
+        }
+        return withOptionalMenu({
+          text: `Within **Accra & Tema** (30–45 min dispatch), rider fees are typically **under GH¢50 or GH¢50** depending on your exact drop-off pin; **outside Accra & Tema**, we run **same-day nationwide parcel dispatch**. Confirm your exact rider fee with our WhatsApp dispatch team below.`,
+          nextStep: 'qa',
+          showWhatsAppCta: true,
+          isGreenHandoff: true,
+          skipImplicitPartCards: true,
+          whatsappLabel: 'Confirm Exact Rider Fee with Dispatch Team',
+          whatsappPrefill: `Hello Kash Option, please confirm the exact delivery fee for my location (${q}).`
         });
       }
 
@@ -7214,7 +7336,7 @@
         const priceSummary = getCatalogPriceRangeSummary(brandMatches);
         salesChatState.lastBotTopic = 'fitment';
         return {
-          text: `Yes, we keep genuine OEM spark plugs in stock for **${brandLabel}** (${getOemMakerLabel(brandLabel)}, typically **${priceSummary.label}** per 4-piece set depending on engine). Share your **Model, Year & Engine** or drop a **17-char VIN** and I'll lock in the exact match.`,
+          text: `Yes, we keep genuine OEM spark plugs in stock for **${brandLabel}** (${getOemMakerLabel(brandLabel)}, typically **${priceSummary.label}** per 4-piece set depending on engine). Share your **Model, Year & Engine** or drop a **17-digit chassis number** and I'll lock in the exact match.`,
           nextStep: 'qa',
           showWhatsAppCta: false,
           skipImplicitPartCards: true
@@ -7310,7 +7432,7 @@
       if (intent.isVin) {
         salesChatState.lastBotTopic = 'vin';
         return withOptionalMenu({
-          text: "Just paste your **17-character VIN** (or Japanese chassis code) right here in the chat—I'll decode your vehicle specs immediately and pull the matching OEM spark plugs.",
+          text: "Just paste your **17-digit chassis number** (or Japanese frame code) right here in the chat—I'll decode your vehicle specs immediately and pull the matching OEM spark plugs.",
           nextStep: 'qa',
           showWhatsAppCta: false
         });
@@ -7496,8 +7618,8 @@
       ensureSalesChatControlsReady();
 
       const startedAt = Date.now();
-      const targetThinkingDelayMs = 75;
-      showSalesTypingIndicator('typing...');
+      const targetThinkingDelayMs = 2000;
+      showSalesTypingIndicator('Kash Auto Bot is typing...');
 
       let resolvedReply = null;
       let resolvedOptions = null;
@@ -7788,7 +7910,16 @@
         if (token !== salesChatTurnToken) return;
         clearSalesTypingIndicator();
 
-        resolvedReply = dedupeRepeatBotReply(resolvedReply);
+        const preserveSpecific = Boolean(
+          (resolvedOptions && resolvedOptions.recommendedPlugs && resolvedOptions.recommendedPlugs.length > 0) ||
+          intent.isDeliveryCostFollowUp ||
+          intent.isDelivery ||
+          intent.isPricing ||
+          intent.isMenuNavigation ||
+          intent.isWholesale ||
+          intent.isPayment
+        );
+        resolvedReply = dedupeRepeatBotReply(resolvedReply, preserveSpecific);
         salesChatState.turnCount = (salesChatState.turnCount || 0) + 1;
         salesChatState.lastReplyText = resolvedReply;
         salesChatState.qaHistory.push(
@@ -7805,7 +7936,7 @@
           clearSalesTypingIndicator();
           appendSalesChatMessage(
             'assistant',
-            "Tell me your car's **Make, Model, Year & Engine** (or paste your VIN) and I'll pull the verified OEM spark plug match right away."
+            "Tell me your car's **Make, Model, Year & Engine** (or paste your 17-digit chassis number) and I'll pull the verified OEM spark plug match right away."
           );
         }
       } finally {
@@ -9171,97 +9302,15 @@
       window.cancelAnimationFrame(revealRaf1);
       window.clearTimeout(revealFailsafeTimer);
 
-      if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
-        targets.forEach(el => {
-          el.classList.add('is-revealed');
-          el.style.opacity = '1';
-          el.style.transform = 'none';
-        });
-        unrevealedCount = 0;
-        ensureScrollRevealListeners();
-        updateScrollParallax();
-        return;
-      }
-
-      // Apply optional per-element stagger delay (capped at 220ms max; visible cards stagger at 55ms)
-      const visibleCardCounters = { homeProductGrid: 0, productGrid: 0 };
       targets.forEach(el => {
-        if (el.classList.contains('kash-product-card')) {
-          const parentGrid = el.parentElement;
-          const gridId = parentGrid ? parentGrid.id : '';
-          if (el.style.display !== 'none' && gridId && visibleCardCounters[gridId] !== undefined) {
-            const cardIdx = visibleCardCounters[gridId]++;
-            const cardDelay = Math.min(revealConfig.maxStaggerMs, cardIdx * revealConfig.cardStaggerMs);
-            el.style.setProperty('--reveal-delay', `${cardDelay}ms`);
-          } else {
-            el.style.setProperty('--reveal-delay', '0ms');
-          }
-          return;
-        }
-        const delayAttr = el.getAttribute('data-reveal-delay');
-        if (delayAttr) {
-          const cappedDelay = Math.min(revealConfig.maxStaggerMs, Math.max(0, parseInt(delayAttr, 10) || 0));
-          el.style.setProperty('--reveal-delay', `${cappedDelay}ms`);
-        }
+        el.style.setProperty('--reveal-delay', '0ms');
+        el.classList.add('is-revealed');
+        el.style.opacity = '1';
+        el.style.transform = 'none';
       });
-
-      if (resetPage) {
-        targets.forEach(el => {
-          el.classList.remove('is-revealed');
-          el.style.opacity = '';
-          el.style.transform = '';
-        });
-      } else if (resetProducts) {
-        document
-          .querySelectorAll('#homeProductGrid .scroll-reveal, #productGrid .scroll-reveal')
-          .forEach(el => {
-            el.classList.remove('is-revealed');
-            el.style.opacity = '';
-            el.style.transform = '';
-          });
-      }
-
-      unrevealedCount = targets.reduce((acc, el) => acc + (el.classList.contains('is-revealed') ? 0 : 1), 0);
+      unrevealedCount = 0;
       ensureScrollRevealListeners();
-      scheduleRevealFailsafe();
-
-      revealRaf1 = window.requestAnimationFrame(() => {
-        // Reveal all visible elements in the active view immediately without waiting for scroll events
-        evaluateScrollReveals();
-        runBatchedScrollFrame();
-
-        if (unrevealedCount <= 0) return;
-
-        activeRevealObserver = new IntersectionObserver(
-          entries => {
-            let batchCardIdx = 0;
-            let newlyRevealed = 0;
-            entries.forEach(entry => {
-              const vh = window.innerHeight || document.documentElement.clientHeight;
-              if (entry.isIntersecting || entry.boundingClientRect.top <= vh + revealConfig.triggerMargin) {
-                const cardIdx = entry.target.classList.contains('kash-product-card') ? batchCardIdx++ : undefined;
-                if (applyRevealedState(entry.target, cardIdx)) {
-                  newlyRevealed++;
-                }
-              }
-            });
-            if (newlyRevealed > 0) {
-              unrevealedCount = Math.max(0, unrevealedCount - newlyRevealed);
-              evaluateScrollReveals();
-            }
-          },
-          {
-            threshold: revealConfig.threshold,
-            rootMargin: revealConfig.rootMargin,
-          }
-        );
-
-        targets.forEach(el => {
-          if (!el.classList.contains('is-revealed') && el.offsetParent !== null) {
-            activeRevealObserver.observe(el);
-          }
-        });
-      });
+      updateScrollParallax();
     }
 
     function openWhatsAppUrl(url) {
@@ -10244,7 +10293,8 @@
           img.src = (plug.images && plug.images[0]) || 'https://iili.io/oHVNlFS.png';
           img.alt = `${plug.brand || ''} ${cleanCode} Spark Plug`;
           img.referrerPolicy = 'no-referrer';
-          img.loading = 'lazy';
+          img.loading = 'eager';
+          img.decoding = 'async';
           img.className = 'max-w-full max-h-full object-contain transition-transform duration-300 group-hover:scale-105';
           thumbWrap.appendChild(img);
 
@@ -10441,9 +10491,9 @@
 
       if (!rawChassis) {
         renderFitmentFinderResult({
-          badgeText: 'Missing VIN / Chassis',
-          title: 'Enter Your 17-Char VIN or Chassis Number',
-          noticeText: 'Please provide your 17-character VIN or chassis code above, or use Option 2 right below to check by Make, Year, Model & Engine.',
+          badgeText: 'Missing Chassis Number',
+          title: 'Enter Your 17-Digit Chassis Number',
+          noticeText: 'Please provide your 17-digit chassis or frame number above, or use Option 2 right below to check by Make, Year, Model & Engine.',
           whatsappText: 'Hello Kash Option, please help me verify exact OEM spark plug fitment for my car.'
         });
         return;
@@ -10471,7 +10521,7 @@
         renderFitmentFinderResult({
           badgeText: 'Missing Vehicle Info',
           title: 'Select Your Car Make & Model',
-          noticeText: 'Please choose your car Manufacturer and Model below, or verify instantly using your 17-character VIN above.',
+          noticeText: 'Please choose your car Manufacturer and Model below, or verify instantly using your 17-digit chassis number above.',
           whatsappText: 'Hello Kash Option, please help me verify exact OEM spark plug fitment for my car.'
         });
         return;
@@ -12288,7 +12338,7 @@
         img.src = src;
         img.alt = idx === 0 ? altText : `${altText} (${idx + 1} of ${imgs.length})`;
         img.decoding = 'async';
-        img.loading = (idx === 0 || opts.isDetail) ? 'eager' : 'lazy';
+        img.loading = 'eager';
         if ((idx === 0 && opts.isPriority) || (idx === 0 && opts.isDetail)) {
           img.setAttribute('fetchpriority', 'high');
           img.fetchPriority = 'high';
@@ -12660,7 +12710,7 @@
       img.src = thumbSrc;
       img.alt = seoImgAlt;
       img.referrerPolicy = 'no-referrer';
-      img.loading = 'lazy';
+      img.loading = 'eager';
       img.decoding = 'async';
       img.className = 'max-h-full max-w-full w-auto h-auto object-contain object-center transition-transform duration-300 group-hover:scale-105 select-none';
       thumbWrap.appendChild(img);
@@ -13270,7 +13320,7 @@
 
           <div>
             <label for="checkoutVin" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Chassis / VIN Number <span class="text-zinc-400 font-semibold normal-case">(Optional &mdash; verifies 100% fitment)</span></label>
-            <input type="text" id="checkoutVin" maxlength="17" placeholder="Optional — 17-character VIN (e.g. JTDZR42E60J...)" class="${baseInputClass} uppercase font-mono placeholder:normal-case placeholder:font-sans">
+            <input type="text" id="checkoutVin" maxlength="17" placeholder="Optional — 17-digit chassis number (e.g. JTDZR42E60J...)" class="${baseInputClass} uppercase font-mono placeholder:normal-case placeholder:font-sans">
           </div>
 
           <div class="pt-2">
