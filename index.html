@@ -4,26 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="google-site-verification" content="4S5CfgSapiMri3H9hrZAMW-SLzm_N8JxD9vIdPVGL4A" />
-  <title>KASH OPTION | Genuine NGK &amp; DENSO OEM Spark Plugs in Ghana | Toyota, Honda, Hyundai &amp; Kia | Wholesale &amp; Retail Supplier</title>
+  <title>Genuine OEM Spark Plugs in Ghana | NGK, DENSO &amp; MOBIS | KASH OPTION</title>
 
-  <meta name="description" content="Genuine spark plugs in Ghana on mrkash.net. Shop OEM spark plugs in Accra—Toyota spark plugs Ghana, Honda spark plugs Ghana, Hyundai and Kia spark plugs, NGK &amp; DENSO Original Iridium spark plugs.">
-  <meta name="keywords" content="Genuine spark plugs in Ghana, NGK spark plugs Ghana, DENSO spark plugs Ghana, OEM spark plugs in Accra, Toyota spark plugs Ghana, Honda spark plugs Ghana, Hyundai and Kia spark plugs, Wholesale spark plugs Ghana, Original Iridium spark plugs, Kash Option, mrkash.net">
+  <meta name="description" content="Buy 100% genuine NGK, DENSO &amp; MOBIS OEM spark plugs in Ghana (GH₵400+). Verified fitment for Toyota, Honda, Hyundai &amp; Kia with fast Accra &amp; nationwide delivery.">
+  <meta name="keywords" content="Genuine spark plugs in Ghana, NGK spark plugs Ghana, DENSO spark plugs Ghana, MOBIS spark plugs Ghana, OEM spark plugs in Accra, Toyota spark plugs Ghana, Honda spark plugs Ghana, Hyundai and Kia spark plugs, Wholesale spark plugs Ghana, Original Iridium spark plugs, Kash Option, mrkash.net">
   <meta name="author" content="KASH OPTION">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://mrkash.net/">
 
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="KASH OPTION | Genuine NGK &amp; DENSO OEM Spark Plugs in Ghana | Toyota, Honda, Hyundai &amp; Kia | Wholesale &amp; Retail Supplier">
-  <meta property="og:description" content="Genuine spark plugs in Ghana on mrkash.net. OEM spark plugs in Accra for Toyota, Honda, Hyundai &amp; Kia—Original Iridium spark plugs, retail &amp; wholesale.">
+  <meta property="og:title" content="Genuine OEM Spark Plugs in Ghana | NGK, DENSO &amp; MOBIS | KASH OPTION">
+  <meta property="og:description" content="Buy 100% genuine NGK, DENSO &amp; MOBIS OEM spark plugs in Ghana (GH₵400+). Verified fitment for Toyota, Honda, Hyundai &amp; Kia with fast Accra &amp; nationwide delivery.">
   <meta property="og:image" content="https://iili.io/oHVNlFS.png">
   <meta property="og:url" content="https://mrkash.net/">
   <meta property="og:site_name" content="KASH OPTION &bull; GHANA">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="KASH OPTION | Genuine NGK &amp; DENSO OEM Spark Plugs in Ghana | Toyota, Honda, Hyundai &amp; Kia | Wholesale &amp; Retail Supplier">
-  <meta name="twitter:description" content="Genuine NGK &amp; DENSO OEM spark plugs in Ghana. Original Iridium spark plugs for Toyota, Honda, Hyundai &amp; Kia—wholesale &amp; retail dispatch from Accra.">
+  <meta name="twitter:title" content="Genuine OEM Spark Plugs in Ghana | NGK, DENSO &amp; MOBIS | KASH OPTION">
+  <meta name="twitter:description" content="Genuine NGK, DENSO &amp; MOBIS OEM spark plugs in Ghana (GH₵400+). Original Iridium spark plugs for Toyota, Honda, Hyundai &amp; Kia—wholesale &amp; retail dispatch from Accra.">
   <meta name="twitter:image" content="https://iili.io/oHVNlFS.png">
 
   <!-- Favicon -->
@@ -1792,67 +1792,161 @@
       flex-wrap: wrap;
       gap: 6px;
     }
-    /* ================= SEAMLESS OBSIDIAN HERO RTL SLIDESHOW & BORDERLESS CATALOGUE ================= */
+    /* ================= 4-IMAGE HORIZONTAL HERO CAROUSEL ================= */
     #homeHeroSlideshow {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-      pointer-events: none;
+      position: relative;
+      width: 100%;
+      background-color: #0B0C0F;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       overflow: hidden;
+      z-index: 2;
     }
     #homeHeroSlideshow[hidden] {
       display: none !important;
     }
     .hero-slideshow-stage {
       position: relative;
+      max-width: 80rem;
+      margin: 0 auto;
       width: 100%;
-      height: 100%;
-      display: flex;
-      align-items: center;
+      padding: 12px 16px;
+      background-color: #0B0C0F;
       overflow: hidden;
+      touch-action: pan-y;
     }
-    @keyframes kashHeroSlideRtl {
-      0% {
-        transform: translate3d(0, 0, 0);
+    @media (min-width: 640px) {
+      .hero-slideshow-stage {
+        padding: 16px 24px;
       }
-      100% {
-        transform: translate3d(-50%, 0, 0);
+    }
+    @media (min-width: 1024px) {
+      .hero-slideshow-stage {
+        padding: 18px 32px;
       }
     }
     .hero-slideshow-track {
       display: flex;
-      align-items: center;
-      gap: 2.25rem;
-      width: max-content;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      gap: 0;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      border: none;
+      background-color: #0B0C0F;
       will-change: transform;
-      animation: kashHeroSlideRtl 46s linear infinite;
+      transform: translate3d(0, 0, 0);
+      transition: transform 680ms cubic-bezier(0.22, 1, 0.3, 1);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
     }
     .hero-slideshow-item {
-      flex: 0 0 auto;
-      width: 220px;
-      height: 220px;
+      flex: 0 0 64%;
+      width: 64%;
+      height: 132px;
+      margin: 0;
+      padding: 0 10px 0 0;
+      border: none;
       display: flex;
       align-items: center;
       justify-content: center;
-      opacity: 0.34;
-      -webkit-mask-image: radial-gradient(circle at center, #000000 45%, transparent 92%);
-      mask-image: radial-gradient(circle at center, #000000 45%, transparent 92%);
+      background-color: transparent;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .hero-slideshow-item:last-child {
+      padding-right: 0;
+    }
+    .hero-slideshow-card {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      background-color: #F5F5F7;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), border-color 240ms ease;
+    }
+    .hero-slideshow-item:hover .hero-slideshow-card {
+      transform: translate3d(0, -1px, 0);
+      border-color: rgba(227, 24, 24, 0.45);
     }
     @media (min-width: 640px) {
-      .hero-slideshow-track {
-        gap: 3.5rem;
-      }
       .hero-slideshow-item {
-        width: 310px;
-        height: 310px;
-        opacity: 0.42;
+        flex: 0 0 42%;
+        width: 42%;
+        height: 168px;
+        padding: 0 14px 0 0;
+      }
+      .hero-slideshow-card {
+        padding: 12px 18px;
+      }
+    }
+    @media (min-width: 1024px) {
+      .hero-slideshow-item {
+        flex: 0 0 36%;
+        width: 36%;
+        height: 192px;
+        padding: 0 16px 0 0;
+      }
+      .hero-slideshow-card {
+        padding: 14px 22px;
       }
     }
     .hero-slideshow-item img {
       width: 100%;
       height: 100%;
       object-fit: contain;
-      filter: contrast(1.08) saturate(1.04) brightness(0.95);
+      object-position: center;
+      display: block;
+      border: none;
+      filter: brightness(1.04) contrast(1.04);
+      mix-blend-mode: multiply;
+      user-select: none;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .hero-slideshow-next-btn {
+      position: absolute;
+      right: 22px;
+      top: 50%;
+      transform: translate3d(0, -50%, 0);
+      z-index: 4;
+      width: 38px;
+      height: 38px;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(18, 19, 24, 0.88);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+    }
+    @media (min-width: 1024px) {
+      .hero-slideshow-next-btn {
+        right: 40px;
+        width: 42px;
+        height: 42px;
+      }
+    }
+    .hero-slideshow-next-btn:hover {
+      background-color: #E31818;
+      border-color: rgba(255, 255, 255, 0.3);
+      transform: translate3d(0, -50%, 0) scale(1.04);
+    }
+    .hero-slideshow-next-btn:active {
+      transform: translate3d(0, -50%, 0) scale(0.96);
     }
     .hero-crimson-ambient-glow {
       background: radial-gradient(circle at 72% 45%, rgba(227, 24, 24, 0.2) 0%, rgba(160, 12, 12, 0.08) 38%, rgba(5, 5, 5, 0) 72%);
@@ -2021,7 +2115,7 @@
         animation-play-state: paused !important;
       }
       .hero-slideshow-track {
-        transform: none !important;
+        transition: none !important;
         will-change: auto;
       }
     }
@@ -2153,7 +2247,7 @@
       "logo": "https://mrkash.net/logo.png",
       "telephone": "+233240118846",
       "email": "info@mrkash.net",
-      "priceRange": "GH₵300 - GH₵700",
+      "priceRange": "GH₵400 - GH₵700",
       "paymentAccepted": "Mobile Money, Bank Transfer, Cash on Delivery",
       "currenciesAccepted": "GHS",
       "areaServed": [
@@ -2386,45 +2480,44 @@
     <!-- ================= ISOLATED LANDING PAGE ================= -->
     <div id="home" data-page="home" class="page-view relative z-[2]">
 
-      <!-- Minimalist Apple-Style Obsidian Hero (Slow-Motion RTL Spark Plug Slideshow) -->
-      <section id="homeHeroSection" class="relative z-[2] min-h-[78vh] sm:min-h-[84vh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
+      <!-- Compact Obsidian Storefront Hero + Visible Infinite Catalog Slideshow -->
+      <section id="homeHeroSection" class="relative z-[2] pt-[74px] sm:pt-[84px] pb-6 sm:pb-8 overflow-hidden">
 
-        <!-- Hero Spark Plug Slideshow Background Stage -->
-        <div id="homeHeroSlideshow" class="pointer-events-none" aria-hidden="true">
-          <div class="hero-crimson-ambient-glow absolute inset-0"></div>
-          <div class="hero-slideshow-stage">
+        <!-- 4-Image Horizontal Showcase Carousel -->
+        <div id="homeHeroSlideshow" class="mb-5 sm:mb-7" role="region" aria-label="Featured OEM Spark Plug Showcase">
+          <div id="homeHeroSlideshowStage" class="hero-slideshow-stage">
             <div id="homeHeroSlideshowTrack" class="hero-slideshow-track"></div>
+            <button type="button" id="heroSlideshowNextBtn" class="hero-slideshow-next-btn" aria-label="Next spark plug slide">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
           </div>
-          <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/85 to-[#050505]/40"></div>
-          <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#050505] to-transparent"></div>
-          <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent"></div>
         </div>
 
         <!-- Hero Editorial Copy & Primary CTA -->
-        <div class="max-w-7xl mx-auto w-full relative z-[2] py-6 sm:py-8">
-          <div class="max-w-3xl opacity-100">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 relative z-[2]">
+          <div class="max-w-2xl opacity-100">
 
             <!-- Eyebrow text -->
-            <div class="flex items-center gap-3 mb-5 sm:mb-6">
+            <div class="flex items-center gap-2.5 mb-2.5 sm:mb-3">
               <span class="accent-indicator"></span>
-              <span class="text-xs sm:text-[13px] font-bold uppercase tracking-widest text-silverMuted">
-                Buy Genuine NGK Denso Spark plugs in Ghana
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-silverMuted">
+                Buy Genuine NGK &amp; DENSO Spark Plugs in Ghana
               </span>
             </div>
 
             <!-- H1 Headline -->
-            <h1 class="headline-editorial text-3xl sm:text-5xl md:text-[3.5rem] leading-[1.06] text-white mb-5 drop-shadow-[0_6px_28px_rgba(0,0,0,0.95)]">
-              Kash Option is your trusted OEM spark plugs wholesaler in Ghana.
+            <h1 class="headline-editorial text-xl sm:text-3xl md:text-[2.15rem] leading-[1.14] text-white mb-2.5 sm:mb-3">
+              Kash Option is your trusted OEM spark plug wholesaler in Ghana.
             </h1>
 
             <!-- Hero Supporting Copy -->
-            <p class="text-sm sm:text-base md:text-lg text-metallicSilver max-w-2xl font-normal leading-relaxed mb-8 sm:mb-9">
-              We supply genuine NGK Denso and MOBIs spark plugs at affordable prices with fast nationwide delivery. 30 minutes Accra and Tema delivery same day Kumasi Takoradi Cape and Nationwide.
+            <p class="text-xs sm:text-sm md:text-[15px] text-metallicSilver max-w-2xl font-normal leading-relaxed mb-5 sm:mb-6">
+              We supply genuine NGK, DENSO &amp; MOBIS spark plugs at affordable prices, with fast nationwide delivery — 30 minutes in Accra &amp; Tema, same-day delivery to Kumasi, Takoradi, Cape Coast &amp; beyond.
             </p>
 
             <!-- Action Button -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 max-w-xl">
-              <button type="button" id="heroFindPlugsBtn" onclick="openSalesChat()" class="bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-7 py-4 rounded-full text-center flex items-center justify-center gap-2 whitespace-nowrap">
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 max-w-md">
+              <button type="button" id="heroFindPlugsBtn" onclick="openSalesChat()" class="bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-widest px-6 py-3.5 rounded-full text-center flex items-center justify-center gap-2 whitespace-nowrap">
                 <span>FIND PLUGS FOR MY CAR</span>
               </button>
             </div>
@@ -2435,18 +2528,18 @@
       </section>
 
       <!-- Compact Mobile-First E-Commerce Storefront Catalogue (6 Shuffled Items Across Manufacturers by Default) -->
-      <section id="homeCatalogueSection" class="relative z-[2] pt-6 sm:pt-10 pb-12 sm:pb-20 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="mb-6 sm:mb-8 space-y-3 scroll-reveal" data-reveal="headline">
+      <section id="homeCatalogueSection" class="relative z-[2] pt-4 sm:pt-6 pb-12 sm:pb-16 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="mb-4 sm:mb-6 space-y-2 scroll-reveal" data-reveal="headline">
           <div class="flex items-center gap-2">
             <span class="accent-indicator"></span>
-            <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Shop Genuine Auto Parts In Ghana</span>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Shop Genuine Auto Parts in Ghana</span>
           </div>
-          <div class="space-y-2 max-w-3xl">
-            <h2 class="text-lg sm:text-2xl font-bold text-white tracking-tight leading-snug">
-              at Kash Option, we simplify spark plugs shopping so you can find the right parts for your vehicle. Browse our wide selection of spark plugs all carefully sourced from Japan for quality and durability.
+          <div class="space-y-1.5 max-w-2xl">
+            <h2 class="text-sm sm:text-base md:text-[17px] font-semibold text-white tracking-tight leading-relaxed">
+              At Kash Option, we make finding the right spark plug easy. Our plugs are carefully sourced from Japan for quality and durability.
             </h2>
             <p class="text-xs sm:text-sm text-silverMuted font-normal leading-relaxed">
-              We professionally serve customers in Accra, Kumasi, Takoradi, Tamale, and nationwide with fast, free and reliable delivery.
+              We serve Accra, Kumasi, Takoradi, Tamale, and nationwide with fast, free, reliable delivery.
             </p>
           </div>
         </div>
@@ -2500,19 +2593,19 @@
     </div>
 
     <!-- ================= DISCRETE PAGE: PRODUCT CATALOGUE & REAL-TIME SEARCH ================= -->
-    <section id="catalogue" data-page="catalogue" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" hidden>
+    <section id="catalogue" data-page="catalogue" class="page-view pt-24 sm:pt-28 pb-16 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" hidden>
 
-      <div class="mb-8 sm:mb-10 space-y-3 scroll-reveal" data-reveal="headline">
+      <div class="mb-6 sm:mb-8 space-y-2 scroll-reveal" data-reveal="headline">
         <div class="flex items-center gap-2">
           <span class="accent-indicator"></span>
-          <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Shop Genuine Auto Parts In Ghana</span>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Shop Genuine Auto Parts in Ghana</span>
         </div>
-        <div class="space-y-2 max-w-3xl">
-          <h2 class="text-xl sm:text-3xl font-bold text-white tracking-tight leading-snug">
-            at Kash Option, we simplify spark plugs shopping so you can find the right parts for your vehicle. Browse our wide selection of spark plugs all carefully sourced from Japan for quality and durability.
+        <div class="space-y-1.5 max-w-2xl">
+          <h2 class="text-sm sm:text-base md:text-[17px] font-semibold text-white tracking-tight leading-relaxed">
+            At Kash Option, we make finding the right spark plug easy. Our plugs are carefully sourced from Japan for quality and durability.
           </h2>
           <p class="text-xs sm:text-sm text-silverMuted font-normal leading-relaxed">
-            We professionally serve customers in Accra, Kumasi, Takoradi, Tamale, and nationwide with fast, free and reliable delivery.
+            We serve Accra, Kumasi, Takoradi, Tamale, and nationwide with fast, free, reliable delivery.
           </p>
         </div>
       </div>
@@ -3681,36 +3774,202 @@
       return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     }
 
+    let heroSlideshowPauseTimer = null;
+    let heroSlideshowSlideIndex = 0;
+    let heroSlideshowItemCount = 0;
+    let heroSlideshowListenersBound = false;
+    let heroSlideshowDidDrag = false;
+
+    function clearHeroSlideshowTimers() {
+      if (heroSlideshowPauseTimer) {
+        window.clearTimeout(heroSlideshowPauseTimer);
+        heroSlideshowPauseTimer = null;
+      }
+    }
+
+    function getHeroSlideshowMetrics() {
+      const stageEl = document.getElementById('homeHeroSlideshowStage');
+      const trackEl = document.getElementById('homeHeroSlideshowTrack');
+      if (!stageEl || !trackEl || !trackEl.children.length) {
+        return { maxIndex: 0, offsets: [0] };
+      }
+      const cards = Array.from(trackEl.children);
+      const stageRect = stageEl.getBoundingClientRect();
+      const stageStyle = window.getComputedStyle(stageEl);
+      const padLeft = parseFloat(stageStyle.paddingLeft) || 0;
+      const padRight = parseFloat(stageStyle.paddingRight) || 0;
+      const innerWidth = Math.max(1, stageRect.width - padLeft - padRight);
+      const totalWidth = cards.reduce((sum, el) => sum + el.getBoundingClientRect().width, 0);
+      const maxOffset = Math.max(0, totalWidth - innerWidth);
+      const offsets = [0];
+      let accum = 0;
+      for (let i = 0; i < cards.length - 1; i++) {
+        accum += cards[i].getBoundingClientRect().width;
+        const clamped = Math.min(accum, maxOffset);
+        if (clamped - offsets[offsets.length - 1] > 8) {
+          offsets.push(clamped);
+        }
+      }
+      return { maxIndex: Math.max(0, offsets.length - 1), offsets };
+    }
+
+    function applyHeroSlideTransform(index, instant) {
+      const trackEl = document.getElementById('homeHeroSlideshowTrack');
+      if (!trackEl) return;
+      const { maxIndex, offsets } = getHeroSlideshowMetrics();
+      const safeIndex = maxIndex > 0 ? ((index % (maxIndex + 1)) + (maxIndex + 1)) % (maxIndex + 1) : 0;
+      heroSlideshowSlideIndex = safeIndex;
+      const offsetPx = offsets[safeIndex] || 0;
+      trackEl.style.transition = instant
+        ? 'none'
+        : 'transform 680ms cubic-bezier(0.22, 1, 0.3, 1)';
+      trackEl.style.transform = `translate3d(-${offsetPx.toFixed(2)}px, 0, 0)`;
+    }
+
+    function advanceHeroSlide(stepDelta) {
+      const { maxIndex } = getHeroSlideshowMetrics();
+      if (maxIndex <= 0) {
+        applyHeroSlideTransform(0, false);
+        return;
+      }
+      const nextIndex = (heroSlideshowSlideIndex + (stepDelta || 1) + (maxIndex + 1)) % (maxIndex + 1);
+      applyHeroSlideTransform(nextIndex, false);
+      scheduleNextHeroSlideStep();
+    }
+
+    function scheduleNextHeroSlideStep() {
+      clearHeroSlideshowTimers();
+      const slideshowEl = document.getElementById('homeHeroSlideshow');
+      const trackEl = document.getElementById('homeHeroSlideshowTrack');
+      if (!trackEl || heroSlideshowItemCount <= 1) return;
+      if (isPrefersReducedMotion()) return;
+      if (slideshowEl && slideshowEl.hidden) return;
+      if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
+
+      heroSlideshowPauseTimer = window.setTimeout(() => {
+        if (isPrefersReducedMotion()) return;
+        const containerEl = document.getElementById('homeHeroSlideshow');
+        if (containerEl && containerEl.hidden) return;
+        if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
+        advanceHeroSlide(1);
+      }, 3600);
+    }
+
     function initHeroSlideshow() {
       const trackEl = document.getElementById('homeHeroSlideshowTrack');
+      const stageEl = document.getElementById('homeHeroSlideshowStage');
+      const nextBtn = document.getElementById('heroSlideshowNextBtn');
       if (!trackEl || typeof plugDetailCatalog === 'undefined' || !Array.isArray(plugDetailCatalog)) return;
-      const pool = typeof fisherYatesShuffle === 'function'
-        ? fisherYatesShuffle(plugDetailCatalog.slice())
-        : plugDetailCatalog.slice();
-      const sampled = [];
+      clearHeroSlideshowTimers();
+      heroSlideshowSlideIndex = 0;
+
+      // Pick strictly 4 distinct catalog images across different plugs (no infinite cloning)
+      const uniquePlugImages = [];
       const seenImages = new Set();
-      for (let i = 0; i < pool.length && sampled.length < 4; i++) {
-        const plug = pool[i];
-        const imgSrc = plug && Array.isArray(plug.images) && plug.images[0] ? plug.images[0] : '';
-        if (!imgSrc || seenImages.has(imgSrc)) continue;
-        seenImages.add(imgSrc);
-        sampled.push({ src: imgSrc, partCode: plug.partCode || '' });
-      }
-      if (!sampled.length) return;
-      const items = [...sampled, ...sampled];
+      const shuffledPlugs = typeof fisherYatesShuffle === 'function'
+        ? fisherYatesShuffle(plugDetailCatalog)
+        : plugDetailCatalog.slice();
+
+      shuffledPlugs.forEach(plug => {
+        if (uniquePlugImages.length >= 4) return;
+        if (!plug || !Array.isArray(plug.images) || !plug.images[0]) return;
+        const primaryImg = plug.images[0];
+        if (seenImages.has(primaryImg)) return;
+        seenImages.add(primaryImg);
+        uniquePlugImages.push({
+          src: primaryImg,
+          plugId: plug.id,
+          alt: `${plug.brand} ${plug.partCode} Genuine OEM Spark Plug`
+        });
+      });
+
+      const items = uniquePlugImages.slice(0, 4);
+      heroSlideshowItemCount = items.length;
+      if (!items.length) return;
+
+      trackEl.style.transition = 'none';
+      trackEl.style.transform = 'translate3d(0px, 0, 0)';
       trackEl.innerHTML = '';
+      const frag = document.createDocumentFragment();
       items.forEach(item => {
+        const slideBtn = document.createElement('button');
+        slideBtn.type = 'button';
+        slideBtn.className = 'hero-slideshow-item';
+        slideBtn.setAttribute('aria-label', `View ${item.alt}`);
         const card = document.createElement('div');
-        card.className = 'hero-slideshow-item';
+        card.className = 'hero-slideshow-card';
         const img = document.createElement('img');
         img.src = item.src;
-        img.alt = '';
+        img.alt = item.alt;
         img.loading = 'eager';
         img.decoding = 'async';
         img.referrerPolicy = 'no-referrer';
         card.appendChild(img);
-        trackEl.appendChild(card);
+        slideBtn.appendChild(card);
+        slideBtn.addEventListener('click', () => {
+          if (heroSlideshowDidDrag) {
+            heroSlideshowDidDrag = false;
+            return;
+          }
+          if (typeof openPlugDetailModal === 'function') {
+            openPlugDetailModal(item.plugId, 'home');
+          }
+        });
+        frag.appendChild(slideBtn);
       });
+      trackEl.appendChild(frag);
+      void trackEl.offsetWidth;
+
+      if (!heroSlideshowListenersBound) {
+        heroSlideshowListenersBound = true;
+        if (nextBtn) {
+          nextBtn.addEventListener('click', e => {
+            e.preventDefault();
+            e.stopPropagation();
+            advanceHeroSlide(1);
+          });
+        }
+        if (stageEl) {
+          let touchStartX = 0;
+          let touchStartY = 0;
+          let touchActive = false;
+          stageEl.addEventListener('touchstart', e => {
+            if (!e.touches || !e.touches.length) return;
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+            touchActive = true;
+            heroSlideshowDidDrag = false;
+            clearHeroSlideshowTimers();
+          }, { passive: true });
+          stageEl.addEventListener('touchend', e => {
+            if (!touchActive || !e.changedTouches || !e.changedTouches.length) return;
+            touchActive = false;
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            const dy = e.changedTouches[0].clientY - touchStartY;
+            if (Math.abs(dx) > 32 && Math.abs(dx) > Math.abs(dy)) {
+              heroSlideshowDidDrag = true;
+              advanceHeroSlide(dx < 0 ? 1 : -1);
+            } else {
+              scheduleNextHeroSlideStep();
+            }
+          }, { passive: true });
+        }
+        window.addEventListener('resize', () => {
+          applyHeroSlideTransform(heroSlideshowSlideIndex, true);
+        }, { passive: true });
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'hidden') {
+            clearHeroSlideshowTimers();
+          } else {
+            const slideshowEl = document.getElementById('homeHeroSlideshow');
+            if (slideshowEl && !slideshowEl.hidden) {
+              scheduleNextHeroSlideStep();
+            }
+          }
+        });
+      }
+
+      scheduleNextHeroSlideStep();
     }
 
     function refreshScrollDomCache() {
@@ -6795,7 +7054,7 @@
         ? items
         : (typeof plugDetailCatalog !== 'undefined' && Array.isArray(plugDetailCatalog) ? plugDetailCatalog : []);
       const prices = source.map(p => Number(p && p.priceGhs)).filter(n => Number.isFinite(n) && n > 0);
-      if (!prices.length) return { min: 300, max: 700, label: 'GH\u00A2300\u2013GH\u00A2700' };
+      if (!prices.length) return { min: 400, max: 700, label: 'GH\u00A2400\u2013GH\u00A2700' };
       const min = Math.min(...prices);
       const max = Math.max(...prices);
       return {
@@ -7439,7 +7698,7 @@
         }
         const priceRange = getCatalogPriceRangeSummary();
         return {
-          text: `Genuine factory-sealed 4-piece OEM plug sets run between **${priceRange.label}** depending on vehicle and specification (standard Toyota iridium starts at GH¢300; Toyota/Hyundai/Kia/DENSO TT sets are GH¢400; Honda Turbo & Dynamic Force sets run GH¢600–GH¢700). Share your car Make, Model, Year & Engine—or a VIN—for an exact reference match.`,
+          text: `Genuine factory-sealed 4-piece OEM plug sets run between **${priceRange.label}** depending on vehicle and specification (Toyota, Hyundai, Kia & DENSO TT 4-piece sets are GH¢400; Honda Turbo & Dynamic Force sets run GH¢600–GH¢700). Share your car Make, Model, Year & Engine—or a VIN—for an exact reference match.`,
           nextStep: 'qa',
           showWhatsAppCta: false,
           skipImplicitPartCards: true
@@ -9288,8 +9547,8 @@
 
     /* ================= PAGE ROUTING & DYNAMIC SEO ARCHITECTURE ================= */
     const KASH_SITE_ORIGIN = 'https://mrkash.net';
-    const DEFAULT_SEO_TITLE = "KASH OPTION | Genuine NGK & DENSO OEM Spark Plugs in Ghana | Toyota, Honda, Hyundai & Kia | Wholesale & Retail Supplier";
-    const DEFAULT_SEO_DESCRIPTION = "Genuine spark plugs in Ghana on mrkash.net. Shop OEM spark plugs in Accra\u2014Toyota spark plugs Ghana, Honda spark plugs Ghana, Hyundai and Kia spark plugs, NGK & DENSO Original Iridium spark plugs.";
+    const DEFAULT_SEO_TITLE = "Genuine OEM Spark Plugs in Ghana | NGK, DENSO & MOBIS | KASH OPTION";
+    const DEFAULT_SEO_DESCRIPTION = "Buy 100% genuine NGK, DENSO & MOBIS OEM spark plugs in Ghana (GH\u00A2400+). Verified fitment for Toyota, Honda, Hyundai & Kia with fast Accra & nationwide delivery.";
 
     const KNOWLEDGE_GUIDE_ARTICLES = [
       {
@@ -9328,7 +9587,7 @@
         ],
         relatedParts: [
           { label: 'Toyota DENSO SC20HR11 (90919-01253)', slug: 'toyota-denso-90919-01253', price: 'GH\u00A2400' },
-          { label: 'Toyota DENSO SK20R11 (90919-01210)', slug: 'toyota-denso-90919-01210', price: 'GH\u00A2300' },
+          { label: 'Toyota DENSO SK20R11 (90919-01210)', slug: 'toyota-denso-90919-01210', price: 'GH\u00A2400' },
           { label: 'Honda NGK 12290-5PA-A01 (ILZKAR8J8SY)', slug: 'honda-ngk-12290-5pa-a01', price: 'GH\u00A2600' },
           { label: 'Hyundai MOBIS 18846-10060 (SILZKR6B10E)', slug: 'hyundai-mobis-18846-10060', price: 'GH\u00A2400' }
         ],
@@ -9385,8 +9644,8 @@
           }
         ],
         relatedParts: [
-          { label: 'Toyota DENSO SK20R11 (90919-01210)', slug: 'toyota-denso-90919-01210', price: 'GH\u00A2300' },
-          { label: 'Toyota DENSO SK16R11 (90919-01240)', slug: 'toyota-denso-90919-01240', price: 'GH\u00A2300' },
+          { label: 'Toyota DENSO SK20R11 (90919-01210)', slug: 'toyota-denso-90919-01210', price: 'GH\u00A2400' },
+          { label: 'Toyota DENSO SK16R11 (90919-01240)', slug: 'toyota-denso-90919-01240', price: 'GH\u00A2400' },
           { label: 'Toyota DENSO SC20HR11 (90919-01253)', slug: 'toyota-denso-90919-01253', price: 'GH\u00A2400' },
           { label: 'Toyota DENSO SC16HR11 (90919-01275)', slug: 'toyota-denso-90919-01275', price: 'GH\u00A2400' },
           { label: 'Toyota DENSO FC16HR-Q8 (90919-01289)', slug: 'toyota-denso-90919-01289', price: 'GH\u00A2600' }
@@ -9394,7 +9653,7 @@
         faqs: [
           {
             question: 'Which spark plug fits a Toyota Corolla in Ghana: SK20R11 or SC20HR11?',
-            answer: 'Corolla engines with M14 x 1.25 19 mm reach heads (such as 1ZZ-FE) use SK20R11 (90919-01210, GH\u20B5300 per 4-piece set), whereas Dual VVT-i 2ZR-FE / 1ZR-FE Corolla heads with M12 x 1.25 26.5 mm reach use SC20HR11 (90919-01253, GH\u20B5400 per 4-piece set) or SC16HR11 (90919-01275, GH\u20B5400).'
+            answer: 'Corolla engines with M14 x 1.25 19 mm reach heads (such as 1ZZ-FE) use SK20R11 (90919-01210, GH\u20B5400 per 4-piece set), whereas Dual VVT-i 2ZR-FE / 1ZR-FE Corolla heads with M12 x 1.25 26.5 mm reach use SC20HR11 (90919-01253, GH\u20B5400 per 4-piece set) or SC16HR11 (90919-01275, GH\u20B5400).'
           },
           {
             question: 'Can a 19 mm reach plug replace a 26.5 mm long-reach Toyota spark plug?',
@@ -9449,7 +9708,7 @@
           { label: 'Hyundai MOBIS 18846-11070 (SILZKR7B11)', slug: 'hyundai-mobis-18846-11070', price: 'GH\u00A2400' },
           { label: 'Kia MOBIS 18846-10060 (SILZKR6B10E)', slug: 'kia-mobis-18846-10060', price: 'GH\u00A2400' },
           { label: 'DENSO Iridium TT IKH20TT', slug: 'denso-ikh20tt', price: 'GH\u00A2400' },
-          { label: 'NGK Laser Platinum LZKAR6AP11', slug: 'ngk-lzkar6ap11', price: 'GH\u00A2300' }
+          { label: 'NGK Laser Platinum LZKAR6AP11', slug: 'ngk-lzkar6ap11', price: 'GH\u00A2400' }
         ],
         faqs: [
           {
@@ -9523,6 +9782,8 @@
     function getMechanicThreadLabel(plug) {
       if (!plug) return '';
       if (plug.mechanicThreadLabel) return String(plug.mechanicThreadLabel);
+      const code = String(plug.partCode || plug.sku || '').trim();
+      if (/^(?:18846-10060|18846-11070|18867-09095)$/i.test(code)) return '14 Long';
       const hex = String(plug.hexSize || '');
       const reach = String(plug.reach || '');
       const thread = String(plug.threadSize || '');
@@ -9798,15 +10059,20 @@
 
     function getPlugGhanaSeoDescription(plug) {
       if (!plug) return DEFAULT_SEO_DESCRIPTION;
-      if (plug.detailSummary) return plug.detailSummary;
-      if (plug.seoBlurb) return plug.seoBlurb;
+      const skuCode = String(plug.sku || plug.partCode || '').trim();
+      const baseSummary = String(plug.detailSummary || plug.seoBlurb || plug.summary || '').trim();
+      const threadNote = getMechanicThreadLabel(plug);
+      const priceNote = plug.priceLabel ? ` (${plug.priceLabel})` : '';
+      if (baseSummary) {
+        return `Genuine ${plug.brand} ${skuCode}${priceNote}${threadNote ? ` [${threadNote}]` : ''} OEM spark plugs in Ghana. ${baseSummary} Fast Accra & nationwide delivery.`;
+      }
       const models = Array.isArray(plug.models) ? plug.models.slice(0, 6).join(', ') : '';
       const isVehicleBrand = ['Toyota', 'Honda', 'Hyundai', 'Kia'].includes(plug.brand);
       const stampText = plug.bodyStamping || plug.ngkStamping || plug.oemNumber;
       const appPrefix = isVehicleBrand
-        ? `Genuine ${plug.brand} OEM spark plugs (${stampText}) engineered for ${plug.brand} ${models}`
-        : `Genuine ${plug.brand} spark plugs (${stampText}) engineered for ${models}`;
-      return `${appPrefix}. ${plug.electrodeMaterial || 'Precision OEM ignition specification'}.`;
+        ? `Genuine ${plug.brand} OEM spark plugs (${stampText}${priceNote}) engineered for ${plug.brand} ${models}`
+        : `Genuine ${plug.brand} spark plugs (${stampText}${priceNote}) engineered for ${models}`;
+      return `${appPrefix} in Ghana. ${plug.electrodeMaterial || 'Precision OEM ignition specification'} with fast Accra & nationwide delivery.`;
     }
 
     function upsertSeoHeadTag(selector, tagName, attrs, content) {
@@ -10382,6 +10648,11 @@
       const homeSlideshowEl = document.getElementById('homeHeroSlideshow');
       if (homeSlideshowEl) {
         homeSlideshowEl.hidden = validPage !== 'home';
+        if (validPage === 'home' && typeof scheduleNextHeroSlideStep === 'function') {
+          scheduleNextHeroSlideStep();
+        } else if (typeof clearHeroSlideshowTimers === 'function') {
+          clearHeroSlideshowTimers();
+        }
       }
 
       // Isolate display: hide all page views except target + apply crisp 160ms page-landing fade
@@ -11332,7 +11603,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SC20HR11',
-        sku: 'SC20HR11',
+        sku: '90919-01253',
         bodyStamping: 'SC20HR11 (90919-01253)',
         oemNumber: '90919-01253 / SC20HR11',
         cardPartLabel: '90919-01253 \u2022 SC20HR11',
@@ -11375,7 +11646,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SC16HR11',
-        sku: 'SC16HR11',
+        sku: '90919-01275',
         bodyStamping: 'SC16HR11 (90919-01275)',
         oemNumber: '90919-01275 / SC16HR11',
         cardPartLabel: '90919-01275 \u2022 SC16HR11',
@@ -11417,7 +11688,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK16HR11',
-        sku: 'SK16HR11',
+        sku: '90919-01233',
         bodyStamping: 'SK16HR11 (90919-01233)',
         oemNumber: '90919-01233 / SK16HR11',
         cardPartLabel: '90919-01233 \u2022 SK16HR11',
@@ -11459,7 +11730,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK20HR11',
-        sku: 'SK20HR11',
+        sku: '90919-01191',
         bodyStamping: 'SK20HR11 (90919-01191)',
         oemNumber: '90919-01191 / SK20HR11',
         cardPartLabel: '90919-01191 \u2022 SK20HR11',
@@ -11502,13 +11773,13 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK20R11',
-        sku: 'SK20R11',
+        sku: '90919-01210',
         bodyStamping: 'SK20R11 (90919-01210)',
         oemNumber: '90919-01210 / SK20R11',
         cardPartLabel: '90919-01210 \u2022 SK20R11',
         cardCompatCars: 'Camry, RAV4 & Avalon',
-        priceGhs: 300,
-        priceLabel: 'GH\u00A2300',
+        priceGhs: 400,
+        priceLabel: 'GH\u00A2400',
         packLabel: '4 PIECES',
         cardTitle: 'Toyota DENSO Laser Iridium',
         title: 'Toyota DENSO Laser Iridium Spark Plugs',
@@ -11544,13 +11815,13 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK16R11',
-        sku: 'SK16R11',
+        sku: '90919-01240',
         bodyStamping: 'SK16R11 (90919-01240)',
         oemNumber: '90919-01240 / SK16R11',
         cardPartLabel: '90919-01240 \u2022 SK16R11',
         cardCompatCars: 'Yaris / Vitz, Camry, RAV4 & Vios',
-        priceGhs: 300,
-        priceLabel: 'GH\u00A2300',
+        priceGhs: 400,
+        priceLabel: 'GH\u00A2400',
         packLabel: '4 PIECES',
         cardTitle: 'Toyota VVT-i DENSO Iridium',
         title: 'Toyota VVT-i DENSO Iridium Spark Plugs',
@@ -11586,7 +11857,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'FC16HR-Q8',
-        sku: 'FC16HR-Q8',
+        sku: '90919-01289',
         bodyStamping: 'FC16HR-Q8 (90919-01289)',
         oemNumber: '90919-01289 / FC16HR-Q8',
         cardPartLabel: '90919-01289 \u2022 FC16HR-Q8',
@@ -11630,6 +11901,7 @@
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18846-10060',
         sku: '18846-10060',
+        mechanicThreadLabel: '14 Long',
         bodyStamping: 'SILZKR6B10E',
         oemNumber: '18846-10060 / SILZKR6B10E',
         cardPartLabel: '18846-10060 \u2022 SILZKR6B10E',
@@ -11641,15 +11913,15 @@
         title: 'Hyundai MOBIS Iridium Spark Plugs',
         detailTitle: 'Hyundai MOBIS Iridium Spark Plugs',
         seoTitle: 'Hyundai i30, i40, Tucson & Veloster Genuine MOBIS Iridium Plugs (18846-10060 / SILZKR6B10E)',
-        detailSummary: 'Fits Elantra, Tucson, i30 & Veloster. Genuine Hyundai MOBIS iridium plugs built for smooth idle and coil protection.',
+        detailSummary: 'Fits Hyundai & Kia (Elantra, Tucson, i30, Veloster, Rio & Sportage). 14 Long genuine MOBIS iridium plugs built for smooth idle and coil protection.',
         shortTitle: 'Elantra • Tucson • i30 • Veloster',
-        seoBlurb: 'Hyundai i30, i40, Tucson & Veloster Genuine MOBIS Iridium Plugs (18846-10060 / SILZKR6B10E) with 12mm thread, 26.5mm reach, and 1.0mm gap.',
+        seoBlurb: 'Hyundai & Kia Genuine MOBIS Iridium Plugs (18846-10060 / SILZKR6B10E) — 14 Long specification with 12mm thread, 26.5mm reach, and 1.0mm gap.',
         images: [
           'https://iili.io/oKC1U0P.jpg',
           'https://iili.io/oKC1vsV.jpg',
           'https://iili.io/oKC1ezx.jpg'
         ],
-        summary: 'Genuine Hyundai Mobis OEM 18846-10060 (SILZKR6B10E) — i30, i40, Tucson, Veloster, Elantra.',
+        summary: 'Genuine Hyundai / Kia Mobis OEM 18846-10060 (SILZKR6B10E) [14 Long] — Elantra, Tucson, i30, i40, Veloster, Rio, Sportage.',
         models: ['i30', 'i40', 'Tucson', 'Veloster', 'Elantra'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -11659,8 +11931,8 @@
         electrodeMaterial: '0.6mm Laser-Welded Iridium / Platinum Chip Ground',
         heatRangeResistor: 'NGK Heat Range 6 \u2022 5.0 k\u03A9 Monolithic Resistor',
         antiCounterfeit: [
-          'Check Hyundai Genuine Parts security hologram seal on the MOBIS carton.',
-          'Verify 1.0mm factory gap, 12mm × 1.25mm thread, and 26.5mm extended reach.',
+          'Check Hyundai/Kia Genuine Parts security hologram seal on the MOBIS carton.',
+          'Verify 14 Long spec (12mm × 1.25mm thread, 26.5mm reach) and 1.0mm factory gap.',
           'Inspect crisp SILZKR6B10E hex stamping and trivalent thread plating.'
         ]
       },
@@ -11672,6 +11944,7 @@
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18846-11070',
         sku: '18846-11070',
+        mechanicThreadLabel: '14 Long',
         ngkStamping: 'SILZKR7B11',
         bodyStamping: 'SILZKR7B11',
         oemNumber: '18846-11070 / SILZKR7B11',
@@ -11684,15 +11957,15 @@
         title: 'Hyundai & Kia MOBIS Iridium Plugs',
         detailTitle: 'Hyundai & Kia MOBIS Iridium Plugs',
         seoTitle: 'Hyundai Elantra, Sonata & Tucson Genuine MOBIS Iridium Plugs (18846-11070 / SILZKR7B11)',
-        detailSummary: 'Fits Elantra, Sonata, Tucson & Sportage. Genuine MOBIS laser iridium plugs built for strong highway cooling and crisp throttle response.',
+        detailSummary: 'Fits Hyundai & Kia (Elantra, Sonata, Tucson, Sportage & Cerato). 14 Long genuine MOBIS laser iridium plugs built for highway cooling and crisp throttle response.',
         shortTitle: 'Elantra • Sonata • Tucson • Sportage',
-        seoBlurb: 'Hyundai Elantra, Sonata & Tucson Genuine MOBIS Iridium Plugs (18846-11070 / SILZKR7B11) with NGK heat range 7 and 26.5mm extended reach.',
+        seoBlurb: 'Hyundai & Kia Genuine MOBIS Iridium Plugs (18846-11070 / SILZKR7B11) — 14 Long specification with NGK heat range 7 and 26.5mm extended reach.',
         images: [
           'https://iili.io/oKCv4b2.jpg',
           'https://iili.io/oKCvrOl.jpg',
           'https://iili.io/oKCvUJf.jpg'
         ],
-        summary: 'Genuine Hyundai Mobis OEM 18846-11070 (SILZKR7B11) — i30, Tucson, Veloster, Elantra, Sonata.',
+        summary: 'Genuine Hyundai / Kia Mobis OEM 18846-11070 (SILZKR7B11) [14 Long] — Elantra, Sonata, Tucson, i30, Veloster, Sportage.',
         models: ['Elantra', 'Sonata', 'Tucson', 'i30', 'Veloster'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -11702,9 +11975,9 @@
         electrodeMaterial: '0.6mm Laser-Welded Iridium / Platinum Tip',
         heatRangeResistor: 'NGK Heat Range 7 \u2022 5.0 k\u03A9 Monolithic Resistor',
         antiCounterfeit: [
-          'Verify official Hyundai MOBIS packaging hologram and crisp 18846-11070 part label.',
-          'Check SILZKR7B11 NGK body stamping and smooth 26.5mm trivalent thread plating.',
-          'Confirm 16mm hex fitment and 1.1mm factory electrode gap.'
+          'Verify official Hyundai/Kia MOBIS packaging hologram and crisp 18846-11070 part label.',
+          'Check 14 Long spec (12mm × 1.25mm thread, 26.5mm reach) and SILZKR7B11 body stamping.',
+          'Confirm trivalent thread plating and 1.1mm factory electrode gap.'
         ]
       },
       {
@@ -11770,14 +12043,14 @@
         title: 'Hyundai T-GDI MOBIS Iridium Plugs',
         detailTitle: 'Hyundai T-GDI MOBIS Iridium Plugs',
         seoTitle: 'Hyundai Kona, Elantra & Tucson Genuine MOBIS Laser Iridium Plugs (18867-09095 / SILZKR8E9G)',
-        detailSummary: 'Fits Kona, Elantra & Tucson GDI/Turbo. Genuine Hyundai MOBIS cold-range laser iridium plugs built for high-boost stability.',
+        detailSummary: 'Fits Hyundai & Kia (Kona, Elantra, Tucson, Seltos & Sportage GDI/Turbo). 14 Long genuine MOBIS cold-range laser iridium plugs built for high-boost stability.',
         shortTitle: 'Kona • Elantra • Tucson',
-        seoBlurb: 'Hyundai Kona, Elantra & Tucson Genuine MOBIS Laser Iridium Plugs (18867-09095 / SILZKR8E9G) featuring NGK heat range 8 and 0.9mm gap.',
+        seoBlurb: 'Hyundai & Kia Genuine MOBIS Laser Iridium Plugs (18867-09095 / SILZKR8E9G) — 14 Long specification featuring NGK heat range 8 and 0.9mm gap.',
         images: [
           'https://iili.io/oKCDreS.jpg',
           'https://iili.io/oKCDUdl.jpg'
         ],
-        summary: 'Genuine Hyundai Mobis OEM 18867-09095 (SILZKR8E9G / ILZKR8C8G) — Kona, Elantra, Tucson.',
+        summary: 'Genuine Hyundai / Kia Mobis OEM 18867-09095 (SILZKR8E9G / ILZKR8C8G) [14 Long] — Kona, Elantra, Tucson, Seltos, Sportage.',
         models: ['Kona', 'Elantra', 'Tucson'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -11787,8 +12060,8 @@
         electrodeMaterial: '0.6mm Laser-Welded Iridium / Platinum Tip',
         heatRangeResistor: 'NGK Heat Range 8 \u2022 5.0 k\u03A9 Monolithic Resistor',
         antiCounterfeit: [
-          'Confirm genuine Hyundai 18867-09095 part label, security hologram, and SILZKR8E9G / ILZKR8C8G stamping.',
-          'Check 12mm × 1.25mm long-reach 26.5mm shell and 16mm hex drive.',
+          'Confirm genuine Hyundai/Kia 18867-09095 part label, security hologram, and SILZKR8E9G / ILZKR8C8G stamping.',
+          'Check 14 Long spec (12mm × 1.25mm thread, 26.5mm long reach).',
           'Verify 0.9mm turbo/GDI gap before fitting.'
         ]
       },
@@ -11812,15 +12085,15 @@
         title: 'Kia MOBIS Laser Iridium Spark Plugs',
         detailTitle: 'Kia MOBIS Laser Iridium Spark Plugs',
         seoTitle: 'Kia Rio, Sportage & Cerato Genuine OEM Iridium Plugs (18846-10060 / SILZKR6B10E)',
-        detailSummary: 'Fits Rio, Sportage, Cerato & Soul. Genuine Kia MOBIS iridium plugs delivering smooth idle and factory fuel economy.',
+        detailSummary: 'Fits Kia & Hyundai (Rio, Sportage, Cerato, Soul, Elantra & Tucson). 14 Long genuine MOBIS iridium plugs delivering smooth idle and factory fuel economy.',
         shortTitle: 'Rio • Sportage • Cerato • Soul',
-        seoBlurb: 'Kia Rio, Sportage & Cerato Genuine OEM Iridium Plugs (18846-10060 / SILZKR6B10E) with 12mm × 1.25mm thread and 26.5mm extended reach.',
+        seoBlurb: 'Kia & Hyundai Genuine OEM Iridium Plugs (18846-10060 / SILZKR6B10E) — 14 Long specification with 12mm × 1.25mm thread and 26.5mm extended reach.',
         images: [
           'https://iili.io/oKC1U0P.jpg',
           'https://iili.io/oKC1vsV.jpg',
           'https://iili.io/oKC1ezx.jpg'
         ],
-        summary: 'Genuine Kia Mobis OEM 18846-10060 (SILZKR6B10E) — Carens, Ceed, ProCeed, Rio, Soul, Sportage, Cerato.',
+        summary: 'Genuine Kia / Hyundai Mobis OEM 18846-10060 (SILZKR6B10E) [14 Long] — Carens, Ceed, ProCeed, Rio, Soul, Sportage, Cerato, Elantra.',
         models: ['Rio', 'Sportage', 'Cerato', 'Carens', 'Ceed', 'Soul'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -11830,8 +12103,8 @@
         electrodeMaterial: '0.6mm Laser-Welded Iridium / Platinum Tip',
         heatRangeResistor: 'NGK Heat Range 6 \u2022 5.0 k\u03A9 Monolithic Resistor',
         antiCounterfeit: [
-          'Check Kia Genuine Parts holographic security seal on box before opening.',
-          'Verify 12mm × 1.25mm thread, 26.5mm reach, 16mm hex, and 1.0mm gap.',
+          'Check Kia/Hyundai Genuine Parts holographic security seal on box before opening.',
+          'Verify 14 Long spec (12mm × 1.25mm thread, 26.5mm reach) and 1.0mm gap.',
           'Inspect sharp SILZKR6B10E ceramic and hex code markings.'
         ]
       },
@@ -11856,15 +12129,15 @@
         title: 'Kia MOBIS Laser Iridium Spark Plugs',
         detailTitle: 'Kia MOBIS Laser Iridium Spark Plugs',
         seoTitle: 'Kia Carens, Ceed, Rio, Soul & Sportage Genuine MOBIS Iridium Plugs (18846-11070 / SILZKR7B11)',
-        detailSummary: 'Fits Cerato, Sportage, Soul & Rio. Genuine Kia MOBIS laser iridium plugs engineered for consistent heat dissipation.',
+        detailSummary: 'Fits Kia & Hyundai (Cerato, Sportage, Soul, Rio, Elantra & Sonata). 14 Long genuine MOBIS laser iridium plugs engineered for consistent heat dissipation.',
         shortTitle: 'Cerato • Sportage • Soul • Rio',
-        seoBlurb: 'Kia Carens, Ceed, Rio, Soul & Sportage Genuine MOBIS Iridium Plugs (18846-11070 / SILZKR7B11) with NGK heat range 7 specification.',
+        seoBlurb: 'Kia & Hyundai Genuine MOBIS Iridium Plugs (18846-11070 / SILZKR7B11) — 14 Long specification with NGK heat range 7 and 26.5mm extended reach.',
         images: [
           'https://iili.io/oKCv4b2.jpg',
           'https://iili.io/oKCvrOl.jpg',
           'https://iili.io/oKCvUJf.jpg'
         ],
-        summary: 'Genuine Kia Mobis OEM 18846-11070 (SILZKR7B11) — Carens, Ceed, Rio, Soul, Sportage.',
+        summary: 'Genuine Kia / Hyundai Mobis OEM 18846-11070 (SILZKR7B11) [14 Long] — Carens, Ceed, Rio, Soul, Sportage, Elantra, Sonata.',
         models: ['Carens', 'Ceed', 'Rio', 'Soul', 'Sportage'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -11874,8 +12147,8 @@
         electrodeMaterial: '0.6mm Laser-Welded Iridium / Platinum Tip',
         heatRangeResistor: 'NGK Heat Range 7 \u2022 5.0 k\u03A9 Monolithic Resistor',
         antiCounterfeit: [
-          'Verify genuine MOBIS Kia holographic seal and crisp 18846-11070 part label.',
-          'Check SILZKR7B11 NGK body stamping and 26.5mm extended reach trivalent finish.',
+          'Verify genuine MOBIS Kia/Hyundai holographic seal and crisp 18846-11070 part label.',
+          'Check 14 Long spec (12mm × 1.25mm thread, 26.5mm extended reach) and SILZKR7B11 stamping.',
           'Confirm 5.0 kΩ internal ceramic resistor reading across all 4 plugs.'
         ]
       },
@@ -11929,6 +12202,7 @@
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18867-09095',
         sku: '18867-09095',
+        mechanicThreadLabel: '14 Long',
         ngkStamping: 'SILZKR8E9G / ILZKR8C8G',
         bodyStamping: 'SILZKR8E9G / ILZKR8C8G',
         oemNumber: '18867-09095 / SILZKR8E9G / ILZKR8C8G',
@@ -11941,14 +12215,14 @@
         title: 'Kia T-GDI MOBIS Iridium Plugs',
         detailTitle: 'Kia T-GDI MOBIS Iridium Plugs',
         seoTitle: 'Kia Seltos, Sportage & Soul Genuine MOBIS Laser Iridium Plugs (18867-09095 / SILZKR8E9G)',
-        detailSummary: 'Fits Seltos, Sportage & Soul GDI/Turbo. Genuine Kia MOBIS cold-range laser iridium plugs built for high-load ignition.',
+        detailSummary: 'Fits Kia & Hyundai (Seltos, Sportage, Soul, Kona & Elantra GDI/Turbo). 14 Long genuine MOBIS cold-range laser iridium plugs built for high-load ignition.',
         shortTitle: 'Seltos • Sportage • Soul',
-        seoBlurb: 'Kia Seltos, Sportage & Soul Genuine MOBIS Laser Iridium Plugs (18867-09095 / SILZKR8E9G) with 12mm × 1.25mm thread and heat range 8.',
+        seoBlurb: 'Kia & Hyundai Genuine MOBIS Laser Iridium Plugs (18867-09095 / SILZKR8E9G) — 14 Long specification with 12mm × 1.25mm thread and heat range 8.',
         images: [
           'https://iili.io/oKCDreS.jpg',
           'https://iili.io/oKCDUdl.jpg'
         ],
-        summary: 'Genuine Kia Mobis OEM 18867-09095 (SILZKR8E9G / ILZKR8C8G) — Seltos, Sportage, Soul.',
+        summary: 'Genuine Kia / Hyundai Mobis OEM 18867-09095 (SILZKR8E9G / ILZKR8C8G) [14 Long] — Seltos, Sportage, Soul, Kona, Elantra.',
         models: ['Seltos', 'Sportage', 'Soul'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -11958,8 +12232,8 @@
         electrodeMaterial: '0.6mm Laser-Welded Iridium / Platinum Tip',
         heatRangeResistor: 'NGK Heat Range 8 \u2022 5.0 k\u03A9 Monolithic Resistor',
         antiCounterfeit: [
-          'Inspect authentic 18867-09095 Kia MOBIS carton seal and SILZKR8E9G / ILZKR8C8G stamping.',
-          'Verify 12mm × 1.25mm thread, 26.5mm reach, and 16mm hex fitment.',
+          'Inspect authentic 18867-09095 Kia/Hyundai MOBIS carton seal and SILZKR8E9G / ILZKR8C8G stamping.',
+          'Verify 14 Long spec (12mm × 1.25mm thread, 26.5mm reach).',
           'Preserve the 0.9mm factory gap for boosted GDI applications.'
         ]
       },
@@ -11970,7 +12244,7 @@
         authenticityLabel: 'GENUINE HONDA OEM',
         oemMaker: 'NGK Japan OEM',
         partCode: '12290-542-A01',
-        sku: '12290-542-A01',
+        sku: '12290-5A2-A01',
         ngkStamping: 'DILKAR7G11GS / DILKAR7H11GS',
         bodyStamping: 'DILKAR7G11GS / DILKAR7H11GS',
         oemNumber: '12290-5A2-A01 / DILKAR7G11GS',
@@ -11991,7 +12265,7 @@
           'https://iili.io/oKndji7.jpg',
           'https://iili.io/oKndNf9.jpg'
         ],
-        summary: 'Genuine Honda OEM 12290-5A2-A01 / 12290-542-A01 (DILKAR7G11GS / DILKAR7H11GS) — Civic, Accord, CR-V, Fit, Jazz, HR-V.',
+        summary: 'Genuine Honda OEM 12290-5A2-A01 (DILKAR7G11GS / DILKAR7H11GS) — Civic, Accord, CR-V, Fit, Jazz, HR-V.',
         models: ['Civic', 'Accord', 'CR-V', 'Fit', 'Jazz', 'HR-V'],
         threadSize: '12mm \u00D7 1.25mm',
         reach: '26.5mm',
@@ -12190,8 +12464,8 @@
         oemNumber: 'LZKAR6AP11 / Stock #6643',
         cardPartLabel: 'LZKAR6AP11 \u2022 #6643',
         cardCompatCars: 'Tiida, Qashqai, X-Trail & Renault',
-        priceGhs: 300,
-        priceLabel: 'GH\u00A2300',
+        priceGhs: 400,
+        priceLabel: 'GH\u00A2400',
         packLabel: '4 PIECES',
         cardTitle: 'Nissan & Renault NGK Platinum',
         title: 'Nissan & Renault NGK Laser Platinum Plugs',
@@ -13092,7 +13366,7 @@
       card.setAttribute('data-mechanic-size', mechanicLabel.toLowerCase());
       card.setAttribute(
         'data-keywords',
-        `${plug.brand} ${plug.cardTitle || ''} ${plug.title || ''} ${plug.detailTitle || ''} ${plug.oemMaker} ${plug.partCode} ${plug.oemNumber} ${plug.ngkStamping || ''} ${plug.models.join(' ')} ${makeModelPairs} ${searchAliases} ${mechanicLabel} ${plug.threadSize || ''} ${plug.reach || ''} ${plug.hexSize || ''} ${plug.priceLabel} ${plug.priceGhs} ${getPlugFilterTags(plug).join(' ')}`.toLowerCase()
+        `${plug.brand} ${plug.cardTitle || ''} ${plug.title || ''} ${plug.detailTitle || ''} ${plug.oemMaker} ${plug.sku || ''} ${plug.partCode} ${plug.oemNumber} ${plug.ngkStamping || ''} ${plug.models.join(' ')} ${makeModelPairs} ${searchAliases} ${mechanicLabel} ${plug.threadSize || ''} ${plug.reach || ''} ${plug.hexSize || ''} ${plug.priceLabel} ${plug.priceGhs} ${getPlugFilterTags(plug).join(' ')}`.toLowerCase()
       );
 
       card.addEventListener('pointerenter', () => {
@@ -13275,37 +13549,11 @@
       cachedKashKnowledgeIndex = null;
     }
 
-    const PLUG_INTERCHANGE_META = {
-      'SC20HR11': '90919-01253 \u2022 DENSO SC20HR11 \u2022 DENSO IXEH22TT',
-      'SC16HR11': '90919-01275 \u2022 DENSO SC16HR11 \u2022 DENSO IXEH20TT',
-      'SK16HR11': '90919-01233 \u2022 DENSO SK16HR11 \u2022 DENSO IKH16TT',
-      'SK20HR11': '90919-01191 \u2022 DENSO SK20HR11 \u2022 DENSO IKH20TT',
-      'SK20R11': '90919-01210 \u2022 90919-01247 \u2022 DENSO SK20R11 \u2022 DENSO IK20TT',
-      'SK16R11': '90919-01240 \u2022 DENSO SK16R11 \u2022 DENSO IK16TT',
-      'FC16HR-Q8': '90919-01289 \u2022 DENSO FC16HR-Q8',
-      '18846-10060': '18846-10060 \u2022 18846-11060 \u2022 NGK SILZKR6B10E (93815)',
-      '18846-11070': '18846-11070 \u2022 NGK SILZKR7B11 (9723)',
-      '27410-37100': '27410-37100 \u2022 NGK PFR5N-11 (5838)',
-      '18867-09095': '18867-09095 \u2022 NGK SILZKR8E9G \u2022 NGK ILZKR8C8G',
-      '12290-542-A01': '12290-5A2-A01 \u2022 12290-542-A01 \u2022 NGK DILKAR7G11GS (91578)',
-      '12290-5PA-A01': '12290-5PA-A01 \u2022 NGK ILZKAR8J8SY (95660)',
-      '12290-6A0-A01': '12290-6A0-A01 \u2022 NGK DILKAR8P8SY',
-      '12290-R70-A01': '12290-R70-A01 \u2022 12290-R40-A01 \u2022 NGK ILZKR7B11S (5787)',
-      '12290-5R0-003': '12290-5R0-003 \u2022 NGK DILZKAR7C11S (90137)',
-      'IZFR6K-11S': '9807B-561BW \u2022 12290-R48-H01 \u2022 NGK IZFR6K-11S (5266)',
-      'LZKAR6AP11': '22401-ED815 \u2022 NGK LZKAR6AP11 (6643)',
-      'IK20TT': 'DENSO #4702 \u2022 DENSO IK20TT',
-      'IK16TT': 'DENSO #4701 \u2022 DENSO IK16TT',
-      'IKH16TT': 'DENSO #4703 \u2022 DENSO IKH16TT',
-      'IKH20TT': 'DENSO #4704 \u2022 DENSO IKH20TT',
-      'IXEH20TT': 'DENSO #4711 \u2022 DENSO IXEH20TT',
-      'IXEH22TT': 'DENSO #4712 \u2022 DENSO IXEH22TT'
-    };
-
-    function getPlugInterchangeLabel(plug) {
-      const hit = PLUG_INTERCHANGE_META[plug.partCode];
-      if (hit) return hit;
-      return String(plug.oemNumber || plug.partCode || '').replace(/\s*\/\s*/g, ' \u2022 ');
+    function getPlugPrimaryOemNumber(plug) {
+      if (!plug) return '';
+      if (plug.sku) return String(plug.sku).trim();
+      const oemPrimary = String(plug.oemNumber || plug.partCode || '').split('/')[0].trim();
+      return oemPrimary || String(plug.partCode || '').trim();
     }
 
     function buildSuggestedCarouselCard(item) {
@@ -13517,7 +13765,8 @@
       const extraDl = document.createElement('dl');
       extraDl.className = 'mt-3.5 text-xs sm:text-[13px] space-y-2';
       [
-        ['OEM Interchange', getPlugInterchangeLabel(plug)],
+        ['SKU', plug.sku || getPlugPrimaryOemNumber(plug)],
+        ['OEM Part Number', getPlugPrimaryOemNumber(plug)],
         ['Heat Range & Resistor', plug.heatRangeResistor || '5.0 k\u03A9 Monolithic Resistor'],
         ['Installation Torque', plug.torque]
       ].forEach(([label, val]) => {
