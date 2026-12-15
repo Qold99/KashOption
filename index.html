@@ -29,13 +29,12 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="https://mrkash.net/logo.png">
 
-  <!-- Preconnect External Origins & Preload Hero Spark Plug -->
+  <!-- Preconnect External Origins -->
   <link rel="preconnect" href="https://iili.io" crossorigin>
   <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="https://iili.io/oHVNlFS.png" fetchpriority="high">
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" crossorigin>
 
   <!-- Non-blocking Google Fonts: Plus Jakarta Sans & JetBrains Mono (display=swap) -->
@@ -179,35 +178,29 @@
       display: inline-block;
     }
 
-    /* ================= FLOATING TITANIUM CARD SYSTEM ================= */
+    /* ================= BORDERLESS EDITORIAL SURFACE SYSTEM ================= */
     .liquid-glass {
-      background-color: #111315;
-      border: 1px solid #34383D;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      background-color: transparent;
+      border: none;
+      box-shadow: none;
     }
 
     main .liquid-glass,
     main .porsche-card,
     footer .liquid-glass {
       position: relative;
-      background-color: #111315;
+      background-color: transparent;
       background-image: none;
       backdrop-filter: none;
       -webkit-backdrop-filter: none;
-      border: 1px solid #34383D;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      border: none;
+      box-shadow: none;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
       transition:
         transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
-        background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
-        box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1);
+        background-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
     }
     main .liquid-glass::before,
     main .porsche-card::before,
@@ -219,48 +212,35 @@
     .liquid-glass-interactive {
       transition:
         transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
-        background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
-        box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1);
+        background-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
     }
     main .liquid-glass-interactive:hover,
     main .porsche-card:hover {
-      background-color: #16191D;
-      border-color: #454A52;
+      background-color: rgba(255, 255, 255, 0.025);
       transform: translate3d(0, -2px, 0);
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.11),
-        0 18px 36px -8px rgba(0, 0, 0, 0.85);
     }
     main .liquid-glass-interactive:active,
     main .porsche-card:active {
       transform: scale(0.99) translate3d(0, 0, 0);
     }
 
-    /* Base Interior Card Fallback (Fitment Finder & Guide Detail) */
+    /* Borderless Editorial Sections (Fitment Finder, Menu Pages & Guide Detail) */
     main .kash-interior-card,
     main .risk-inset-card {
       position: relative;
-      background-color: #111315;
+      background-color: transparent;
       background-image: none;
       backdrop-filter: none;
       -webkit-backdrop-filter: none;
-      border: 1px solid #34383D;
-      border-left: 2px solid #E31818;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      border: none;
+      box-shadow: none;
       transform: translate3d(0, 0, 0);
-      transition:
-        background-color 240ms ease,
-        border-color 240ms ease,
-        box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 240ms ease;
     }
 
-    /* Pure Floating Titanium Finish Strictly on the 7 Menu Pages (Zero Red Side Bars, Zero Red Glow) */
     #wholesale .kash-interior-card,
     #wholesale .liquid-glass,
     #wholesale .risk-inset-card,
@@ -284,21 +264,15 @@
     #privacy-policy .risk-inset-card {
       position: relative;
       overflow: hidden;
-      background-color: #141518;
+      background-color: transparent;
       background-image: none;
       backdrop-filter: none;
       -webkit-backdrop-filter: none;
-      border: 1px solid #2A2D32;
-      border-radius: 16px;
-      box-shadow:
-        0 16px 36px -6px rgba(0, 0, 0, 0.88),
-        0 4px 12px -2px rgba(0, 0, 0, 0.65),
-        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
       transform: translate3d(0, 0, 0);
-      transition:
-        background-color 240ms ease,
-        border-color 240ms ease,
-        box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 240ms ease;
     }
     #wholesale .kash-interior-card::before,
     #wholesale .liquid-glass::before,
@@ -323,37 +297,6 @@
     #privacy-policy .risk-inset-card::before {
       content: none;
       display: none;
-    }
-    @media (hover: hover) and (pointer: fine) {
-      #wholesale .kash-interior-card:hover,
-      #wholesale .liquid-glass:hover,
-      #wholesale .risk-inset-card:hover,
-      #trust .kash-interior-card:hover,
-      #trust .liquid-glass:hover,
-      #trust .risk-inset-card:hover,
-      #how-to-order .kash-interior-card:hover,
-      #how-to-order .liquid-glass:hover,
-      #how-to-order .risk-inset-card:hover,
-      #knowledge .kash-interior-card:hover,
-      #knowledge .liquid-glass:hover,
-      #knowledge .risk-inset-card:hover,
-      #faqs .kash-interior-card:hover,
-      #faqs .liquid-glass:hover,
-      #faqs .risk-inset-card:hover,
-      #contact-view .kash-interior-card:hover,
-      #contact-view .liquid-glass:hover,
-      #contact-view .risk-inset-card:hover,
-      #privacy-policy .kash-interior-card:hover,
-      #privacy-policy .liquid-glass:hover,
-      #privacy-policy .risk-inset-card:hover {
-        background-color: #181A1F;
-        border-color: #363A42;
-        box-shadow:
-          0 20px 40px -6px rgba(0, 0, 0, 0.92),
-          0 6px 16px -2px rgba(0, 0, 0, 0.72),
-          inset 0 1px 0 rgba(255, 255, 255, 0.11);
-        transform: translate3d(0, 0, 0);
-      }
     }
 
     .liquid-glass-btn {
@@ -785,20 +728,16 @@
     .kash-product-card,
     .product-item.hover-lift {
       position: relative;
-      background-color: #111315;
-      border: 1px solid #34383D;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      background-color: #0D0E11;
+      border: none;
+      box-shadow: none;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
       transform: translate3d(0, 0, 0);
-      will-change: transform, box-shadow;
+      will-change: transform, background-color;
       transition:
         transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
-        background-color 240ms ease,
-        border-color 240ms ease,
-        box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1);
+        background-color 240ms ease;
     }
     @media (hover: hover) and (pointer: fine) {
       .kash-gallery:hover .kash-gallery-arrow {
@@ -811,12 +750,8 @@
       }
       .kash-product-card:hover,
       .product-item.hover-lift:hover {
-        background-color: #16191D;
-        border-color: #454A52;
-        transform: translate3d(0, -5px, 0);
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, 0.11),
-          0 18px 36px -8px rgba(0, 0, 0, 0.85);
+        background-color: #13151A;
+        transform: translate3d(0, -4px, 0);
       }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -825,7 +760,7 @@
       .kash-product-card:hover,
       .product-item.hover-lift:hover {
         transform: none !important;
-        transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease !important;
+        transition: background-color 200ms ease !important;
       }
     }
     .kash-product-card:active,
@@ -836,10 +771,6 @@
     .product-item.hover-lift:focus-visible {
       outline: 1px solid #E31818;
       outline-offset: 2px;
-      border-color: #E31818;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.1),
-        0 14px 32px -8px rgba(0, 0, 0, 0.82);
     }
     .kash-gallery-dots {
       position: absolute;
@@ -1004,12 +935,9 @@
       transform: scale(0.94);
     }
     .vin-notice-box {
-      background: #111315;
-      border: 1px solid #34383D;
-      border-left: 2px solid #E31818;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      background: transparent;
+      border: none;
+      box-shadow: none;
     }
 
     /* Studio Hero Lighting */
@@ -1225,6 +1153,17 @@
     #menuTriggerBtn.is-open .menu-icon-close {
       opacity: 1;
       transform: rotate(0deg) scale(1);
+    }
+
+    #menuOverlay .menu-nav-link.is-active {
+      color: #E31818;
+    }
+    #menuShopSubmenu[hidden] {
+      display: none !important;
+    }
+    #menuShopToggleBtn[aria-expanded="true"] .menu-shop-chevron {
+      transform: rotate(90deg);
+      color: #E31818;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1853,20 +1792,72 @@
       flex-wrap: wrap;
       gap: 6px;
     }
-    /* ================= SEAMLESS OBSIDIAN HERO BLEND & MINIMALIST CATALOGUE ================= */
-    #homeHeroFixedBg {
+    /* ================= SEAMLESS OBSIDIAN HERO RTL SLIDESHOW & BORDERLESS CATALOGUE ================= */
+    #homeHeroSlideshow {
       position: absolute;
       inset: 0;
       z-index: 0;
       pointer-events: none;
       overflow: hidden;
-      opacity: var(--hero-bg-opacity, 1);
-      transform: translate3d(0, 0, 0);
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
     }
-    #homeHeroFixedBg[hidden] {
+    #homeHeroSlideshow[hidden] {
       display: none !important;
+    }
+    .hero-slideshow-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    @keyframes kashHeroSlideRtl {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+    .hero-slideshow-track {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+      width: max-content;
+      will-change: transform;
+      animation: kashHeroSlideRtl 46s linear infinite;
+    }
+    .hero-slideshow-item {
+      flex: 0 0 auto;
+      width: 220px;
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.34;
+      -webkit-mask-image: radial-gradient(circle at center, #000000 45%, transparent 92%);
+      mask-image: radial-gradient(circle at center, #000000 45%, transparent 92%);
+    }
+    @media (min-width: 640px) {
+      .hero-slideshow-track {
+        gap: 3.5rem;
+      }
+      .hero-slideshow-item {
+        width: 310px;
+        height: 310px;
+        opacity: 0.42;
+      }
+    }
+    .hero-slideshow-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: contrast(1.08) saturate(1.04) brightness(0.95);
+    }
+    .hero-crimson-ambient-glow {
+      background: radial-gradient(circle at 72% 45%, rgba(227, 24, 24, 0.2) 0%, rgba(160, 12, 12, 0.08) 38%, rgba(5, 5, 5, 0) 72%);
+      opacity: 1;
+      pointer-events: none;
     }
     #fitment-finder .kash-fitment-field {
       background-color: #141518;
@@ -1878,68 +1869,29 @@
       background-color: #191B20;
       box-shadow: 0 0 0 1.5px rgba(227, 24, 24, 0.85);
     }
-    .hero-plug-masked-wrap {
-      transform: translate3d(0, 0, 0);
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-    }
-    .hero-plug-masked-img {
-      opacity: 1;
-      will-change: transform, opacity;
-      -webkit-mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
-      mask-image: radial-gradient(ellipse 68% 72% at 54% 48%, #000000 36%, rgba(0, 0, 0, 0.65) 62%, transparent 94%);
-      filter: contrast(1.2) brightness(1.06) saturate(1.06) drop-shadow(0 0 42px rgba(255, 31, 31, 0.36)) drop-shadow(0 18px 34px rgba(0, 0, 0, 0.82));
-      transform: translate3d(0, 0, 0);
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-    }
-    .hero-plug-motion {
-      transform: translate3d(0, 0, 0);
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-    }
-    .hero-crimson-ambient-glow {
-      background: radial-gradient(circle at 65% 42%, rgba(227, 24, 24, 0.34) 0%, rgba(160, 12, 12, 0.14) 38%, rgba(5, 5, 5, 0) 72%);
-      opacity: 1;
-      pointer-events: none;
-      will-change: transform, opacity;
-      transform: translate3d(0, 0, 0);
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-    }
     .catalogue-card-interactive {
       cursor: pointer;
     }
     .catalogue-card-interactive:focus-visible {
       outline: 1px solid #E31818;
       outline-offset: 2px;
-      border-color: #E31818;
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.75);
     }
     .plug-more-card {
       position: relative;
-      background-color: #111315;
-      border: 1px solid #34383D;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      background-color: #0D0E11;
+      border: none;
+      box-shadow: none;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
       transform: translate3d(0, 0, 0);
       transition:
         transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 220ms ease,
-        background-color 220ms ease,
-        box-shadow 220ms ease;
+        background-color 220ms ease;
     }
     @media (hover: hover) and (pointer: fine) {
       .plug-more-card:hover {
         transform: translate3d(0, -2px, 0);
-        background-color: #16191D;
-        border-color: #454A52;
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, 0.11),
-          0 18px 36px -8px rgba(0, 0, 0, 0.85);
+        background-color: #13151A;
       }
     }
     .plug-more-card:active {
@@ -1948,10 +1900,7 @@
     #product-detail .plug-spec-card {
       position: relative;
       background: transparent;
-      border-top: 1px solid #1F2024;
-      border-bottom: 1px solid #1F2024;
-      border-left: none;
-      border-right: none;
+      border: none;
       border-radius: 0;
       padding-left: 0;
       padding-right: 0;
@@ -1959,45 +1908,35 @@
     }
     #checkout .plug-spec-card {
       position: relative;
-      background-color: #111315;
-      border: 1px solid #34383D;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      background-color: #0D0E11;
+      border: none;
+      box-shadow: none;
     }
     .tabular-nums {
       font-variant-numeric: tabular-nums;
     }
-    /* ================= ARCHITECTURAL COMMERCIAL SHOWCASE CARD ================= */
+    /* ================= BORDERLESS EDITORIAL SHOWCASE ================= */
     .flagship-showcase-card {
       position: relative;
       border-radius: 16px;
       overflow: hidden;
-      background-color: #111315;
-      border: 1px solid #34383D;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 12px 28px -8px rgba(0, 0, 0, 0.75);
+      background-color: transparent;
+      border: none;
+      box-shadow: none;
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
       transition:
         transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 240ms ease,
-        background-color 240ms ease,
-        box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1);
+        background-color 240ms ease;
     }
     .flagship-showcase-card::before {
       content: none;
       display: none;
     }
     .flagship-showcase-card:hover {
-      background-color: #16191D;
-      border-color: #454A52;
+      background-color: rgba(255, 255, 255, 0.02);
       transform: translate3d(0, -2px, 0);
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.11),
-        0 18px 36px -8px rgba(0, 0, 0, 0.85);
     }
     .flagship-microgrid {
       display: none;
@@ -2076,21 +2015,14 @@
       .sales-status-dot::after,
       .sales-avatar-online-dot::after,
       .sales-typing-dots span,
-      .hero-plug-masked-img,
-      .hero-plug-motion,
+      .hero-slideshow-track,
       .hero-crimson-ambient-glow {
         animation: none !important;
         animation-play-state: paused !important;
       }
-      .hero-plug-masked-img,
-      .hero-plug-motion,
-      .hero-crimson-ambient-glow {
+      .hero-slideshow-track {
         transform: none !important;
-        opacity: 1 !important;
         will-change: auto;
-      }
-      #homeHeroFixedBg {
-        transition: none;
       }
     }
 
@@ -2231,6 +2163,8 @@
         "Kumasi",
         "Suame Magazine",
         "Takoradi",
+        "Cape Coast",
+        "Tamale",
         "Greater Accra Region",
         "Ashanti Region",
         "Western Region",
@@ -2394,18 +2328,30 @@
       <div id="menuOverlay" class="hidden-overlay bg-[#050505]/95 backdrop-blur-xl" role="dialog" aria-modal="false" aria-label="Navigation Menu">
         <div class="menu-overlay-scroll px-4 py-5 sm:px-7 sm:py-7">
 
-          <div class="space-y-5">
+          <div class="space-y-6">
 
             <!-- Primary High-Priority Navigation Links -->
-            <div class="divide-y divide-[#1F2024]">
-              <a href="#catalogue" onclick="closeMenu()" style="--menu-step: 0;" class="menu-cascade-item block group py-3 sm:py-3.5 transition-colors hover:bg-white/[0.03] px-1 -mx-1">
-                <span class="text-base sm:text-2xl font-extrabold uppercase tracking-tight text-white group-hover:text-porscheRed transition-colors flex items-center justify-between gap-3">
-                  <span>SHOP ALL SPARK PLUGS</span>
-                  <i class="fas fa-arrow-right text-xs sm:text-sm text-silverMuted group-hover:text-porscheRed transform group-hover:translate-x-1.5 transition-all shrink-0" aria-hidden="true"></i>
-                </span>
-              </a>
+            <div class="space-y-2">
+              <div style="--menu-step: 0;" class="menu-cascade-item">
+                <button type="button" id="menuShopToggleBtn" onclick="toggleMenuShopSubmenu()" aria-expanded="false" aria-controls="menuShopSubmenu" class="menu-nav-link w-full text-left block group py-2.5 sm:py-3 transition-colors focus:outline-none" data-menu-page="catalogue">
+                  <span class="text-base sm:text-2xl font-extrabold uppercase tracking-tight text-white group-hover:text-porscheRed transition-colors flex items-center justify-between gap-3">
+                    <span>SHOP ALL SPARK PLUGS</span>
+                    <i class="fas fa-chevron-right menu-shop-chevron text-xs sm:text-sm text-silverMuted group-hover:text-porscheRed transition-all shrink-0" aria-hidden="true"></i>
+                  </span>
+                </button>
+                <div id="menuShopSubmenu" hidden class="pl-1 pt-1 pb-2 flex flex-wrap gap-x-5 gap-y-2 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-silverMuted">
+                  <button type="button" onclick="triggerBrandFilter('all')" data-menu-brand="all" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">All OEM Spark Plugs</button>
+                  <button type="button" onclick="triggerBrandFilter('toyota')" data-menu-brand="toyota" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">Toyota</button>
+                  <button type="button" onclick="triggerBrandFilter('honda')" data-menu-brand="honda" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">Honda</button>
+                  <button type="button" onclick="triggerBrandFilter('hyundai')" data-menu-brand="hyundai" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">Hyundai</button>
+                  <button type="button" onclick="triggerBrandFilter('kia')" data-menu-brand="kia" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">Kia</button>
+                  <button type="button" onclick="triggerBrandFilter('denso')" data-menu-brand="denso" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">Denso</button>
+                  <button type="button" onclick="triggerBrandFilter('ngk')" data-menu-brand="ngk" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">NGK</button>
+                  <button type="button" onclick="triggerBrandFilter('mobis')" data-menu-brand="mobis" class="menu-nav-link hover:text-porscheRed transition-colors py-1 text-left focus:outline-none">Mobis</button>
+                </div>
+              </div>
 
-              <a href="#fitment-finder" onclick="closeMenu()" style="--menu-step: 1;" class="menu-cascade-item block group py-3 sm:py-3.5 transition-colors hover:bg-white/[0.03] px-1 -mx-1">
+              <a href="#fitment-finder" onclick="closeMenu()" style="--menu-step: 1;" data-menu-page="fitment" class="menu-nav-link menu-cascade-item block group py-2.5 sm:py-3 transition-colors">
                 <span class="text-base sm:text-2xl font-extrabold uppercase tracking-tight text-white group-hover:text-porscheRed transition-colors flex items-center justify-between gap-3">
                   <span>CHASSIS FITMENT FINDER</span>
                   <i class="fas fa-arrow-right text-xs sm:text-sm text-silverMuted group-hover:text-porscheRed transform group-hover:translate-x-1.5 transition-all shrink-0" aria-hidden="true"></i>
@@ -2414,41 +2360,17 @@
             </div>
 
             <!-- Complete Directory Grid (8 Links) -->
-            <div class="border-t border-[#1F2024] pt-5">
+            <div class="pt-3">
               <span style="--menu-step: 2;" class="menu-cascade-item text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-3">Complete Directory</span>
               <nav class="grid grid-cols-2 gap-x-4 sm:gap-x-6 gap-y-2.5 sm:gap-y-3 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-silverMuted" aria-label="Complete Directory">
-                <a href="#home" onclick="closeMenu()" style="--menu-step: 3;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Home Overview</span>
-                </a>
-                <a href="#wholesale" onclick="closeMenu()" style="--menu-step: 4;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Wholesale Trade</span>
-                </a>
-                <a href="#trust" onclick="closeMenu()" style="--menu-step: 5;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Why KASH OPTION</span>
-                </a>
-                <a href="#how-to-order" onclick="closeMenu()" style="--menu-step: 6;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>How to Order</span>
-                </a>
-                <a href="#knowledge" onclick="closeMenu()" style="--menu-step: 7;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Knowledge Centre</span>
-                </a>
-                <a href="#faqs" onclick="closeMenu()" style="--menu-step: 8;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Support FAQs</span>
-                </a>
-                <a href="#contact-view" onclick="closeMenu()" style="--menu-step: 9;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Contact &amp; Orders</span>
-                </a>
-                <a href="#privacy-policy" onclick="closeMenu()" style="--menu-step: 10;" class="menu-cascade-item py-1 hover:text-white transition-colors flex items-center gap-2">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white/20 shrink-0"></span>
-                  <span>Privacy Policy</span>
-                </a>
+                <a href="#home" onclick="closeMenu()" style="--menu-step: 3;" data-menu-page="home" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Home Overview</a>
+                <a href="#wholesale" onclick="closeMenu()" style="--menu-step: 4;" data-menu-page="wholesale" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Wholesale Trade</a>
+                <a href="#trust" onclick="closeMenu()" style="--menu-step: 5;" data-menu-page="trust" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Why KASH OPTION</a>
+                <a href="#how-to-order" onclick="closeMenu()" style="--menu-step: 6;" data-menu-page="how-to-order" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">How to Order</a>
+                <a href="#knowledge" onclick="closeMenu()" style="--menu-step: 7;" data-menu-page="knowledge" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Knowledge Centre</a>
+                <a href="#faqs" onclick="closeMenu()" style="--menu-step: 8;" data-menu-page="faqs" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Support FAQs</a>
+                <a href="#contact-view" onclick="closeMenu()" style="--menu-step: 9;" data-menu-page="contact" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Contact &amp; Orders</a>
+                <a href="#privacy-policy" onclick="closeMenu()" style="--menu-step: 10;" data-menu-page="privacy-policy" class="menu-nav-link menu-cascade-item py-1 hover:text-porscheRed transition-colors">Privacy Policy</a>
               </nav>
             </div>
 
@@ -2464,49 +2386,43 @@
     <!-- ================= ISOLATED LANDING PAGE ================= -->
     <div id="home" data-page="home" class="page-view relative z-[2]">
 
-      <!-- Minimalist Apple-Style Obsidian Hero (Spark Plug Visual Confined to Hero Section Above Catalogue) -->
-      <section id="homeHeroSection" class="relative z-[2] min-h-[104vh] sm:min-h-[112vh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 px-4 sm:px-6 lg:px-8 overflow-hidden">
+      <!-- Minimalist Apple-Style Obsidian Hero (Slow-Motion RTL Spark Plug Slideshow) -->
+      <section id="homeHeroSection" class="relative z-[2] min-h-[78vh] sm:min-h-[84vh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
 
-        <!-- Hero Spark Plug Visual Background Stage (Stops cleanly at bottom boundary before #homeCatalogueSection) -->
-        <div id="homeHeroFixedBg" class="absolute inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
-          <div class="hero-plug-masked-wrap relative w-full h-full pt-[92px] flex items-center justify-end">
-            <div class="hero-crimson-ambient-glow absolute inset-0"></div>
-            <div class="relative right-[-8%] sm:right-[-2%] lg:right-[2%] w-[88vw] sm:w-[60vw] lg:w-[46vw] max-w-[640px] h-[58vh] sm:h-[66vh] lg:h-[72vh] flex items-center justify-center opacity-95 sm:opacity-100">
-              <div id="heroPlugParallaxWrap" class="w-full h-full flex items-center justify-center">
-                <div class="hero-plug-motion w-full h-full flex items-center justify-center">
-                  <img id="heroPlugImg" src="https://iili.io/oHVNlFS.png" alt="KASH OPTION Genuine OEM Automotive Spark Plugs" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" class="hero-plug-masked-img w-full h-full object-contain object-center">
-                </div>
-              </div>
-            </div>
-            <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/75 lg:via-[#050505]/45 to-transparent"></div>
-            <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent"></div>
+        <!-- Hero Spark Plug Slideshow Background Stage -->
+        <div id="homeHeroSlideshow" class="pointer-events-none" aria-hidden="true">
+          <div class="hero-crimson-ambient-glow absolute inset-0"></div>
+          <div class="hero-slideshow-stage">
+            <div id="homeHeroSlideshowTrack" class="hero-slideshow-track"></div>
           </div>
+          <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/85 to-[#050505]/40"></div>
+          <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#050505] to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent"></div>
         </div>
 
         <!-- Hero Editorial Copy & Primary CTA -->
-        <div class="max-w-7xl mx-auto w-full relative z-[2] py-6 sm:py-10">
+        <div class="max-w-7xl mx-auto w-full relative z-[2] py-6 sm:py-8">
           <div class="max-w-3xl opacity-100">
 
             <!-- Eyebrow text -->
-            <div class="flex items-center gap-3 mb-7">
+            <div class="flex items-center gap-3 mb-5 sm:mb-6">
               <span class="accent-indicator"></span>
               <span class="text-xs sm:text-[13px] font-bold uppercase tracking-widest text-silverMuted">
-                GHANA&rsquo;S OEM SPARK PLUG SPECIALIST
+                Buy Genuine NGK Denso Spark plugs in Ghana
               </span>
             </div>
 
             <!-- H1 Headline -->
-            <h1 class="headline-editorial text-4xl sm:text-6xl md:text-7xl text-white mb-6 drop-shadow-[0_6px_28px_rgba(0,0,0,0.95)]">
-              100% ORIGINAL SPARK PLUGS.<br>
-              <span class="text-silverMuted">ZERO COUNTERFEIT.</span>
+            <h1 class="headline-editorial text-3xl sm:text-5xl md:text-[3.5rem] leading-[1.06] text-white mb-5 drop-shadow-[0_6px_28px_rgba(0,0,0,0.95)]">
+              Kash Option is your trusted OEM spark plugs wholesaler in Ghana.
             </h1>
 
-            <!-- Concise Hero Supporting Copy -->
-            <p class="text-base sm:text-lg text-metallicSilver max-w-xl font-normal leading-relaxed mb-10">
-              Genuine NGK, DENSO and MOBIS spark plugs. Verified vehicle compatibility. Nationwide delivery.
+            <!-- Hero Supporting Copy -->
+            <p class="text-sm sm:text-base md:text-lg text-metallicSilver max-w-2xl font-normal leading-relaxed mb-8 sm:mb-9">
+              We supply genuine NGK Denso and MOBIs spark plugs at affordable prices with fast nationwide delivery. 30 minutes Accra and Tema delivery same day Kumasi Takoradi Cape and Nationwide.
             </p>
 
-            <!-- Action Buttons -->
+            <!-- Action Button -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 max-w-xl">
               <button type="button" id="heroFindPlugsBtn" onclick="openSalesChat()" class="bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-7 py-4 rounded-full text-center flex items-center justify-center gap-2 whitespace-nowrap">
                 <span>FIND PLUGS FOR MY CAR</span>
@@ -2520,37 +2436,26 @@
 
       <!-- Compact Mobile-First E-Commerce Storefront Catalogue (6 Shuffled Items Across Manufacturers by Default) -->
       <section id="homeCatalogueSection" class="relative z-[2] pt-6 sm:pt-10 pb-12 sm:pb-20 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 gap-4 scroll-reveal" data-reveal="headline">
-          <div>
-            <div class="flex items-center gap-2 mb-2">
-              <span class="accent-indicator"></span>
-              <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">mrkash.net &bull; OEM Spark Plugs in Accra</span>
-            </div>
-            <h2 class="text-2xl sm:text-4xl font-extrabold uppercase text-white tracking-tight">
-              Browse Latest Stock
-            </h2>
+        <div class="mb-6 sm:mb-8 space-y-3 scroll-reveal" data-reveal="headline">
+          <div class="flex items-center gap-2">
+            <span class="accent-indicator"></span>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Shop Genuine Auto Parts In Ghana</span>
           </div>
-          <p class="text-xs sm:text-sm text-silverMuted max-w-md font-normal leading-relaxed">
-            Premium Toyota, Honda, Hyundai, and Kia OEM spark plugs.
-          </p>
+          <div class="space-y-2 max-w-3xl">
+            <h2 class="text-lg sm:text-2xl font-bold text-white tracking-tight leading-snug">
+              at Kash Option, we simplify spark plugs shopping so you can find the right parts for your vehicle. Browse our wide selection of spark plugs all carefully sourced from Japan for quality and durability.
+            </h2>
+            <p class="text-xs sm:text-sm text-silverMuted font-normal leading-relaxed">
+              We professionally serve customers in Accra, Kumasi, Takoradi, Tamale, and nationwide with fast, free and reliable delivery.
+            </p>
+          </div>
         </div>
 
-        <!-- Storefront Search & Brand Filter Toolbar -->
-        <div class="scroll-reveal bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] p-3 sm:p-4 rounded-2xl mb-5 sm:mb-7 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3" data-reveal="fade-up" data-reveal-delay="55">
-          <div class="relative flex-1">
+        <!-- Borderless Storefront Search -->
+        <div class="scroll-reveal mb-5 sm:mb-7" data-reveal="fade-up" data-reveal-delay="55">
+          <div class="relative max-w-2xl">
             <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-silverMuted/60 text-xs"></i>
-            <input type="search" id="homeCatalogueSearch" oninput="filterCatalogueCards(false, 'home')" placeholder="Search car model or OEM code (e.g. Corolla, Civic, Tucson, Sportage, SC20HR11, 18846-10060)..." class="w-full bg-[#121214] border border-[#222225] focus:border-porscheRed text-white rounded-xl pl-9 pr-4 py-2 text-base outline-none transition-colors placeholder:text-silverMuted/50 placeholder:text-xs">
-          </div>
-
-          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2" id="homeFilterTabs">
-            <button type="button" data-filter-key="all" onclick="setBrandFilter('all', this)" class="filter-btn active liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Trending &#128293;</button>
-            <button type="button" data-filter-key="toyota" onclick="setBrandFilter('toyota', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Toyota</button>
-            <button type="button" data-filter-key="honda" onclick="setBrandFilter('honda', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Honda</button>
-            <button type="button" data-filter-key="hyundai" onclick="setBrandFilter('hyundai', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Hyundai</button>
-            <button type="button" data-filter-key="kia" onclick="setBrandFilter('kia', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Kia</button>
-            <button type="button" data-filter-key="denso" onclick="setBrandFilter('denso', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Denso</button>
-            <button type="button" data-filter-key="ngk" onclick="setBrandFilter('ngk', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">NGK</button>
-            <button type="button" data-filter-key="mobis" onclick="setBrandFilter('mobis', this)" class="filter-btn liquid-glass-btn text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg text-silverMuted hover:text-white">Mobis</button>
+            <input type="search" id="homeCatalogueSearch" oninput="filterCatalogueCards(false, 'home')" placeholder="Search car model or OEM code (e.g. Toyota Corolla, Civic, Tucson, SC20HR11, 18846-10060)..." class="w-full bg-[#141518] border-0 focus:ring-1 focus:ring-porscheRed text-white rounded-xl pl-9 pr-4 py-2.5 text-base outline-none transition-shadow placeholder:text-silverMuted/50 placeholder:text-xs">
           </div>
         </div>
 
@@ -2564,7 +2469,7 @@
           </a>
         </div>
 
-        <div id="homeNoResultsMsg" class="hidden p-8 text-center bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] rounded-2xl mt-6">
+        <div id="homeNoResultsMsg" class="hidden py-8 px-4 text-center mt-6">
           <p class="text-white font-bold text-sm mb-2">No Matching Spark Plug Found</p>
           <p class="text-silverMuted text-xs mb-4">Send your 17-digit chassis number to confirm exact OEM stock and price.</p>
           <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20want%20to%20verify%20spark%20plug%20availability%20by%20Chassis%20VIN." target="_blank" rel="noopener noreferrer" class="inline-block bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-bold uppercase tracking-wider px-6 py-2.5 rounded-lg">
@@ -2573,23 +2478,21 @@
         </div>
       </section>
 
-      <!-- Architectural Commercial B2B Wholesale Callout -->
+      <!-- Borderless Homepage VIN Verification Section -->
       <section class="relative z-10 pb-16 sm:pb-24 pt-2 px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="scroll-reveal bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-reveal="fade-up">
-          <div class="max-w-2xl">
-            <span class="text-[10px] font-bold uppercase tracking-widest text-[#E31818] block mb-2">Trade &amp; Wholesale Supply</span>
-            <h2 class="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-white mb-2">
-              BUY WHOLESALE. GET TRADE PRICING.
-            </h2>
-            <p class="text-xs sm:text-sm text-silverMuted leading-relaxed">
-              Genuine OEM spark plugs for workshops, mechanics, retailers and fleet operators across Ghana.
+        <div class="scroll-reveal py-4 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-reveal="fade-up">
+          <div class="max-w-2xl space-y-2.5">
+            <p class="text-base sm:text-xl font-bold text-white leading-relaxed">
+              We verify every VIN / chassis to match your exact original part number before delivery &mdash; so you get the right part, no misfire, no engine failure.
+            </p>
+            <p class="text-xs sm:text-sm font-semibold text-silverMuted leading-relaxed">
+              Zero part errors. No fakes. No wasted time.
             </p>
           </div>
           <div class="shrink-0">
-            <a href="#wholesale" class="w-full sm:w-auto bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-7 py-4 rounded-xl inline-flex items-center justify-center gap-2.5 whitespace-nowrap">
-              <span>REQUEST WHOLESALE PRICING</span>
-              <span aria-hidden="true">&rarr;</span>
-            </a>
+            <button type="button" onclick="openSalesChat({ openVin: true })" class="w-full sm:w-auto bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-7 py-4 rounded-xl inline-flex items-center justify-center gap-2.5 whitespace-nowrap">
+              <span>Talk to an Expert &rarr;</span>
+            </button>
           </div>
         </div>
       </section>
@@ -2599,45 +2502,30 @@
     <!-- ================= DISCRETE PAGE: PRODUCT CATALOGUE & REAL-TIME SEARCH ================= -->
     <section id="catalogue" data-page="catalogue" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" hidden>
 
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
-        <div class="scroll-reveal" data-reveal="headline">
-          <div class="flex items-center gap-2 mb-2.5">
-            <span class="accent-indicator"></span>
-            <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Verified Stock Reference</span>
-          </div>
-          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase text-white tracking-tight">
-            OEM Spark Plug Catalogue
-          </h2>
+      <div class="mb-8 sm:mb-10 space-y-3 scroll-reveal" data-reveal="headline">
+        <div class="flex items-center gap-2">
+          <span class="accent-indicator"></span>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">Shop Genuine Auto Parts In Ghana</span>
         </div>
-        <div class="scroll-reveal" data-reveal="fade-up" data-reveal-delay="100">
-          <p class="text-xs sm:text-sm text-silverMuted max-w-md font-normal leading-relaxed">
-            Tap any genuine OEM spark plug below to inspect full thread, reach, hex, electrode, and Ghana vehicle fitment specifications.
+        <div class="space-y-2 max-w-3xl">
+          <h2 class="text-xl sm:text-3xl font-bold text-white tracking-tight leading-snug">
+            at Kash Option, we simplify spark plugs shopping so you can find the right parts for your vehicle. Browse our wide selection of spark plugs all carefully sourced from Japan for quality and durability.
+          </h2>
+          <p class="text-xs sm:text-sm text-silverMuted font-normal leading-relaxed">
+            We professionally serve customers in Accra, Kumasi, Takoradi, Tamale, and nationwide with fast, free and reliable delivery.
           </p>
         </div>
       </div>
 
-      <!-- Real-Time Filter & Search Toolbar -->
-      <div class="scroll-reveal" data-reveal="fade-up" data-reveal-delay="100">
-        <div class="bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] p-4 sm:p-5 rounded-2xl mb-12 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
-
-          <!-- Live Search Input -->
-          <div class="relative flex-1">
-            <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-silverMuted/60 text-xs"></i>
-            <input type="search" id="catalogueSearch" oninput="filterCatalogueCards(false, 'catalogue')" placeholder="Search by car model or OEM part number (e.g. Corolla, Civic, SC20HR11, 18846-10060, 12290-542-A01)..." class="w-full bg-[#121214] border border-[#222225] focus:border-porscheRed text-white rounded-xl pl-9 pr-4 py-2.5 text-base outline-none transition-colors placeholder:text-silverMuted/50 placeholder:text-xs">
-          </div>
-
-          <!-- Filter Pill Tabs -->
-          <div class="flex flex-wrap items-center gap-2" id="filterTabs">
-            <button type="button" data-filter-key="all" onclick="setBrandFilter('all', this)" class="filter-btn active liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">All</button>
-            <button type="button" data-filter-key="toyota" onclick="setBrandFilter('toyota', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">Toyota</button>
-            <button type="button" data-filter-key="honda" onclick="setBrandFilter('honda', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">Honda</button>
-            <button type="button" data-filter-key="hyundai" onclick="setBrandFilter('hyundai', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">Hyundai</button>
-            <button type="button" data-filter-key="kia" onclick="setBrandFilter('kia', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">Kia</button>
-            <button type="button" data-filter-key="denso" onclick="setBrandFilter('denso', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">Denso</button>
-            <button type="button" data-filter-key="ngk" onclick="setBrandFilter('ngk', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">NGK</button>
-            <button type="button" data-filter-key="mobis" onclick="setBrandFilter('mobis', this)" class="filter-btn liquid-glass-btn text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg text-silverMuted hover:text-white">Mobis</button>
-          </div>
-
+      <!-- Borderless Real-Time Search Bar -->
+      <div class="scroll-reveal mb-8 sm:mb-10 space-y-3" data-reveal="fade-up" data-reveal-delay="100">
+        <div class="relative max-w-2xl">
+          <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-silverMuted/60 text-xs"></i>
+          <input type="search" id="catalogueSearch" oninput="filterCatalogueCards(false, 'catalogue')" placeholder="Search by car model or OEM part number (e.g. Toyota Corolla, Civic, SC20HR11, 18846-10060, 12290-542-A01)..." class="w-full bg-[#141518] border-0 focus:ring-1 focus:ring-porscheRed text-white rounded-xl pl-9 pr-4 py-2.5 text-base outline-none transition-shadow placeholder:text-silverMuted/50 placeholder:text-xs">
+        </div>
+        <div id="catalogueActiveBrandNotice" hidden class="flex items-center gap-3 text-xs text-silverMuted">
+          <span>Filtering by <strong id="catalogueActiveBrandLabel" class="text-porscheRed uppercase"></strong></span>
+          <button type="button" onclick="triggerBrandFilter('all')" class="text-white hover:text-porscheRed underline underline-offset-4 transition-colors focus:outline-none">Show All</button>
         </div>
       </div>
 
@@ -2645,7 +2533,7 @@
       <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
 
       <!-- No Results Message -->
-      <div id="noResultsMsg" class="hidden p-8 text-center bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] rounded-2xl mt-6">
+      <div id="noResultsMsg" class="hidden py-8 px-4 text-center mt-6">
         <p class="text-white font-bold text-sm mb-2">No Matching Product Found</p>
         <p class="text-silverMuted text-xs mb-4">If you cannot find your vehicle or part number, send us the chassis details and our team will confirm stock.</p>
         <a href="https://wa.me/233240118846?text=Hello%20Kash%20Option%2C%20I%20am%20looking%20for%20a%20specific%20spark%20plug%20not%20listed%20on%20your%20quick%20catalogue." target="_blank" rel="noopener noreferrer" class="inline-block bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-bold uppercase tracking-wider px-6 py-2.5 rounded-lg">
@@ -2658,11 +2546,11 @@
     <!-- ================= DISCRETE PAGE: PRODUCT SPECIFICATION VIEW ================= -->
     <section id="product-detail" data-page="product-detail" class="page-view pt-24 sm:pt-28 pb-24 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto" hidden>
       <div class="mb-4 sm:mb-5 flex flex-wrap items-center justify-between gap-2">
-        <button type="button" id="productBackBtn" onclick="backToCatalogueFromProduct()" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <button type="button" id="productBackBtn" onclick="backToCatalogueFromProduct()" class="text-white hover:text-porscheRed px-1 py-1.5 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span aria-hidden="true">&larr;</span>
           <span>BACK TO CATALOGUE</span>
         </button>
-        <a href="#plugDetailMoreSection" onclick="event.preventDefault(); const m = document.getElementById('plugDetailMoreSection'); if(m) m.scrollIntoView({ behavior: 'smooth', block: 'start' });" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <a href="#plugDetailMoreSection" onclick="event.preventDefault(); const m = document.getElementById('plugDetailMoreSection'); if(m) m.scrollIntoView({ behavior: 'smooth', block: 'start' });" class="text-silverMuted hover:text-white px-1 py-1.5 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span>Related OEM Plugs</span>
           <span aria-hidden="true">&darr;</span>
         </a>
@@ -2674,11 +2562,11 @@
     <!-- ================= DISCRETE PAGE: STANDALONE KNOWLEDGE ARTICLE VIEW ================= -->
     <section id="guide-detail" data-page="guide-detail" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto" hidden>
       <div class="mb-7 flex flex-wrap items-center justify-between gap-2">
-        <a href="/#knowledge" onclick="event.preventDefault(); showPage('knowledge', null, true);" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <a href="/#knowledge" onclick="event.preventDefault(); showPage('knowledge', null, true);" class="text-white hover:text-porscheRed px-1 py-1.5 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span aria-hidden="true">&larr;</span>
           <span>Back to Knowledge Centre</span>
         </a>
-        <a href="/#catalogue" onclick="event.preventDefault(); showPage('catalogue', null, true);" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <a href="/#catalogue" onclick="event.preventDefault(); showPage('catalogue', null, true);" class="text-silverMuted hover:text-white px-1 py-1.5 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span>Shop OEM Catalog</span>
           <span aria-hidden="true">&rarr;</span>
         </a>
@@ -2690,11 +2578,11 @@
     <!-- ================= DISCRETE PAGE: DEDICATED LUXURY CHECKOUT ================= -->
     <section id="checkout" data-page="checkout" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto" hidden>
       <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <button type="button" id="checkoutBackBtn" onclick="backToSpecsFromCheckout()" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <button type="button" id="checkoutBackBtn" onclick="backToSpecsFromCheckout()" class="text-white hover:text-porscheRed px-1 py-1.5 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span aria-hidden="true">&larr;</span>
           <span>Back to Part Specs</span>
         </button>
-        <span id="checkoutTopStepPill" class="text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-silverMuted px-3.5 py-1.5 rounded-full bg-white/5 border border-[#222225]">
+        <span id="checkoutTopStepPill" class="text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-silverMuted">
           Step 1 of 2 &bull; Express Checkout
         </span>
       </div>
@@ -2930,7 +2818,7 @@
                 <p class="text-xs text-silverMuted leading-relaxed mb-5">
                   10 sets (40 pieces / 4 boxes of 10 plugs) of fast-moving Toyota DENSO (SC20HR11 / SC16HR11 / SK20R11), Honda NGK (12290-542-A01), or Hyundai &amp; Kia MOBIS (18846-10060). Mixed SKUs permitted.
                 </p>
-                <div class="border-t border-[#2A2D32] pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
+                <div class="pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
                   <div class="flex justify-between gap-2"><span>Wholesale MOQ:</span><strong class="text-white">10 Sets (40 Pieces / 4 Boxes of 10 Plugs)</strong></div>
                   <div class="flex justify-between gap-2"><span>Target:</span><strong class="text-white">Auto Shops &bull; Mechanics</strong></div>
                   <div class="flex justify-between gap-2"><span>Restock:</span><strong class="text-white">Scheduled Repeat Accounts</strong></div>
@@ -2950,7 +2838,7 @@
                 <p class="text-xs text-silverMuted leading-relaxed mb-5">
                   25 sets (100 pieces / 10 boxes of 10 plugs) built for spare-parts retailers in Abossey Okai / Kumasi Magazine and commercial fleet depots. Deepest margin protection with priority stock reservation.
                 </p>
-                <div class="border-t border-[#2A2D32] pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
+                <div class="pt-3.5 mb-6 space-y-2 text-xs text-silverMuted">
                   <div class="flex justify-between gap-2"><span>Minimum Order:</span><strong class="text-white">25 Sets (100 Pieces / 10 Boxes of 10 Plugs)</strong></div>
                   <div class="flex justify-between gap-2"><span>Target:</span><strong class="text-white">Parts Dealers &bull; Fleets</strong></div>
                   <div class="flex justify-between gap-2"><span>Logistics:</span><strong class="text-white">Priority Regional Dispatch</strong></div>
@@ -2969,13 +2857,13 @@
           <div id="wholesale-quote" class="kash-interior-card p-6 sm:p-8 rounded-2xl">
             <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-1.5">Direct Trade Desk</span>
             <h3 class="text-lg sm:text-xl font-bold uppercase text-white mb-1.5">Instant Trade Quotation Request</h3>
-            <p class="text-xs text-silverMuted mb-6 pb-5 border-b border-[#2A2D32]">Select your required OEM brand line and carton volume to send a bulk trade inquiry straight to our WhatsApp trade desk.</p>
+            <p class="text-xs text-silverMuted mb-6 pb-3">Select your required OEM brand line and carton volume to send a bulk trade inquiry straight to our WhatsApp trade desk.</p>
 
             <form onsubmit="handleWholesaleRequest(event)" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
               <div class="min-w-0">
                 <label for="wsBrand" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-2">Primary OEM Brand Line</label>
                 <div class="relative">
-                  <select id="wsBrand" required class="w-full appearance-none bg-[#121214] border border-[#2A2D32] focus:border-porscheRed text-white rounded-xl px-3.5 pr-9 py-3 text-base outline-none transition-colors text-ellipsis cursor-pointer">
+                  <select id="wsBrand" required class="w-full appearance-none bg-[#141518] border-0 focus:ring-1 focus:ring-porscheRed text-white rounded-xl px-3.5 pr-9 py-3 text-base outline-none transition-colors text-ellipsis cursor-pointer">
                     <option value="Mixed Volume (NGK / DENSO / MOBIS)">Mixed Volume (NGK / DENSO / MOBIS)</option>
                     <option value="Toyota (DENSO Global OEM)">Toyota (DENSO Global OEM)</option>
                     <option value="Honda (NGK Japan Laser Iridium)">Honda (NGK Japan Laser Iridium)</option>
@@ -2988,7 +2876,7 @@
               <div class="min-w-0">
                 <label for="wsVolume" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-2">Requested Volume &amp; Restock</label>
                 <div class="relative">
-                  <select id="wsVolume" required class="w-full appearance-none bg-[#121214] border border-[#2A2D32] focus:border-porscheRed text-white rounded-xl px-3.5 pr-9 py-3 text-base outline-none transition-colors text-ellipsis cursor-pointer">
+                  <select id="wsVolume" required class="w-full appearance-none bg-[#141518] border-0 focus:ring-1 focus:ring-porscheRed text-white rounded-xl px-3.5 pr-9 py-3 text-base outline-none transition-colors text-ellipsis cursor-pointer">
                     <option value="10 Sets (40 Pieces / 4 Boxes of 10 Plugs)">10 Sets (40 Pieces / 4 Boxes of 10 Plugs)</option>
                     <option value="20 Sets (80 Pieces / 8 Boxes of 10 Plugs)">20 Sets (80 Pieces / 8 Boxes of 10 Plugs)</option>
                     <option value="25 Sets (100 Pieces / 10 Boxes of 10 Plugs)">25 Sets (100 Pieces / 10 Boxes of 10 Plugs)</option>
@@ -3000,12 +2888,12 @@
 
               <div class="min-w-0">
                 <label for="wsBusiness" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-2">Workshop / Dealer Name</label>
-                <input type="text" id="wsBusiness" placeholder="e.g. Precision Motors Accra" required class="w-full bg-[#121214] border border-[#2A2D32] focus:border-porscheRed text-white rounded-xl px-3.5 py-3 text-base outline-none placeholder:text-silverMuted/40 placeholder:text-xs transition-colors">
+                <input type="text" id="wsBusiness" placeholder="e.g. Precision Motors Accra" required class="w-full bg-[#141518] border-0 focus:ring-1 focus:ring-porscheRed text-white rounded-xl px-3.5 py-3 text-base outline-none placeholder:text-silverMuted/40 placeholder:text-xs transition-colors">
               </div>
 
               <div class="min-w-0">
                 <label for="wsLocation" class="block text-[11px] font-bold uppercase tracking-wider text-silverMuted mb-2">City / Hub in Ghana</label>
-                <input type="text" id="wsLocation" placeholder="e.g. Abossey Okai / Kumasi Magazine" required class="w-full bg-[#121214] border border-[#2A2D32] focus:border-porscheRed text-white rounded-xl px-3.5 py-3 text-base outline-none placeholder:text-silverMuted/40 placeholder:text-xs transition-colors">
+                <input type="text" id="wsLocation" placeholder="e.g. Abossey Okai / Kumasi Magazine" required class="w-full bg-[#141518] border-0 focus:ring-1 focus:ring-porscheRed text-white rounded-xl px-3.5 py-3 text-base outline-none placeholder:text-silverMuted/40 placeholder:text-xs transition-colors">
               </div>
 
               <div class="md:col-span-2 pt-2">
@@ -3227,7 +3115,7 @@
               <p class="text-xs text-silverMuted leading-relaxed mb-4">
                 Counterfeit plugs burn ignition coils and waste fuel. Check the 0.4 mm / 0.6 mm laser-welded tip, NGK Japan / DENSO Global glaze markings, captive crush washer, and 3.5&ndash;7.5 k&Omega; internal resistor before installation.
               </p>
-              <div class="mb-5 pt-3 border-t border-[#2A2D32] space-y-1.5 text-[11px]">
+              <div class="mb-5 pt-3 space-y-1.5 text-[11px]">
                 <span class="text-[10px] font-bold uppercase tracking-wider text-white/80 block">Verified Genuine SKUs Covered:</span>
                 <div class="flex flex-wrap gap-x-3 gap-y-1">
                   <a href="/spark-plugs/toyota-denso-90919-01253" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">DENSO SC20HR11 (90919-01253)</a>
@@ -3236,7 +3124,7 @@
                 </div>
               </div>
             </div>
-            <div class="flex items-center justify-between gap-3 pt-3 border-t border-[#2A2D32]">
+            <div class="flex items-center justify-between gap-3 pt-3">
               <a href="/authenticity-guide" class="text-xs font-extrabold uppercase tracking-wider text-white hover:text-porscheRed transition-colors inline-flex items-center gap-1.5">
                 <span>Read Full Guide</span>
                 <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
@@ -3260,7 +3148,7 @@
               <p class="text-xs text-silverMuted leading-relaxed mb-4">
                 Same-year Toyota Corollas in Accra can require 19 mm standard reach (M14, DENSO SK20R11) or 26.5 mm long reach (M12, DENSO SC20HR11 / SC16HR11) depending on US-spec vs. JDM engine families. Always match OEM reach to prevent misfires.
               </p>
-              <div class="mb-5 pt-3 border-t border-[#2A2D32] space-y-1.5 text-[11px]">
+              <div class="mb-5 pt-3 space-y-1.5 text-[11px]">
                 <span class="text-[10px] font-bold uppercase tracking-wider text-white/80 block">Matching Toyota OEM Stock:</span>
                 <div class="flex flex-wrap gap-x-3 gap-y-1">
                   <a href="/spark-plugs/toyota-denso-90919-01210" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">SK20R11 (90919-01210)</a>
@@ -3270,7 +3158,7 @@
                 </div>
               </div>
             </div>
-            <div class="flex items-center justify-between gap-3 pt-3 border-t border-[#2A2D32]">
+            <div class="flex items-center justify-between gap-3 pt-3">
               <a href="/guides/us-spec-vs-jdm-toyota-corolla-spark-plugs-thread-reach" class="text-xs font-extrabold uppercase tracking-wider text-white hover:text-porscheRed transition-colors inline-flex items-center gap-1.5">
                 <span>Read Full Guide</span>
                 <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
@@ -3294,17 +3182,17 @@
               <p class="text-xs text-silverMuted leading-relaxed mb-4">
                 Consistent Tier-1 DENSO Global, NGK Japan, and Hyundai/Kia MOBIS cartons for workshops and fleet depots&mdash;same-day rider drops across Accra &amp; Tema plus same-day VIP/STC waybills to Kumasi Magazine.
               </p>
-              <div class="mb-5 pt-3 border-t border-[#2A2D32] space-y-1.5 text-[11px]">
+              <div class="mb-5 pt-3 space-y-1.5 text-[11px]">
                 <span class="text-[10px] font-bold uppercase tracking-wider text-white/80 block">Fast-Moving Trade SKUs:</span>
                 <div class="flex flex-wrap gap-x-3 gap-y-1">
-                  <a href="/spark-plugs/honda-ngk-12290-5a2-a01" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">Honda 12290-542-A01</a>
+                  <a href="/spark-plugs/honda-ngk-12290-542-a01" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">Honda 12290-542-A01</a>
                   <a href="/spark-plugs/hyundai-mobis-18846-11070" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">MOBIS 18846-11070</a>
                   <a href="/spark-plugs/denso-ikh20tt" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">DENSO IKH20TT</a>
                   <a href="/spark-plugs/ngk-lzkar6ap11" class="text-zinc-300 hover:text-porscheRed underline underline-offset-2 transition-colors">NGK LZKAR6AP11</a>
                 </div>
               </div>
             </div>
-            <div class="flex items-center justify-between gap-3 pt-3 border-t border-[#2A2D32]">
+            <div class="flex items-center justify-between gap-3 pt-3">
               <a href="/guides/wholesale-oem-spark-plug-supply-abossey-okai-kumasi-magazine" class="text-xs font-extrabold uppercase tracking-wider text-white hover:text-porscheRed transition-colors inline-flex items-center gap-1.5">
                 <span>Read Full Guide</span>
                 <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
@@ -3469,7 +3357,7 @@
               <div>
                 <span class="oem-eyebrow text-[10px] font-bold uppercase tracking-widest text-porscheRed block mb-2">Operational Details</span>
                 <h3 class="text-lg font-bold uppercase text-white mb-3">Operating Hours &amp; Channels</h3>
-                <ul class="text-silverMuted space-y-2.5 mb-6 pt-3 border-t border-[#2A2D32]">
+                <ul class="text-silverMuted space-y-2.5 mb-6 pt-3">
                   <li><strong class="text-white">Phone / WhatsApp:</strong> <a href="tel:0240118846" class="hover:text-white transition-colors">024 011 8846</a></li>
                   <li><strong class="text-white">Desk Hours:</strong> 7:00 AM &ndash; 5:00 PM, Monday&ndash;Saturday</li>
                   <li><strong class="text-white">Email:</strong> <a href="mailto:info@mrkash.net" class="hover:text-white transition-colors">info@mrkash.net</a></li>
@@ -3491,7 +3379,7 @@
     <section id="privacy-policy" data-page="privacy-policy" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 bg-[#050505]" hidden>
       <div class="max-w-4xl mx-auto">
         <div class="mb-6">
-          <a href="#home" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+          <a href="#home" class="text-white hover:text-porscheRed py-1 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
             <span aria-hidden="true">&larr;</span>
             <span>Back to Storefront</span>
           </a>
@@ -3541,7 +3429,7 @@
             <p class="text-silverMuted leading-relaxed mb-4">
               You remain in full control of your information. Contact our support desk anytime to update, correct, or request deletion of your order contact details.
             </p>
-            <div class="flex flex-wrap gap-3 text-[11px] font-bold pt-3 border-t border-[#2A2D32]">
+            <div class="flex flex-wrap gap-3 text-[11px] font-bold pt-3">
               <a href="tel:0240118846" class="text-white hover:text-porscheRed transition-colors">Call: 024 011 8846</a>
               <span class="text-white/25">&bull;</span>
               <a href="mailto:info@mrkash.net" class="text-white hover:text-porscheRed transition-colors">Email: info@mrkash.net</a>
@@ -3554,11 +3442,11 @@
     <!-- ================= DISCRETE PAGE: GHANA SEO CAR MODEL & LOCATION LANDING VIEW ================= -->
     <section id="seo-hub" data-page="seo-hub" class="page-view pt-28 sm:pt-32 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto" hidden>
       <div class="mb-7 flex flex-wrap items-center justify-between gap-2">
-        <a href="/" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <a href="/" class="text-white hover:text-porscheRed py-1 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span aria-hidden="true">&larr;</span>
           <span>Back to Home</span>
         </a>
-        <a href="/#catalogue" onclick="event.preventDefault(); showPage('catalogue', null, true);" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+        <a href="/#catalogue" onclick="event.preventDefault(); showPage('catalogue', null, true);" class="text-white hover:text-porscheRed py-1 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
           <span>Full Spark Plug Catalogue</span>
           <span aria-hidden="true">&rarr;</span>
         </a>
@@ -3569,11 +3457,11 @@
   </main>
 
   <!-- ================= MINIMALIST GLOBAL FOUR-SECTION FOOTER (IDENTICAL ACROSS ALL ACTIVE PAGES) ================= -->
-  <footer id="contact" class="relative z-10 bg-[#050505] pt-14 pb-24 px-4 sm:px-6 lg:px-8 border-t border-[#1C1C1C]">
-    <div class="max-w-5xl mx-auto divide-y divide-[#1C1C1C]">
+  <footer id="contact" class="relative z-10 bg-[#050505] pt-14 pb-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto space-y-8">
 
       <!-- Section 1: Brand Identity -->
-      <div class="pb-8">
+      <div class="pb-4">
         <div class="mb-2">
           <span class="block text-xl sm:text-2xl font-extrabold tracking-tight text-white uppercase leading-none">
             KASH <span class="text-[#E31818]">OPTION</span>
@@ -3588,22 +3476,22 @@
       </div>
 
       <!-- Section 2: Shop by Brand (Clean 2-Column Grid — ONLY 4 brand links) -->
-      <div class="py-8">
+      <div class="py-4">
         <h4 class="text-[11px] font-bold uppercase tracking-widest text-silverMuted mb-4">Shop by Brand</h4>
-        <div class="grid grid-cols-2 gap-3 max-w-md text-xs sm:text-sm font-bold">
-          <a href="#toyota" data-brand-filter="toyota" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('toyota');" class="px-4 py-3 rounded-xl bg-[#111315] border border-[#34383D] hover:border-[#E31818] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] text-white hover:text-[#E31818] transition-colors flex items-center justify-between gap-2">
+        <div class="grid grid-cols-2 gap-x-6 gap-y-3 max-w-md text-xs sm:text-sm font-bold">
+          <a href="#toyota" data-brand-filter="toyota" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('toyota');" class="py-2 text-white hover:text-[#E31818] transition-colors inline-flex items-center gap-2">
             <span>Toyota OEM</span>
             <span aria-hidden="true" class="text-silverMuted">&rarr;</span>
           </a>
-          <a href="#honda" data-brand-filter="honda" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('honda');" class="px-4 py-3 rounded-xl bg-[#111315] border border-[#34383D] hover:border-[#E31818] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] text-white hover:text-[#E31818] transition-colors flex items-center justify-between gap-2">
+          <a href="#honda" data-brand-filter="honda" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('honda');" class="py-2 text-white hover:text-[#E31818] transition-colors inline-flex items-center gap-2">
             <span>Honda OEM</span>
             <span aria-hidden="true" class="text-silverMuted">&rarr;</span>
           </a>
-          <a href="#hyundai" data-brand-filter="hyundai" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('hyundai');" class="px-4 py-3 rounded-xl bg-[#111315] border border-[#34383D] hover:border-[#E31818] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] text-white hover:text-[#E31818] transition-colors flex items-center justify-between gap-2">
+          <a href="#hyundai" data-brand-filter="hyundai" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('hyundai');" class="py-2 text-white hover:text-[#E31818] transition-colors inline-flex items-center gap-2">
             <span>Hyundai OEM</span>
             <span aria-hidden="true" class="text-silverMuted">&rarr;</span>
           </a>
-          <a href="#kia" data-brand-filter="kia" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('kia');" class="px-4 py-3 rounded-xl bg-[#111315] border border-[#34383D] hover:border-[#E31818] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] text-white hover:text-[#E31818] transition-colors flex items-center justify-between gap-2">
+          <a href="#kia" data-brand-filter="kia" onclick="event.preventDefault(); event.stopPropagation(); triggerBrandFilter('kia');" class="py-2 text-white hover:text-[#E31818] transition-colors inline-flex items-center gap-2">
             <span>Kia OEM</span>
             <span aria-hidden="true" class="text-silverMuted">&rarr;</span>
           </a>
@@ -3611,7 +3499,7 @@
       </div>
 
       <!-- Section 3: Customer Support (Clickable Direct Actions) -->
-      <div class="py-8">
+      <div class="py-4">
         <h4 class="text-[11px] font-bold uppercase tracking-widest text-silverMuted mb-4">Customer Support</h4>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-silverMuted leading-relaxed">
           <div>
@@ -3634,16 +3522,16 @@
       </div>
 
       <!-- Section 4: Follow Kash Option & Legal -->
-      <div class="pt-8 space-y-6">
+      <div class="pt-4 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <h4 class="text-[11px] font-bold uppercase tracking-widest text-silverMuted">Follow Kash Option</h4>
-          <div class="flex items-center gap-3">
-            <a href="https://instagram.com/kashoption_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-lg bg-[#111315] border border-[#34383D] hover:border-[#454A52] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] text-white flex items-center justify-center transition-colors">
+          <div class="flex items-center gap-4">
+            <a href="https://instagram.com/kashoption_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 text-white hover:text-[#E31818] flex items-center justify-center transition-colors">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.65 1.45a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/>
               </svg>
             </a>
-            <a href="https://tiktok.com/@kashoption_" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-10 h-10 rounded-lg bg-[#111315] border border-[#34383D] hover:border-[#454A52] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] text-white flex items-center justify-center transition-colors">
+            <a href="https://tiktok.com/@kashoption_" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-9 h-9 text-white hover:text-[#E31818] flex items-center justify-center transition-colors">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.74a4.85 4.85 0 0 1-1.01-.05Z"/>
               </svg>
@@ -3651,7 +3539,7 @@
           </div>
         </div>
 
-        <div class="pt-4 border-t border-[#1C1C1C] flex flex-wrap items-center justify-between gap-3 text-xs text-silverMuted/75">
+        <div class="pt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-silverMuted/75">
           <p>&copy; 2026 Kash Option. All rights reserved.</p>
           <a href="#privacy-policy" class="hover:text-white transition-colors underline underline-offset-4 decoration-white/20">Privacy Policy</a>
         </div>
@@ -3783,22 +3671,46 @@
     let cachedFooterEl = null;
     let cachedSalesWidgetEl = null;
     let cachedHeaderProgressEl = null;
-    let cachedFixedHeroBgEl = null;
     let cachedHomeCatalogueEl = null;
     let revealListenersBound = false;
     let scrollEvalRaf = 0;
     let revealRaf1 = 0;
     let revealFailsafeTimer = 0;
-    let heroEntranceComplete = true;
-    let heroEntranceGateBound = false;
 
     function isPrefersReducedMotion() {
       return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     }
 
-    function initHeroPlugParallaxGate() {
-      heroEntranceGateBound = true;
-      heroEntranceComplete = true;
+    function initHeroSlideshow() {
+      const trackEl = document.getElementById('homeHeroSlideshowTrack');
+      if (!trackEl || typeof plugDetailCatalog === 'undefined' || !Array.isArray(plugDetailCatalog)) return;
+      const pool = typeof fisherYatesShuffle === 'function'
+        ? fisherYatesShuffle(plugDetailCatalog.slice())
+        : plugDetailCatalog.slice();
+      const sampled = [];
+      const seenImages = new Set();
+      for (let i = 0; i < pool.length && sampled.length < 4; i++) {
+        const plug = pool[i];
+        const imgSrc = plug && Array.isArray(plug.images) && plug.images[0] ? plug.images[0] : '';
+        if (!imgSrc || seenImages.has(imgSrc)) continue;
+        seenImages.add(imgSrc);
+        sampled.push({ src: imgSrc, partCode: plug.partCode || '' });
+      }
+      if (!sampled.length) return;
+      const items = [...sampled, ...sampled];
+      trackEl.innerHTML = '';
+      items.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'hero-slideshow-item';
+        const img = document.createElement('img');
+        img.src = item.src;
+        img.alt = '';
+        img.loading = 'eager';
+        img.decoding = 'async';
+        img.referrerPolicy = 'no-referrer';
+        card.appendChild(img);
+        trackEl.appendChild(card);
+      });
     }
 
     function refreshScrollDomCache() {
@@ -3809,7 +3721,6 @@
       if (!cachedFooterEl) cachedFooterEl = document.querySelector('footer');
       if (!cachedSalesWidgetEl) cachedSalesWidgetEl = document.getElementById('salesRepWidget');
       if (!cachedHeaderProgressEl) cachedHeaderProgressEl = document.getElementById('headerScrollProgress');
-      if (!cachedFixedHeroBgEl) cachedFixedHeroBgEl = document.getElementById('homeHeroFixedBg');
     }
 
     function applyRevealedState(el, batchCardIndex) {
@@ -9294,13 +9205,6 @@
         cachedHeaderProgressEl.style.transform = `scaleX(${scrollProgressRatio.toFixed(4)})`;
       }
 
-      if (!cachedFixedHeroBgEl) {
-        cachedFixedHeroBgEl = document.getElementById('homeHeroFixedBg');
-      }
-      if (cachedFixedHeroBgEl) {
-        cachedFixedHeroBgEl.style.setProperty('--hero-bg-opacity', '1');
-      }
-
       if (toReveal.length > 0) {
         let batchCardIdx = 0;
         let revealedCount = 0;
@@ -9334,7 +9238,6 @@
       revealListenersBound = true;
       window.addEventListener('scroll', scheduleScrollRevealEval, { passive: true });
       window.addEventListener('resize', scheduleScrollRevealEval, { passive: true });
-      initHeroPlugParallaxGate();
     }
 
     function initScrollReveals(options) {
@@ -9619,12 +9522,13 @@
 
     function getMechanicThreadLabel(plug) {
       if (!plug) return '';
+      if (plug.mechanicThreadLabel) return String(plug.mechanicThreadLabel);
       const hex = String(plug.hexSize || '');
       const reach = String(plug.reach || '');
       const thread = String(plug.threadSize || '');
       if (/\b16\s*mm\b/i.test(hex) && /\b26\.5\s*mm\b/i.test(reach)) return '16 Long';
       if (/\b16\s*mm\b/i.test(hex) && /\b19(?:\.0)?\s*mm\b/i.test(reach)) return '16 Short';
-      if (/\b14\s*mm\b/i.test(hex) && /\b12\s*mm\b/i.test(thread)) return '14 Long';
+      if (/\b14\s*mm\b/i.test(hex) && (/\b12\s*mm\b/i.test(thread) || /\b12\s*mm\b/i.test(reach))) return '14 Long';
       return '';
     }
 
@@ -9732,8 +9636,8 @@
         metaDescription: 'Order genuine Hyundai MOBIS spark plugs for Elantra & Avante in Ghana (18846-10060 SILZKR6B10E, 18846-11070 SILZKR7B11, 27410-37100, 18867-09095).',
         summary: 'Factory-sealed Hyundai MOBIS laser iridium and platinum spark plugs for 1.6L, 1.8L, 2.0L, and 1.6T Elantra / Avante trims in Ghana.',
         notes: [
-          'Gamma 1.6L / Nu 1.8L / 2.0L Elantra uses 16 Long MOBIS 18846-10060 (SILZKR6B10E) or 18846-11070 (SILZKR7B11).',
-          '1.6L T-GDI Turbo Elantra uses 16 Long 18867-09095; older Beta engines (2000–2010) use 16 Short 27410-37100.'
+          'Gamma 1.6L / Nu 1.8L / 2.0L Elantra uses 14 Long MOBIS 18846-10060 (SILZKR6B10E) or 18846-11070 (SILZKR7B11).',
+          '1.6L T-GDI Turbo Elantra uses 14 Long 18867-09095; older Beta engines (2000–2010) use 16 Short 27410-37100.'
         ],
         plugIds: ['hyundai-18846-10060-a', 'hyundai-18846-11070', 'hyundai-27410-37100', 'hyundai-18867-09095']
       },
@@ -9748,7 +9652,7 @@
         metaDescription: 'Shop genuine Kia MOBIS OEM spark plugs for Kia Morning, Picanto & Rio in Ghana (18846-10060 SILZKR6B10E, 27410-37100) with same-day Accra & Kumasi delivery.',
         summary: 'Authentic Kia MOBIS spark plugs verified by chassis/VIN for Korean-spec Kia Morning, Picanto, and Rio city cars in Ghana.',
         notes: [
-          'Modern Kappa/Gamma Kia Morning, Picanto & Rio engines commonly specify 16 Long 18846-10060 (SILZKR6B10E); earlier G4E/G4H engines specify 16 Short 27410-37100 or NGK LZKAR6AP11 depending on cylinder head thread size (14 Long vs 16 Short). Confirm by chassis in Kash Auto Bot.'
+          'Modern Kappa/Gamma Kia Morning, Picanto & Rio engines commonly specify 14 Long 18846-10060 (SILZKR6B10E); earlier G4E/G4H engines specify 16 Short 27410-37100 or NGK LZKAR6AP11 depending on cylinder head thread size (14 Long vs 16 Short). Confirm by chassis in Kash Auto Bot.'
         ],
         plugIds: ['kia-18846-10060-a', 'kia-27410-37100', 'ngk-lzkar6ap11']
       }
@@ -9780,6 +9684,20 @@
         name: 'Takoradi & Sekondi (Western Region)',
         delivery: 'Same-day STC / VIP courier dispatch for genuine Toyota, Honda, Hyundai, Kia & Hilux spark plugs across Takoradi, Effiakuma, and Tarkwa.',
         metaDescription: 'Genuine OEM NGK, DENSO & MOBIS spark plugs in Sekondi-Takoradi with fast same-day courier dispatch across the Western Region.'
+      },
+      {
+        slug: 'cape-coast',
+        aliases: ['central-region'],
+        name: 'Cape Coast (Central Region)',
+        delivery: 'Same-day VIP / STC courier dispatch from Accra for genuine Toyota, Honda, Hyundai, Kia & DENSO OEM spark plugs to Cape Coast, Elmina, Kasoa, and Winneba.',
+        metaDescription: 'Buy 100% genuine OEM NGK, DENSO & MOBIS spark plugs in Cape Coast & Central Region with fast same-day courier dispatch from Kash Option.'
+      },
+      {
+        slug: 'tamale',
+        aliases: ['northern-region'],
+        name: 'Tamale (Northern Region)',
+        delivery: 'Same-day VIP / STC overnight parcel dispatch from Accra for genuine Toyota Hilux, Corolla, Honda, Hyundai & Kia OEM spark plugs to Tamale & Northern Ghana.',
+        metaDescription: 'Genuine OEM NGK, DENSO & MOBIS spark plugs delivered to Tamale & Northern Region via trusted same-day parcel dispatch from Kash Option.'
       },
       {
         slug: 'abossey-okai',
@@ -9933,7 +9851,7 @@
             '@type': 'Brand',
             name: getSchemaBrandName(plug)
           },
-          sku: plug.partCode,
+          sku: plug.sku || plug.partCode,
           mpn: plug.bodyStamping || (plug.ngkStamping ? `${primaryMpn} / ${plug.ngkStamping}` : primaryMpn),
           image: Array.isArray(plug.images) && plug.images.length > 0 ? plug.images : [ogImage],
           description: description,
@@ -10001,7 +9919,7 @@
                   item: {
                     '@type': 'Product',
                     name: plug.seoTitle || plug.detailTitle || plug.title,
-                    sku: plug.partCode,
+                    sku: plug.sku || plug.partCode,
                     mpn: plug.bodyStamping || plug.oemNumber,
                     brand: { '@type': 'Brand', name: getSchemaBrandName(plug) },
                     url: `${KASH_SITE_ORIGIN}${getPlugCanonicalPath(plug)}`,
@@ -10094,16 +10012,16 @@
         const label = getMechanicThreadLabel(plug);
         const href = getPlugHref(plug);
         return `
-          <a href="${escSeo(href)}" class="kash-interior-card p-5 rounded-2xl flex flex-col justify-between gap-3 hover:border-[#E31818] transition-colors group">
+          <a href="${escSeo(href)}" class="kash-interior-card p-5 rounded-2xl flex flex-col justify-between gap-3 transition-colors group">
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2">
                 <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-porscheRed">${escSeo(plug.oemNumber)}</span>
-                ${label ? `<span class="text-[10px] font-mono uppercase tracking-wider text-zinc-300 border border-[#2A2D32] rounded-full px-2 py-0.5">${escSeo(label)}</span>` : ''}
+                ${label ? `<span class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">${escSeo(label)}</span>` : ''}
               </div>
               <h3 class="text-sm font-extrabold uppercase text-white group-hover:text-porscheRed transition-colors">${escSeo(plug.cardTitle || plug.title)}</h3>
               <p class="text-xs text-silverMuted leading-relaxed">${escSeo(plug.detailSummary || plug.summary)}</p>
             </div>
-            <div class="pt-3 border-t border-white/[0.06] flex items-center justify-between text-xs font-bold text-white">
+            <div class="pt-3 flex items-center justify-between text-xs font-bold text-white">
               <span>${escSeo(plug.priceLabel)} &bull; ${escSeo(plug.packLabel)}</span>
               <span class="text-[10px] uppercase tracking-wider text-zinc-400 group-hover:text-white">View Specs &rarr;</span>
             </div>
@@ -10115,16 +10033,16 @@
         ? `<ul class="space-y-2 text-xs sm:text-sm text-zinc-300 leading-relaxed">${car.notes.map(n => `<li class="flex items-start gap-2"><span class="text-porscheRed font-bold">&bull;</span><span>${escSeo(n)}</span></li>`).join('')}</ul>`
         : '';
 
-      const quickLocationsHtml = KASH_LOCATION_SEO_PAGES.slice(0, 8).map(l => `
-        <a href="/locations/${escSeo(l.slug)}" class="px-3 py-1.5 rounded-full bg-[#111315] border border-[#2A2D32] hover:border-[#E31818] text-[11px] font-semibold text-zinc-200 hover:text-white transition-colors">${escSeo(l.name)}</a>
+      const quickLocationsHtml = KASH_LOCATION_SEO_PAGES.slice(0, 10).map(l => `
+        <a href="/locations/${escSeo(l.slug)}" class="py-1 text-[11px] font-semibold text-zinc-300 hover:text-porscheRed underline underline-offset-4 decoration-white/15 transition-colors">${escSeo(l.name)}</a>
       `).join('');
 
       const quickCarsHtml = KASH_CAR_SEO_PAGES.map(c => `
-        <a href="/cars/${escSeo(c.slug)}" class="px-3 py-1.5 rounded-full bg-[#111315] border border-[#2A2D32] hover:border-[#E31818] text-[11px] font-semibold text-zinc-200 hover:text-white transition-colors">${escSeo(c.make)} ${escSeo(c.model)}</a>
+        <a href="/cars/${escSeo(c.slug)}" class="py-1 text-[11px] font-semibold text-zinc-300 hover:text-porscheRed underline underline-offset-4 decoration-white/15 transition-colors">${escSeo(c.make)} ${escSeo(c.model)}</a>
       `).join('');
 
       bodyEl.innerHTML = `
-        <header class="space-y-4 pb-6 border-b border-[#222225]">
+        <header class="space-y-4 pb-6">
           <div class="flex items-center gap-2">
             <span class="accent-indicator"></span>
             <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">${escSeo(car ? `${car.make} ${car.model} Fitment Guide • Ghana` : `${loc.name} Dispatch Hub`)}</span>
@@ -10132,12 +10050,12 @@
           <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold uppercase text-white tracking-tight leading-tight">${escSeo(car ? car.h1 : `Genuine OEM Spark Plugs in ${loc.name}`)}</h1>
           <p class="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl">${escSeo(car ? car.summary : loc.delivery)}</p>
           ${notesHtml}
-          <div class="pt-2 flex flex-wrap gap-3">
+          <div class="pt-2 flex flex-wrap gap-4 items-center">
             <button type="button" onclick="openSalesChat({ openVin: true })" class="bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white text-xs font-extrabold uppercase tracking-widest px-6 py-3.5 rounded-full transition-colors">
               Verify My Chassis / VIN &rarr;
             </button>
-            <a href="/wholesale-spark-plugs-ghana" class="bg-[#111315] border border-[#34383D] hover:border-white/30 text-white text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-full transition-colors">
-              Wholesale &amp; Workshop Supply
+            <a href="/wholesale-spark-plugs-ghana" class="text-white hover:text-porscheRed text-xs font-bold uppercase tracking-wider py-2 transition-colors">
+              Wholesale &amp; Workshop Supply &rarr;
             </a>
           </div>
         </header>
@@ -10145,14 +10063,14 @@
           <h2 class="text-lg sm:text-2xl font-extrabold uppercase text-white tracking-tight">${escSeo(car ? `Verified OEM Stock for ${car.make} ${car.model}` : 'Fast-Moving Genuine OEM Spark Plugs in Stock')}</h2>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">${cardsHtml}</div>
         </section>
-        <section class="pt-4 border-t border-[#222225] grid grid-cols-1 md:grid-cols-2 gap-6">
+        <section class="pt-4 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="space-y-3">
             <h3 class="text-xs font-bold uppercase tracking-widest text-silverMuted">Popular Vehicle Fitment Pages in Ghana</h3>
-            <div class="flex flex-wrap gap-2">${quickCarsHtml}</div>
+            <div class="flex flex-wrap gap-x-5 gap-y-2">${quickCarsHtml}</div>
           </div>
           <div class="space-y-3">
             <h3 class="text-xs font-bold uppercase tracking-widest text-silverMuted">Delivery Hubs Across All 16 Regions</h3>
-            <div class="flex flex-wrap gap-2">${quickLocationsHtml}</div>
+            <div class="flex flex-wrap gap-x-5 gap-y-2">${quickLocationsHtml}</div>
           </div>
         </section>
       `;
@@ -10188,11 +10106,11 @@
               <h2 class="text-base sm:text-xl font-extrabold uppercase text-white tracking-tight">Genuine OEM Stock Referenced in This Guide</h2>
             </div>
             <p class="text-xs text-silverMuted">Tap any verified part number below to view full specifications, fitment notes, and Ghana pricing:</p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-xs">
               ${guide.relatedParts.map(item => `
-                <a href="/spark-plugs/${escGuide(item.slug)}" class="rounded-xl bg-[#111315] border border-[#34383D] hover:border-[#454A52] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] px-4 py-3 flex items-center justify-between gap-3 transition-colors group">
+                <a href="/spark-plugs/${escGuide(item.slug)}" class="py-2.5 flex items-center justify-between gap-3 transition-colors group">
                   <span class="font-bold text-white group-hover:text-porscheRed transition-colors">${escGuide(item.label)}</span>
-                  <span class="text-[11px] font-extrabold text-zinc-300 shrink-0">${escGuide(item.price)} &rarr;</span>
+                  <span class="text-[11px] font-extrabold text-zinc-300 group-hover:text-white shrink-0">${escGuide(item.price)} &rarr;</span>
                 </a>
               `).join('')}
             </div>
@@ -10209,7 +10127,7 @@
 
       bodyEl.innerHTML = `
         <article class="space-y-8">
-          <header class="space-y-4 pb-6 border-b border-[#222225]">
+          <header class="space-y-4 pb-6">
             <div class="flex flex-wrap items-center gap-3">
               <span class="accent-indicator"></span>
               <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">${escGuide(guide.eyebrow)}</span>
@@ -10231,8 +10149,8 @@
             <div class="space-y-4">${faqsHtml}</div>
           </section>
 
-          <div class="pt-4 flex flex-col sm:flex-row gap-3">
-            <a href="/#${escGuide(brandFilter || 'catalogue')}" id="guideCatalogCtaBtn" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider text-center inline-flex items-center justify-center gap-2 transition-colors">
+          <div class="pt-4 flex flex-col sm:flex-row sm:items-center gap-4">
+            <a href="/#${escGuide(brandFilter || 'catalogue')}" id="guideCatalogCtaBtn" class="text-white hover:text-porscheRed py-2 text-xs font-semibold uppercase tracking-wider text-center inline-flex items-center justify-center gap-2 transition-colors">
               <span>${escGuide(guide.ctaText)}</span>
               <span aria-hidden="true">&rarr;</span>
             </a>
@@ -10461,10 +10379,9 @@
       if (fixedOrderBar) {
         fixedOrderBar.hidden = validPage !== 'product-detail';
       }
-      const homeFixedHeroEl = document.getElementById('homeHeroFixedBg');
-      if (homeFixedHeroEl) {
-        homeFixedHeroEl.hidden = validPage !== 'home';
-        homeFixedHeroEl.style.setProperty('--hero-bg-opacity', '1');
+      const homeSlideshowEl = document.getElementById('homeHeroSlideshow');
+      if (homeSlideshowEl) {
+        homeSlideshowEl.hidden = validPage !== 'home';
       }
 
       // Isolate display: hide all page views except target + apply crisp 160ms page-landing fade
@@ -10491,6 +10408,16 @@
         if (homeSearchInput) homeSearchInput.value = '';
       }
 
+      let resolvedMenuBrand = null;
+      if (validPage === 'home') {
+        activeBrandFilter = 'all';
+        const noticeEl = document.getElementById('catalogueActiveBrandNotice');
+        if (noticeEl) noticeEl.hidden = true;
+        if (typeof filterCatalogueCards === 'function') {
+          filterCatalogueCards(true, 'home');
+        }
+      }
+
       // Handle brand filters in catalogue
       if (validPage === 'catalogue') {
         if (typeof ensureFullCatalogueHydrated === 'function') {
@@ -10498,16 +10425,14 @@
         }
         const rawBrand = brandFilter || (['toyota', 'honda', 'hyundai', 'kia', 'denso', 'ngk', 'mobis'].includes(normalizedKey) ? normalizedKey : 'all');
         const brandToApply = ['catalogue', 'shop', ''].includes(String(rawBrand).toLowerCase()) ? 'all' : String(rawBrand).toLowerCase();
-        const targetBtn = Array.from(document.querySelectorAll('#filterTabs button')).find(
-          btn => {
-            const btnText = btn.textContent.trim().toLowerCase();
-            const btnOnclick = btn.getAttribute('onclick') || '';
-            return (brandToApply === 'all' && btnOnclick.includes("'all'")) || btnText === brandToApply || btnOnclick.includes(`'${brandToApply}'`);
-          }
-        );
+        resolvedMenuBrand = brandToApply;
         if (typeof setBrandFilter === 'function') {
-          setBrandFilter(brandToApply, targetBtn, true);
+          setBrandFilter(brandToApply, null, true);
         }
+      }
+
+      if (typeof syncActiveMenuHighlight === 'function') {
+        syncActiveMenuHighlight(validPage, resolvedMenuBrand);
       }
 
       // Update dynamic <title>, <meta name="description">, <link rel="canonical">, OpenGraph, and JSON-LD schema
@@ -11366,25 +11291,24 @@
       }, 6000);
     }
 
-    function setBrandFilter(brand, btn, skipRevealRefresh) {
+    function setBrandFilter(brand, _btn, skipRevealRefresh) {
       markCatalogInteraction();
       activeBrandFilter = (brand || 'all').toLowerCase();
-      ['#filterTabs button', '#homeFilterTabs button'].forEach(selector => {
-        document.querySelectorAll(selector).forEach(b => {
-          b.classList.remove('active');
-          const bKey = (b.getAttribute('data-filter-key') || '').toLowerCase();
-          const bText = b.textContent.trim().toLowerCase();
-          const bOnclick = b.getAttribute('onclick') || '';
-          const isMatch = bKey === activeBrandFilter ||
-            (activeBrandFilter === 'all' && bOnclick.includes("'all'")) ||
-            bText === activeBrandFilter ||
-            bOnclick.includes(`'${activeBrandFilter}'`);
-          if (isMatch) {
-            b.classList.add('active');
-          }
-        });
-      });
-      if (btn) btn.classList.add('active');
+
+      const noticeEl = document.getElementById('catalogueActiveBrandNotice');
+      const noticeLabelEl = document.getElementById('catalogueActiveBrandLabel');
+      if (noticeEl) {
+        noticeEl.hidden = activeBrandFilter === 'all';
+        if (noticeLabelEl && activeBrandFilter !== 'all') {
+          noticeLabelEl.textContent = activeBrandFilter === 'ngk'
+            ? 'NGK'
+            : activeBrandFilter.charAt(0).toUpperCase() + activeBrandFilter.slice(1);
+        }
+      }
+
+      if (typeof syncActiveMenuHighlight === 'function') {
+        syncActiveMenuHighlight(currentActivePage || 'catalogue', activeBrandFilter);
+      }
 
       runDynamicCatalogShuffle('filter');
 
@@ -11408,6 +11332,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SC20HR11',
+        sku: 'SC20HR11',
         bodyStamping: 'SC20HR11 (90919-01253)',
         oemNumber: '90919-01253 / SC20HR11',
         cardPartLabel: '90919-01253 \u2022 SC20HR11',
@@ -11450,6 +11375,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SC16HR11',
+        sku: 'SC16HR11',
         bodyStamping: 'SC16HR11 (90919-01275)',
         oemNumber: '90919-01275 / SC16HR11',
         cardPartLabel: '90919-01275 \u2022 SC16HR11',
@@ -11491,6 +11417,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK16HR11',
+        sku: 'SK16HR11',
         bodyStamping: 'SK16HR11 (90919-01233)',
         oemNumber: '90919-01233 / SK16HR11',
         cardPartLabel: '90919-01233 \u2022 SK16HR11',
@@ -11532,6 +11459,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK20HR11',
+        sku: 'SK20HR11',
         bodyStamping: 'SK20HR11 (90919-01191)',
         oemNumber: '90919-01191 / SK20HR11',
         cardPartLabel: '90919-01191 \u2022 SK20HR11',
@@ -11574,6 +11502,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK20R11',
+        sku: 'SK20R11',
         bodyStamping: 'SK20R11 (90919-01210)',
         oemNumber: '90919-01210 / SK20R11',
         cardPartLabel: '90919-01210 \u2022 SK20R11',
@@ -11615,6 +11544,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'SK16R11',
+        sku: 'SK16R11',
         bodyStamping: 'SK16R11 (90919-01240)',
         oemNumber: '90919-01240 / SK16R11',
         cardPartLabel: '90919-01240 \u2022 SK16R11',
@@ -11656,6 +11586,7 @@
         authenticityLabel: 'GENUINE TOYOTA OEM',
         oemMaker: 'DENSO Japan OEM',
         partCode: 'FC16HR-Q8',
+        sku: 'FC16HR-Q8',
         bodyStamping: 'FC16HR-Q8 (90919-01289)',
         oemNumber: '90919-01289 / FC16HR-Q8',
         cardPartLabel: '90919-01289 \u2022 FC16HR-Q8',
@@ -11698,6 +11629,7 @@
         authenticityLabel: 'GENUINE HYUNDAI OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18846-10060',
+        sku: '18846-10060',
         bodyStamping: 'SILZKR6B10E',
         oemNumber: '18846-10060 / SILZKR6B10E',
         cardPartLabel: '18846-10060 \u2022 SILZKR6B10E',
@@ -11739,6 +11671,7 @@
         authenticityLabel: 'GENUINE HYUNDAI OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18846-11070',
+        sku: '18846-11070',
         ngkStamping: 'SILZKR7B11',
         bodyStamping: 'SILZKR7B11',
         oemNumber: '18846-11070 / SILZKR7B11',
@@ -11781,6 +11714,7 @@
         authenticityLabel: 'GENUINE HYUNDAI OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '27410-37100',
+        sku: '27410-37100',
         bodyStamping: 'PFR5N-11',
         oemNumber: '27410-37100 / PFR5N-11',
         cardPartLabel: '27410-37100 \u2022 PFR5N-11',
@@ -11822,6 +11756,8 @@
         authenticityLabel: 'GENUINE HYUNDAI OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18867-09095',
+        sku: '18867-09095',
+        mechanicThreadLabel: '14 Long',
         ngkStamping: 'SILZKR8E9G / ILZKR8C8G',
         bodyStamping: 'SILZKR8E9G / ILZKR8C8G',
         oemNumber: '18867-09095 / SILZKR8E9G / ILZKR8C8G',
@@ -11863,6 +11799,8 @@
         authenticityLabel: 'GENUINE KIA OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18846-10060',
+        sku: '18846-10060',
+        mechanicThreadLabel: '14 Long',
         bodyStamping: 'SILZKR6B10E',
         oemNumber: '18846-10060 / SILZKR6B10E',
         cardPartLabel: '18846-10060 \u2022 SILZKR6B10E',
@@ -11904,6 +11842,8 @@
         authenticityLabel: 'GENUINE KIA OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18846-11070',
+        sku: '18846-11070',
+        mechanicThreadLabel: '14 Long',
         ngkStamping: 'SILZKR7B11',
         bodyStamping: 'SILZKR7B11',
         oemNumber: '18846-11070 / SILZKR7B11',
@@ -11946,6 +11886,7 @@
         authenticityLabel: 'GENUINE KIA OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '27410-37100',
+        sku: '27410-37100',
         bodyStamping: 'PFR5N-11',
         oemNumber: '27410-37100 / PFR5N-11',
         cardPartLabel: '27410-37100 \u2022 PFR5N-11',
@@ -11987,6 +11928,7 @@
         authenticityLabel: 'GENUINE KIA OEM',
         oemMaker: 'Hyundai / Kia Genuine MOBIS',
         partCode: '18867-09095',
+        sku: '18867-09095',
         ngkStamping: 'SILZKR8E9G / ILZKR8C8G',
         bodyStamping: 'SILZKR8E9G / ILZKR8C8G',
         oemNumber: '18867-09095 / SILZKR8E9G / ILZKR8C8G',
@@ -12028,6 +11970,7 @@
         authenticityLabel: 'GENUINE HONDA OEM',
         oemMaker: 'NGK Japan OEM',
         partCode: '12290-542-A01',
+        sku: '12290-542-A01',
         ngkStamping: 'DILKAR7G11GS / DILKAR7H11GS',
         bodyStamping: 'DILKAR7G11GS / DILKAR7H11GS',
         oemNumber: '12290-5A2-A01 / DILKAR7G11GS',
@@ -12070,6 +12013,7 @@
         authenticityLabel: 'GENUINE HONDA OEM',
         oemMaker: 'NGK Japan OEM',
         partCode: '12290-5PA-A01',
+        sku: '12290-5PA-A01',
         bodyStamping: 'ILZKAR8J8SY',
         oemNumber: '12290-5PA-A01 / ILZKAR8J8SY',
         cardPartLabel: '12290-5PA-A01 \u2022 ILZKAR8J8SY',
@@ -12111,6 +12055,7 @@
         authenticityLabel: 'GENUINE HONDA OEM',
         oemMaker: 'NGK Japan OEM',
         partCode: '12290-6A0-A01',
+        sku: '12290-6A0-A01',
         bodyStamping: 'DILKAR8P8SY',
         oemNumber: '12290-6A0-A01 / DILKAR8P8SY',
         cardPartLabel: '12290-6A0-A01 \u2022 DILKAR8P8SY',
@@ -12151,6 +12096,8 @@
         authenticityLabel: 'GENUINE HONDA OEM',
         oemMaker: 'NGK Japan OEM',
         partCode: '12290-R70-A01',
+        sku: '12290-R70-A01',
+        mechanicThreadLabel: '14 Long',
         ngkStamping: 'ILZKR7B11S',
         bodyStamping: 'ILZKR7B11S',
         oemNumber: '12290-R70-A01 / ILZKR7B11S',
@@ -12193,6 +12140,7 @@
         authenticityLabel: 'GENUINE HONDA OEM',
         oemMaker: 'NGK Japan OEM',
         partCode: '12290-5R0-003',
+        sku: '12290-5R0-003',
         ngkStamping: 'DILZKAR7C11S',
         bodyStamping: 'DILZKAR7C11S',
         oemNumber: '12290-5R0-003 / DILZKAR7C11S',
@@ -12237,6 +12185,7 @@
         authenticityLabel: 'GENUINE NGK LASER PLATINUM',
         oemMaker: 'NGK Japan \u2022 Laser Platinum',
         partCode: 'LZKAR6AP11',
+        sku: 'LZKAR6AP11',
         bodyStamping: 'LZKAR6AP11 (#6643)',
         oemNumber: 'LZKAR6AP11 / Stock #6643',
         cardPartLabel: 'LZKAR6AP11 \u2022 #6643',
@@ -12280,6 +12229,7 @@
         authenticityLabel: 'GENUINE NGK / HONDA OEM',
         oemMaker: 'NGK Japan \u2022 Laser Iridium',
         partCode: 'IZFR6K-11S',
+        sku: 'IZFR6K-11S',
         bodyStamping: 'IZFR6K-11S (#5266)',
         oemNumber: 'IZFR6K-11S / Stock #5266',
         cardPartLabel: 'IZFR6K-11S \u2022 #5266',
@@ -12324,6 +12274,7 @@
         authenticityLabel: 'GENUINE DENSO IRIDIUM TT',
         oemMaker: 'DENSO Japan \u2022 Iridium TT',
         partCode: 'IK20TT',
+        sku: 'IK20TT',
         bodyStamping: 'IK20TT (Stock #4702)',
         oemNumber: 'IK20TT / Stock #4702',
         cardPartLabel: 'IK20TT \u2022 #4702',
@@ -12368,6 +12319,7 @@
         authenticityLabel: 'GENUINE DENSO IRIDIUM TT',
         oemMaker: 'DENSO Japan \u2022 Iridium TT',
         partCode: 'IK16TT',
+        sku: 'IK16TT',
         bodyStamping: 'IK16TT (Stock #4701)',
         oemNumber: 'IK16TT / Stock #4701',
         cardPartLabel: 'IK16TT \u2022 #4701',
@@ -12412,6 +12364,7 @@
         authenticityLabel: 'GENUINE DENSO IRIDIUM TT',
         oemMaker: 'DENSO Japan \u2022 Iridium TT',
         partCode: 'IKH16TT',
+        sku: 'IKH16TT',
         bodyStamping: 'IKH16TT (Stock #4703)',
         oemNumber: 'IKH16TT / Stock #4703',
         cardPartLabel: 'IKH16TT \u2022 #4703',
@@ -12456,6 +12409,7 @@
         authenticityLabel: 'GENUINE DENSO IRIDIUM TT',
         oemMaker: 'DENSO Japan \u2022 Iridium TT',
         partCode: 'IKH20TT',
+        sku: 'IKH20TT',
         bodyStamping: 'IKH20TT (Stock #4704)',
         oemNumber: 'IKH20TT / Stock #4704',
         cardPartLabel: 'IKH20TT \u2022 #4704',
@@ -12500,6 +12454,7 @@
         authenticityLabel: 'GENUINE DENSO IRIDIUM TT',
         oemMaker: 'DENSO Japan \u2022 Iridium TT',
         partCode: 'IXEH20TT',
+        sku: 'IXEH20TT',
         bodyStamping: 'IXEH20TT (Stock #4711)',
         oemNumber: 'IXEH20TT / Stock #4711',
         cardPartLabel: 'IXEH20TT \u2022 #4711',
@@ -12544,6 +12499,7 @@
         authenticityLabel: 'GENUINE DENSO IRIDIUM TT',
         oemMaker: 'DENSO Japan \u2022 Iridium TT',
         partCode: 'IXEH22TT',
+        sku: 'IXEH22TT',
         bodyStamping: 'IXEH22TT (Stock #4712)',
         oemNumber: 'IXEH22TT / Stock #4712',
         cardPartLabel: 'IXEH22TT \u2022 #4712',
@@ -13213,7 +13169,7 @@
       topBlock.appendChild(content);
 
       const footer = document.createElement('div');
-      footer.className = 'px-3.5 pb-3.5 sm:px-5 sm:pb-4 pt-2.5 border-t border-white/[0.06]';
+      footer.className = 'px-3.5 pb-3.5 sm:px-5 sm:pb-4 pt-2.5';
 
       const priceRow = document.createElement('div');
       priceRow.className = 'flex items-baseline justify-between gap-2';
@@ -13418,7 +13374,7 @@
       topBlock.appendChild(content);
 
       const footer = document.createElement('div');
-      footer.className = 'px-3.5 pb-3.5 sm:px-4 sm:pb-4 pt-2.5 border-t border-white/[0.06] flex items-center justify-between gap-2';
+      footer.className = 'px-3.5 pb-3.5 sm:px-4 sm:pb-4 pt-2.5 flex items-center justify-between gap-2';
 
       const priceSpan = document.createElement('span');
       priceSpan.className = 'text-sm sm:text-base font-black text-white tracking-tight tabular-nums';
@@ -13485,7 +13441,7 @@
       const mechanicLabel = typeof getMechanicThreadLabel === 'function' ? getMechanicThreadLabel(plug) : '';
       const priceStrip = document.createElement('div');
       priceStrip.className = 'flex flex-wrap items-center gap-3 pt-1';
-      priceStrip.innerHTML = `<span class="text-2xl sm:text-3xl font-black text-white tracking-tight tabular-nums">${plug.priceLabel}</span><span class="px-3 py-1 rounded-full bg-white/[0.06] border border-[#2A2D32] text-[11px] font-mono font-semibold uppercase tracking-wider text-zinc-200">${plug.packLabel}</span>${mechanicLabel ? `<span class="px-3 py-1 rounded-full bg-white/[0.06] border border-[#2A2D32] text-[11px] font-mono font-semibold uppercase tracking-wider text-zinc-200">${mechanicLabel}</span>` : ''}`;
+      priceStrip.innerHTML = `<span class="text-2xl sm:text-3xl font-black text-white tracking-tight tabular-nums">${plug.priceLabel}</span><span class="text-xs font-mono font-semibold uppercase tracking-wider text-zinc-400">${plug.packLabel}</span>${mechanicLabel ? `<span class="text-xs font-mono font-semibold uppercase tracking-wider text-zinc-400">&bull; ${mechanicLabel}</span>` : ''}`;
 
       summaryBlock.appendChild(eyebrowEl);
       summaryBlock.appendChild(titleEl);
@@ -13493,10 +13449,10 @@
       summaryBlock.appendChild(priceStrip);
       article.appendChild(summaryBlock);
 
-      // Inline Collapsible Product Details Section directly on #050505 background (hairline border-y border-[#1F2024] py-4)
+      // Inline Collapsible Product Details Section directly on #050505 background (borderless editorial rhythm)
       const detailsSection = document.createElement('div');
       detailsSection.id = 'plugDetailsInlineSection';
-      detailsSection.className = 'border-y border-[#1F2024] py-4';
+      detailsSection.className = 'py-4';
 
       const toggleBtn = document.createElement('button');
       toggleBtn.type = 'button';
@@ -13559,14 +13515,14 @@
       extraInner.className = 'kash-inline-accordion-inner';
 
       const extraDl = document.createElement('dl');
-      extraDl.className = 'mt-3.5 border-t border-[#1F2024] divide-y divide-[#1F2024] text-xs sm:text-[13px]';
+      extraDl.className = 'mt-3.5 text-xs sm:text-[13px] space-y-2';
       [
         ['OEM Interchange', getPlugInterchangeLabel(plug)],
         ['Heat Range & Resistor', plug.heatRangeResistor || '5.0 k\u03A9 Monolithic Resistor'],
         ['Installation Torque', plug.torque]
       ].forEach(([label, val]) => {
         const row = document.createElement('div');
-        row.className = 'py-2.5 flex justify-between items-start gap-4';
+        row.className = 'py-1.5 flex justify-between items-start gap-4';
         const dt = document.createElement('dt');
         dt.className = 'text-silverMuted shrink-0';
         dt.textContent = label;
@@ -13593,23 +13549,24 @@
 
       article.appendChild(detailsSection);
 
-      // Horizontal Swipeable Suggested OEM Spark Plugs Carousel (3 Random Same-Brand Plugs)
-      let suggestionPool = [];
-      if (plug.brand === 'Hyundai' || plug.brand === 'Kia') {
-        suggestionPool = plugDetailCatalog.filter(p => (p.brand === 'Hyundai' || p.brand === 'Kia') && p.id !== plug.id);
-      } else {
-        suggestionPool = plugDetailCatalog.filter(p => p.brand === plug.brand && p.id !== plug.id);
-        if (suggestionPool.length < 3) {
-          const seenPool = new Set(suggestionPool.map(p => p.id));
-          plugDetailCatalog.forEach(p => {
-            if (p.id !== plug.id && !seenPool.has(p.id) && p.makerTag === plug.makerTag) {
-              seenPool.add(p.id);
-              suggestionPool.push(p);
-            }
-          });
+      // Horizontal Swipeable Suggested OEM Spark Plugs Carousel (6 Diverse Random OEM Plugs Across Brands/Categories)
+      const otherPlugsShuffled = fisherYatesShuffle(plugDetailCatalog.filter(p => p.id !== plug.id));
+      const diversePicked = [];
+      const seenBrands = new Set();
+      otherPlugsShuffled.forEach(p => {
+        if (diversePicked.length >= 6) return;
+        const brandKey = String(p.brand || p.makerTag || p.id).trim().toLowerCase();
+        if (!seenBrands.has(brandKey)) {
+          seenBrands.add(brandKey);
+          diversePicked.push(p);
         }
-      }
-      const relatedPlugs = fisherYatesShuffle(suggestionPool).slice(0, 3);
+      });
+      otherPlugsShuffled.forEach(p => {
+        if (diversePicked.length < 6 && !diversePicked.some(x => x.id === p.id)) {
+          diversePicked.push(p);
+        }
+      });
+      const relatedPlugs = diversePicked.slice(0, 6);
       if (relatedPlugs.length > 0) {
         const moreSection = document.createElement('section');
         moreSection.id = 'plugDetailMoreSection';
@@ -13628,7 +13585,7 @@
 
         const carouselTrack = document.createElement('div');
         carouselTrack.className = 'kash-suggested-carousel';
-        carouselTrack.setAttribute('aria-label', `Suggested ${plug.brand} OEM spark plugs`);
+        carouselTrack.setAttribute('aria-label', 'Suggested OEM spark plugs');
         relatedPlugs.forEach(other => {
           carouselTrack.appendChild(buildSuggestedCarouselCard(other));
         });
@@ -13801,7 +13758,7 @@
 
       const backBtnEl = document.getElementById('checkoutBackBtn');
       const topStepPillEl = document.getElementById('checkoutTopStepPill');
-      const baseInputClass = 'w-full bg-[#0E0E10] border border-[#222225] focus:border-[#E31818] text-white rounded-xl px-4 py-3 text-base outline-none transition-colors placeholder:text-zinc-500 placeholder:text-xs';
+      const baseInputClass = 'w-full bg-[#141518] border-0 focus:ring-1 focus:ring-[#E31818] text-white rounded-xl px-4 py-3 text-base outline-none transition-colors placeholder:text-zinc-500 placeholder:text-xs';
       const baseSelectClass = `${baseInputClass} appearance-none pr-10 cursor-pointer`;
 
       if (backBtnEl) {
@@ -13861,7 +13818,7 @@
 
       const summaryPill = document.createElement('div');
       summaryPill.id = 'checkoutSummaryPill';
-      summaryPill.className = 'plug-spec-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4';
+      summaryPill.className = 'kash-interior-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4';
       const summaryThumbSrc = (targetPlug.images && targetPlug.images[0]) || 'https://iili.io/oHVNlFS.png';
       summaryPill.innerHTML = `
         <div class="flex items-center gap-3.5 min-w-0">
@@ -13877,8 +13834,8 @@
             <h2 class="text-base sm:text-lg font-extrabold uppercase text-white tracking-tight break-words">${escHtml(targetPlug.cardTitle || targetPlug.detailTitle)}</h2>
           </div>
         </div>
-        <div class="flex items-center justify-between sm:justify-end gap-4 pt-3 sm:pt-0 border-t sm:border-t-0 border-white/10 shrink-0">
-          <div class="inline-flex items-center rounded-full bg-[#09090D] border border-white/15 p-1 gap-1" role="group" aria-label="Quantity selector">
+        <div class="flex items-center justify-between sm:justify-end gap-4 pt-3 sm:pt-0 shrink-0">
+          <div class="inline-flex items-center rounded-full bg-[#141518] p-1 gap-1" role="group" aria-label="Quantity selector">
             <button type="button" id="checkoutQtyMinus" aria-label="Decrease quantity" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#E31818] text-white font-extrabold text-sm flex items-center justify-center transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">&minus;</button>
             <span id="checkoutQtyDisplay" class="min-w-[3.2rem] text-center text-xs font-mono font-bold uppercase text-white px-1">${qty} ${qty === 1 ? 'Set' : 'Sets'}</span>
             <button type="button" id="checkoutQtyPlus" aria-label="Increase quantity" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#E31818] text-white font-extrabold text-sm flex items-center justify-center transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">+</button>
@@ -13905,10 +13862,10 @@
           <h3 id="checkoutStepHeadline" class="text-xl sm:text-2xl font-extrabold uppercase text-white tracking-tight">1. Vehicle Fitment</h3>
           <p id="checkoutStepSubline" class="text-xs sm:text-sm text-silverMuted mt-1">Select your exact ${isLockedVehicleBrand ? escHtml(targetPlug.brand) : 'vehicle'} model, year, and engine before entering delivery details.</p>
         </div>
-        <div class="inline-flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-widest" aria-label="Checkout progress">
-          <span id="checkoutBadgeStep1" class="px-3 py-1 rounded-full bg-[#E31818] text-white">1. Vehicle</span>
+        <div class="inline-flex items-center gap-2.5 text-[10px] font-extrabold uppercase tracking-widest" aria-label="Checkout progress">
+          <span id="checkoutBadgeStep1" class="text-[#E31818]">1. Vehicle</span>
           <span class="text-zinc-600">&rarr;</span>
-          <span id="checkoutBadgeStep2" class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-zinc-400">2. Delivery</span>
+          <span id="checkoutBadgeStep2" class="text-zinc-400">2. Delivery</span>
         </div>
       `;
 
@@ -13921,8 +13878,8 @@
         ? `<div>
             <label for="checkoutMake" class="block text-[10px] font-bold uppercase tracking-wider text-silverMuted mb-1.5">Car Make</label>
             <div class="relative">
-              <input type="text" id="checkoutMake" value="${escHtml(targetPlug.brand)}" readonly aria-readonly="true" class="w-full bg-[#0E0E10] border border-[#222225] text-white font-bold rounded-xl px-4 py-3 pr-24 text-base outline-none cursor-default">
-              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/30 text-[10px] font-bold uppercase tracking-wider text-emerald-400">Locked</span>
+              <input type="text" id="checkoutMake" value="${escHtml(targetPlug.brand)}" readonly aria-readonly="true" class="w-full bg-[#141518] border-0 text-white font-bold rounded-xl px-4 py-3 pr-24 text-base outline-none cursor-default">
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[10px] font-bold uppercase tracking-wider text-emerald-400">Locked</span>
             </div>
           </div>`
         : `<div>
@@ -14007,7 +13964,7 @@
 
         <!-- Step B: Delivery & Contact Details -->
         <div id="checkoutStepDelivery" hidden class="space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] px-4 py-3">
+          <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#141518] px-4 py-3">
             <div class="min-w-0">
               <span class="block text-[9px] font-bold uppercase tracking-widest text-emerald-400">Vehicle Confirmed</span>
               <span id="checkoutVehicleRecap" class="text-xs sm:text-sm font-bold text-white truncate block"></span>
@@ -14048,10 +14005,10 @@
           </div>
 
           <!-- Order Summary Before WhatsApp Handoff -->
-          <div id="checkoutOrderSummaryCard" class="rounded-2xl bg-[#111315] border border-[#34383D] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] p-4 sm:p-5 space-y-3.5">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-white/10">
+          <div id="checkoutOrderSummaryCard" class="kash-interior-card rounded-2xl p-4 sm:p-5 space-y-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-1">
               <span class="text-xs font-extrabold uppercase tracking-widest text-white">ORDER SUMMARY</span>
-              <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/30 text-[10px] font-bold uppercase tracking-wider text-emerald-300">Ready for fitment verification</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-300">Ready for fitment verification</span>
             </div>
 
             <dl class="space-y-2.5 text-xs">
@@ -14094,7 +14051,7 @@
           </div>
         </div>
 
-        <div id="checkoutGatewayStatus" hidden class="rounded-xl border border-[#34383D] bg-[#111315] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] px-4 py-3 text-xs text-silverMuted"></div>
+        <div id="checkoutGatewayStatus" hidden class="rounded-xl bg-[#141518] px-4 py-3 text-xs text-silverMuted"></div>
       `;
 
       const orderConfirmMount = document.createElement('div');
@@ -14285,8 +14242,8 @@
         if (!gatewayStatusEl) return;
         gatewayStatusEl.hidden = false;
         gatewayStatusEl.className = isError
-          ? 'rounded-xl border border-[#34383D] border-l-2 border-l-[#E31818] bg-[#111315] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] px-4 py-3 text-xs font-semibold text-red-200'
-          : 'rounded-xl border border-[#34383D] bg-[#111315] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-8px_rgba(0,0,0,0.75)] px-4 py-3 text-xs text-silverMuted';
+          ? 'rounded-xl bg-[#141518] px-4 py-3 text-xs font-semibold text-red-200'
+          : 'rounded-xl bg-[#141518] px-4 py-3 text-xs text-silverMuted';
         gatewayStatusEl.textContent = msg;
       };
 
@@ -14362,7 +14319,7 @@
         if (!rule || !rule.el) return;
         const resetClass = rule.baseClass || baseInputClass;
         if (hasError) {
-          rule.el.className = `${resetClass.replace('border-[#222225]', 'border-[#E31818]')} ring-2 ring-[#E31818]/35`;
+          rule.el.className = `${resetClass} ring-2 ring-[#E31818]/60`;
           rule.el.setAttribute('aria-invalid', 'true');
           if (rule.errEl) {
             rule.errEl.textContent = rule.message;
@@ -14432,8 +14389,8 @@
           syncOrderSummaryCard();
           if (stepHeadlineEl) stepHeadlineEl.textContent = '2. Delivery & Contact Details';
           if (stepSublineEl) stepSublineEl.textContent = `Enter your recipient and delivery landmark to complete your ${chosenMake} order on WhatsApp.`;
-          if (badgeStep1El) badgeStep1El.className = 'px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300';
-          if (badgeStep2El) badgeStep2El.className = 'px-3 py-1 rounded-full bg-[#E31818] text-white';
+          if (badgeStep1El) badgeStep1El.className = 'text-emerald-400';
+          if (badgeStep2El) badgeStep2El.className = 'text-[#E31818]';
           if (topStepPillEl) topStepPillEl.textContent = 'Step 2 of 2 \u2022 Express Checkout';
           window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
           if (fullNameEl && typeof fullNameEl.focus === 'function') {
@@ -14442,8 +14399,8 @@
         } else {
           if (stepHeadlineEl) stepHeadlineEl.textContent = '1. Vehicle Fitment';
           if (stepSublineEl) stepSublineEl.textContent = `Select your exact ${isLockedVehicleBrand ? targetPlug.brand : 'vehicle'} model, year, and engine before entering delivery details.`;
-          if (badgeStep1El) badgeStep1El.className = 'px-3 py-1 rounded-full bg-[#E31818] text-white';
-          if (badgeStep2El) badgeStep2El.className = 'px-3 py-1 rounded-full bg-white/5 border border-white/10 text-zinc-400';
+          if (badgeStep1El) badgeStep1El.className = 'text-[#E31818]';
+          if (badgeStep2El) badgeStep2El.className = 'text-zinc-400';
           if (topStepPillEl) topStepPillEl.textContent = 'Step 1 of 2 \u2022 Express Checkout';
           window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
         }
@@ -14495,8 +14452,8 @@
         checkoutShell.hidden = true;
         orderConfirmMount.hidden = false;
         orderConfirmMount.innerHTML = `
-          <div id="checkoutOrderSentScreen" class="plug-spec-card rounded-2xl p-6 sm:p-8 space-y-6">
-            <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/[0.08] pb-5">
+          <div id="checkoutOrderSentScreen" class="kash-interior-card rounded-2xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-start justify-between gap-4 pb-3">
               <div>
                 <span class="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-widest text-emerald-400">
                   <span>Order Ready for Dispatch</span>
@@ -14504,46 +14461,46 @@
                 <h2 class="text-2xl sm:text-3xl font-extrabold uppercase text-white tracking-tight mt-1">Order Ready on WhatsApp</h2>
                 <p class="text-xs sm:text-sm text-silverMuted mt-1">Your genuine ${escHtml(targetPlug.brand)} order summary has been prepared for our dispatch desk (024 011 8846).</p>
               </div>
-              <div class="text-left sm:text-right bg-[#060609] border border-white/10 rounded-xl px-4 py-2.5">
+              <div class="text-left sm:text-right bg-[#141518] rounded-xl px-4 py-2.5">
                 <span class="block text-[9px] font-bold uppercase tracking-widest text-silverMuted">Order Confirmation ID</span>
                 <span id="orderConfirmNumber" class="font-mono text-sm sm:text-base font-extrabold text-white tabular-nums">${escHtml(confirmNo)}</span>
               </div>
             </div>
 
-            <dl class="divide-y divide-white/[0.08] text-xs sm:text-sm">
-              <div class="py-3 flex justify-between items-start gap-4">
+            <dl class="space-y-1 text-xs sm:text-sm">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Part Number:</dt>
                 <dd class="font-mono font-bold text-white text-right">${escHtml(targetPlug.oemNumber)}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Product Name:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(targetPlug.detailTitle || targetPlug.title)}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Quantity:</dt>
                 <dd class="font-semibold text-white text-right tabular-nums">${orderData.qty} ${orderData.qty === 1 ? 'Set' : 'Sets'} (${escHtml(targetPlug.packLabel)})</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Total:</dt>
                 <dd class="font-extrabold text-white text-right tabular-nums">${escHtml(orderData.totalFormatted)}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Vehicle Details:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.make)} ${escHtml(orderData.model)} &bull; ${escHtml(orderData.year)} &bull; ${escHtml(orderData.engine)}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Chassis / VIN:</dt>
                 <dd class="font-mono font-semibold text-white text-right">${escHtml(orderData.vin || 'Not provided')}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Customer &amp; Phone:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.fullName)} &bull; ${escHtml(orderData.phone)}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Delivery Option:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.deliveryOption)}</dd>
               </div>
-              <div class="py-3 flex justify-between items-start gap-4">
+              <div class="py-2 flex justify-between items-start gap-4">
                 <dt class="text-silverMuted shrink-0">Delivery Address:</dt>
                 <dd class="font-semibold text-white text-right">${escHtml(orderData.address)}</dd>
               </div>
@@ -14553,12 +14510,12 @@
               <a id="reopenOrderWhatsappBtn" href="${waUrl}" target="_blank" rel="noopener noreferrer" class="w-full bg-porscheRed hover:bg-porscheRedHover liquid-cta-primary text-white py-4 px-5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2.5">
                 <span>Reopen / Re-send on WhatsApp</span>
               </a>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <button type="button" id="orderSentBackToSpecsBtn" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center justify-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                <button type="button" id="orderSentBackToSpecsBtn" class="text-white hover:text-porscheRed py-1 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
                   &larr; Back to Part Specs
                 </button>
-                <button type="button" id="orderSentBrowseBtn" class="bg-[#111114] text-white border border-[#26262B] hover:border-[#3A3A42] rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center justify-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
-                  Browse All Plugs
+                <button type="button" id="orderSentBrowseBtn" class="text-white hover:text-porscheRed py-1 text-[11px] font-semibold uppercase tracking-wider inline-flex items-center gap-1.5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1F1F]">
+                  Browse All Plugs &rarr;
                 </button>
               </div>
             </div>
@@ -14667,6 +14624,38 @@
     }
 
     /* ================= DYNAMIC ISLAND DROPDOWN CONTROLLERS ================= */
+    function toggleMenuShopSubmenu() {
+      const toggleBtn = document.getElementById('menuShopToggleBtn');
+      const submenu = document.getElementById('menuShopSubmenu');
+      if (!toggleBtn || !submenu) return;
+      const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      const nextExpanded = !isExpanded;
+      toggleBtn.setAttribute('aria-expanded', nextExpanded ? 'true' : 'false');
+      submenu.hidden = !nextExpanded;
+      const chevron = toggleBtn.querySelector('.menu-shop-chevron');
+      if (chevron) {
+        chevron.style.transform = nextExpanded ? 'rotate(90deg)' : '';
+      }
+    }
+
+    function syncActiveMenuHighlight(page, brand) {
+      const overlay = document.getElementById('menuOverlay');
+      if (!overlay) return;
+      const normalizedPage = String(page || 'home').toLowerCase();
+      const normalizedBrand = brand ? String(brand).toLowerCase() : null;
+      overlay.querySelectorAll('.menu-nav-link').forEach(el => {
+        const linkPage = (el.getAttribute('data-menu-page') || '').toLowerCase();
+        const linkBrand = (el.getAttribute('data-menu-brand') || '').toLowerCase();
+        let active = false;
+        if (linkBrand) {
+          active = normalizedPage === 'catalogue' && (normalizedBrand === linkBrand || (!normalizedBrand && linkBrand === 'all'));
+        } else if (linkPage) {
+          active = normalizedPage === linkPage;
+        }
+        el.classList.toggle('is-active', active);
+      });
+    }
+
     function openMenu() {
       closeSalesChat();
       const overlay = document.getElementById('menuOverlay');
@@ -14689,6 +14678,8 @@
       const overlay = document.getElementById('menuOverlay');
       const backdrop = document.getElementById('menuBackdrop');
       const triggerBtn = document.getElementById('menuTriggerBtn');
+      const shopToggleBtn = document.getElementById('menuShopToggleBtn');
+      const shopSubmenu = document.getElementById('menuShopSubmenu');
       if (overlay) {
         overlay.classList.remove('active-overlay');
         overlay.classList.add('hidden-overlay');
@@ -14699,6 +14690,14 @@
       if (triggerBtn) {
         triggerBtn.classList.remove('is-open');
         triggerBtn.setAttribute('aria-expanded', 'false');
+      }
+      if (shopToggleBtn) {
+        shopToggleBtn.setAttribute('aria-expanded', 'false');
+        const chevron = shopToggleBtn.querySelector('.menu-shop-chevron');
+        if (chevron) chevron.style.transform = '';
+      }
+      if (shopSubmenu) {
+        shopSubmenu.hidden = true;
       }
     }
 
@@ -14747,6 +14746,7 @@
         : (['toyota', 'honda', 'hyundai', 'kia', 'denso', 'ngk', 'mobis'].includes(initialKey) ? initialKey : null);
       const isInitialHome = !pathRoute && (initialKey === '' || initialKey === 'home');
 
+      initHeroSlideshow();
       renderAllCatalogueGrids({ initialHomeOnly: isInitialHome });
       if (typeof initCatalogAutoTimers === 'function') {
         initCatalogAutoTimers();
