@@ -666,31 +666,45 @@
       touch-action: pan-y;
       user-select: none;
       -webkit-user-select: none;
-      background-color: #F5F5F7;
-      transition: background-color 240ms ease;
+      background-color: transparent;
+      border: none;
+      outline: none;
+      box-shadow: none;
+      padding: 0;
+      margin: 0;
     }
     .kash-gallery-track {
       display: flex;
+      align-items: center;
       width: 100%;
-      height: 100%;
       transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
       will-change: transform;
     }
     .kash-gallery-slide {
       flex: 0 0 100%;
       width: 100%;
-      height: 100%;
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
+      padding: 0;
+      margin: 0;
+      border: none;
+      background-color: transparent;
     }
     .kash-gallery-slide img {
-      width: 100%;
-      height: 100%;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 440px;
       object-fit: contain;
       object-position: center;
       display: block;
+      margin: 0 auto;
+      border: none;
+      outline: none;
+      box-shadow: none;
+      border-radius: 14px;
       pointer-events: none;
     }
     .kash-gallery-arrow {
@@ -863,43 +877,48 @@
     }
     .kash-gallery-thumb {
       position: relative;
-      aspect-ratio: 4 / 3;
+      align-self: center;
       border-radius: 10px;
       overflow: hidden;
       border: none;
-      background-color: #F5F5F7;
-      padding: 4px;
+      outline: none;
+      box-shadow: none;
+      background-color: transparent;
+      padding: 0;
+      margin: 0;
       cursor: pointer;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
-      opacity: 0.78;
-      transition: opacity 180ms ease, box-shadow 180ms ease, transform 180ms ease, background-color 240ms ease;
+      opacity: 0.62;
+      transition: opacity 180ms ease, transform 180ms ease;
     }
     .kash-gallery-thumb.is-active {
       opacity: 1;
-      box-shadow: 0 0 0 2px #E31818;
     }
     @media (hover: hover) and (pointer: fine) {
       .kash-gallery-thumb:hover {
         opacity: 1;
-        box-shadow: 0 0 0 2px #E31818;
       }
     }
     .kash-gallery-thumb img {
       width: 100%;
-      height: 100%;
+      height: auto;
       object-fit: contain;
-      object-position: center;
       display: block;
+      border: none;
+      outline: none;
+      box-shadow: none;
     }
     .kash-studio-thumb {
       position: relative;
-      background-color: #F5F5F7;
+      background-color: transparent;
       border: none;
+      outline: none;
+      box-shadow: none;
       border-radius: 10px;
-      padding: 4px;
+      padding: 0;
+      margin: 0;
       overflow: hidden;
-      transition: background-color 240ms ease;
     }
     /* Full-Screen Product Image Lightbox */
     #kashLightboxModal[hidden] {
@@ -1848,48 +1867,53 @@
       flex: 0 0 100%;
       width: 100%;
       min-width: 100%;
-      height: 224px;
+      height: 238px;
       margin: 0;
-      padding: 0;
+      padding: 4px 0 0;
       border: none;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 12px;
       background-color: #050505;
       cursor: pointer;
+      text-decoration: none;
       user-select: none;
       -webkit-tap-highlight-color: transparent;
       position: relative;
     }
     .hero-slideshow-media {
-      width: 100%;
-      height: 184px;
-      display: flex;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      padding: 0;
+      border: none;
+      outline: none;
+      box-shadow: none;
+      border-radius: 14px;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
       overflow: hidden;
-      background-color: #050505;
+      background-color: transparent;
     }
     .hero-slideshow-item img {
       max-width: 100%;
-      max-height: 100%;
+      max-height: 194px;
       width: auto;
       height: auto;
       object-fit: contain;
       object-position: center;
       display: block;
       border: none;
+      outline: none;
+      box-shadow: none;
       user-select: none;
       -webkit-user-drag: none;
       pointer-events: none;
       transition: transform 420ms cubic-bezier(0.22, 1, 0.3, 1);
-    }
-    .hero-slideshow-item img.hero-slideshow-img-studio {
-      border-radius: 14px;
-      -webkit-mask-image: radial-gradient(ellipse 84% 80% at 50% 50%, #000000 58%, rgba(0, 0, 0, 0.45) 82%, transparent 100%);
-      mask-image: radial-gradient(ellipse 84% 80% at 50% 50%, #000000 58%, rgba(0, 0, 0, 0.45) 82%, transparent 100%);
     }
     .hero-slideshow-caption {
       font-size: 11px;
@@ -1947,23 +1971,23 @@
     }
     @media (min-width: 640px) {
       .hero-slideshow-item {
-        height: 276px;
+        height: 288px;
       }
-      .hero-slideshow-media {
-        height: 232px;
+      .hero-slideshow-item img {
+        max-height: 240px;
       }
     }
     @media (min-width: 1024px) {
       .hero-slideshow-item {
-        height: 320px;
+        height: 332px;
       }
-      .hero-slideshow-media {
-        height: 272px;
+      .hero-slideshow-item img {
+        max-height: 282px;
       }
     }
     @media (hover: hover) and (pointer: fine) {
       .hero-slideshow-item:hover img {
-        transform: scale(1.015);
+        transform: scale(1.02);
       }
     }
     .home-editorial-tile {
@@ -2387,22 +2411,22 @@
         {
           "@type": "SiteNavigationElement",
           "name": "Toyota OEM Spark Plugs",
-          "url": "https://mrkash.net/#toyota"
+          "url": "https://mrkash.net/brands/toyota-spark-plugs-ghana"
         },
         {
           "@type": "SiteNavigationElement",
           "name": "Honda OEM Spark Plugs",
-          "url": "https://mrkash.net/#honda"
+          "url": "https://mrkash.net/brands/honda-spark-plugs-ghana"
         },
         {
           "@type": "SiteNavigationElement",
           "name": "Hyundai OEM Spark Plugs",
-          "url": "https://mrkash.net/#hyundai"
+          "url": "https://mrkash.net/brands/hyundai-mobis-spark-plugs-ghana"
         },
         {
           "@type": "SiteNavigationElement",
           "name": "Kia OEM Spark Plugs",
-          "url": "https://mrkash.net/#kia"
+          "url": "https://mrkash.net/brands/kia-spark-plugs-ghana"
         },
         {
           "@type": "SiteNavigationElement",
@@ -2412,7 +2436,7 @@
         {
           "@type": "SiteNavigationElement",
           "name": "Trade & Wholesale Supply",
-          "url": "https://mrkash.net/#wholesale"
+          "url": "https://mrkash.net/wholesale-spark-plugs-ghana"
         }
       ]
     }
@@ -2614,37 +2638,37 @@
           </a>
         </div>
 
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
-          <a href="/brands/toyota-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-4 sm:p-5 flex flex-col justify-between gap-3 group">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          <a href="/brands/toyota-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">Toyota</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Corolla, Camry, RAV4, Vitz, Yaris &amp; Hilux DENSO OEM plugs.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Corolla, Camry, RAV4, Vitz, Yaris &amp; Hilux DENSO OEM plugs.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Shop Toyota &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Shop Toyota &rarr;</span>
           </a>
 
-          <a href="/brands/honda-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-4 sm:p-5 flex flex-col justify-between gap-3 group">
+          <a href="/brands/honda-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">Honda</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Civic, Accord 1.5T/2.4L/V6, CR-V, HR-V &amp; Fit NGK Laser Iridium.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Civic, Accord 1.5T/2.4L/V6, CR-V, HR-V &amp; Fit NGK Laser Iridium.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Shop Honda &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Shop Honda &rarr;</span>
           </a>
 
-          <a href="/brands/hyundai-mobis-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-4 sm:p-5 flex flex-col justify-between gap-3 group">
+          <a href="/brands/hyundai-mobis-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">Hyundai</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Elantra, Sonata, Tucson, Kona &amp; Accent 14 Long MOBIS plugs.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Elantra, Sonata, Tucson, Kona &amp; Accent 14 Long MOBIS plugs.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Shop Hyundai &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Shop Hyundai &rarr;</span>
           </a>
 
-          <a href="/brands/kia-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-4 sm:p-5 flex flex-col justify-between gap-3 group">
+          <a href="/brands/kia-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">Kia</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Sportage, Optima, Rio, Morning, Picanto &amp; Seltos OEM stock.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Sportage, Optima, Rio, Morning, Picanto &amp; Seltos OEM stock.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Shop Kia &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Shop Kia &rarr;</span>
           </a>
         </div>
       </section>
@@ -2656,29 +2680,29 @@
           <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white">Shop by Spark Plug Brand</h2>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-5">
-          <a href="/brands/ngk-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-5 flex flex-col justify-between gap-3 group">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
+          <a href="/brands/ngk-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">NGK Spark Plugs Ghana</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Japan Laser Iridium &amp; Laser Platinum plugs for Honda, Nissan &amp; MOBIS OEM applications.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Japan Laser Iridium &amp; Laser Platinum plugs for Honda, Nissan &amp; MOBIS OEM applications.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Explore NGK &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Explore NGK &rarr;</span>
           </a>
 
-          <a href="/brands/denso-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-5 flex flex-col justify-between gap-3 group">
+          <a href="/brands/denso-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">DENSO Spark Plugs Ghana</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Toyota factory SC/SK/FC series and DENSO Iridium TT twin-tip long-life spark plugs.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Toyota factory SC/SK/FC series and DENSO Iridium TT twin-tip long-life spark plugs.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Explore DENSO &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Explore DENSO &rarr;</span>
           </a>
 
-          <a href="/brands/hyundai-mobis-spark-plugs-ghana" class="home-editorial-tile rounded-xl p-5 flex flex-col justify-between gap-3 group">
+          <a href="/brands/hyundai-mobis-spark-plugs-ghana" class="py-2 sm:py-3 flex flex-col justify-between gap-3 group transition-colors">
             <div>
               <h3 class="text-base font-bold text-white group-hover:text-porscheRed transition-colors">MOBIS Genuine OEM</h3>
-              <p class="text-xs text-silverMuted mt-1 leading-relaxed">Factory-sealed Hyundai &amp; Kia MOBIS Korea OEM plugs verified by 14 Long &amp; 16 Short thread spec.</p>
+              <p class="text-xs text-silverMuted mt-1.5 leading-relaxed">Factory-sealed Hyundai &amp; Kia MOBIS Korea OEM plugs verified by 14 Long &amp; 16 Short thread spec.</p>
             </div>
-            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white">Explore MOBIS &rarr;</span>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-300 group-hover:text-white transition-colors">Explore MOBIS &rarr;</span>
           </a>
         </div>
       </section>
@@ -3955,7 +3979,7 @@
 
     <div id="kashLightboxStage" class="relative flex-1 flex items-center justify-center max-w-6xl w-full mx-auto my-3 sm:my-4 min-h-0">
       <button type="button" id="kashLightboxPrevBtn" aria-label="Previous image" class="kash-lightbox-nav absolute left-1 sm:left-3 z-10">&#8249;</button>
-      <img id="kashLightboxImg" src="" alt="" referrerpolicy="no-referrer" class="max-w-full max-h-[78vh] w-auto h-auto object-contain rounded-xl shadow-[0_24px_64px_rgba(0,0,0,0.85)] select-none">
+      <img id="kashLightboxImg" src="" alt="" referrerpolicy="no-referrer" class="max-w-full max-h-[78vh] w-auto h-auto object-contain rounded-xl select-none">
       <button type="button" id="kashLightboxNextBtn" aria-label="Next image" class="kash-lightbox-nav absolute right-1 sm:right-3 z-10">&#8250;</button>
     </div>
 
@@ -4108,31 +4132,35 @@
       clearHeroSlideshowTimers();
       heroSlideshowSlideIndex = 0;
 
-      // Single-viewport editorial slides: crisp flagship PNG hero + verified OEM brand representatives
-      const curatedIds = ['toyota-sc20hr11', 'honda-12290-5pa-a01', 'hyundai-18846-10060-a', 'ngk-lzkar6ap11'];
-      const items = [{
-        src: 'https://iili.io/oHVNlFS.png',
-        isTransparentPng: true,
-        plugId: 'toyota-sc20hr11',
-        brandLabel: 'GENUINE JAPAN & KOREA OEM',
-        captionTitle: 'Iridium & Platinum Spark Plugs',
-        alt: 'Genuine NGK DENSO and MOBIS Iridium Spark Plug Ghana - Kash Option'
-      }];
-
-      curatedIds.forEach(pid => {
-        if (items.length >= 4) return;
-        const found = plugDetailCatalog.find(p => p.id === pid);
-        if (found && Array.isArray(found.images) && found.images[0]) {
-          items.push({
-            src: found.images[0],
-            isTransparentPng: false,
-            plugId: found.id,
-            brandLabel: found.brand,
-            captionTitle: `${found.partCode} — ${found.cardCompatCars || found.shortTitle || 'OEM Fitment'}`,
-            alt: typeof buildPlugSeoImageAlt === 'function' ? buildPlugSeoImageAlt(found) : `${found.brand} ${found.partCode} Genuine OEM Spark Plug`
-          });
+      // Randomly select 4 plugs across Toyota, Honda (using 3rd gallery image), Hyundai, and Kia
+      const heroBrands = ['Toyota', 'Honda', 'Hyundai', 'Kia'];
+      const pickedSlides = [];
+      heroBrands.forEach(makeName => {
+        const isHonda = makeName.toLowerCase() === 'honda';
+        const pool = plugDetailCatalog.filter(p =>
+          String(p.brand || '').toLowerCase() === makeName.toLowerCase() &&
+          Array.isArray(p.images) &&
+          (isHonda ? Boolean(p.images[2]) : Boolean(p.images[0]))
+        );
+        if (pool.length > 0) {
+          const randomPlug = fisherYatesShuffle(pool)[0];
+          if (randomPlug) {
+            pickedSlides.push({
+              plug: randomPlug,
+              src: isHonda ? randomPlug.images[2] : randomPlug.images[0]
+            });
+          }
         }
       });
+
+      const items = fisherYatesShuffle(pickedSlides).slice(0, 4).map(({ plug: found, src }) => ({
+        src,
+        plugId: found.id,
+        href: typeof getPlugHref === 'function' ? getPlugHref(found) : `#product-${found.id}`,
+        brandLabel: `${found.brand} \u2022 ${found.partCode}`,
+        captionTitle: found.cardCompatCars || (Array.isArray(found.models) ? found.models.slice(0, 3).join(', ') : found.shortTitle || 'Genuine OEM Fitment'),
+        alt: typeof buildPlugSeoImageAlt === 'function' ? buildPlugSeoImageAlt(found) : `${found.brand} ${found.partCode} Genuine OEM Spark Plug`
+      }));
 
       heroSlideshowItemCount = items.length;
       if (!items.length) return;
@@ -4146,10 +4174,10 @@
       const dotsFrag = document.createDocumentFragment();
 
       items.forEach((item, idx) => {
-        const slideBtn = document.createElement('button');
-        slideBtn.type = 'button';
-        slideBtn.className = 'hero-slideshow-item';
-        slideBtn.setAttribute('aria-label', `View ${item.alt}`);
+        const slideLink = document.createElement('a');
+        slideLink.href = item.href;
+        slideLink.className = 'hero-slideshow-item';
+        slideLink.setAttribute('aria-label', `View ${item.brandLabel} \u2014 ${item.captionTitle}`);
 
         const mediaBox = document.createElement('div');
         mediaBox.className = 'hero-slideshow-media';
@@ -4167,26 +4195,29 @@
         img.alt = item.alt;
         img.decoding = 'async';
         img.referrerPolicy = 'no-referrer';
-        img.className = item.isTransparentPng ? 'hero-slideshow-img-cutout' : 'hero-slideshow-img-studio';
+        img.className = 'hero-slideshow-img';
 
         const caption = document.createElement('div');
         caption.className = 'hero-slideshow-caption';
         caption.innerHTML = `<strong>${item.brandLabel}</strong> &bull; ${item.captionTitle}`;
 
         mediaBox.appendChild(img);
-        slideBtn.appendChild(mediaBox);
-        slideBtn.appendChild(caption);
+        slideLink.appendChild(mediaBox);
+        slideLink.appendChild(caption);
 
-        slideBtn.addEventListener('click', () => {
+        slideLink.addEventListener('click', e => {
           if (heroSlideshowDidDrag) {
+            e.preventDefault();
             heroSlideshowDidDrag = false;
             return;
           }
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          e.preventDefault();
           if (typeof openPlugDetailModal === 'function') {
             openPlugDetailModal(item.plugId, 'home');
           }
         });
-        frag.appendChild(slideBtn);
+        frag.appendChild(slideLink);
 
         if (dotsWrap && items.length > 1) {
           const dotBtn = document.createElement('button');
@@ -5505,7 +5536,7 @@
       card.setAttribute('aria-label', `${plugItem.brand} ${cleanCode}${plugItem.priceLabel ? ` (${plugItem.priceLabel})` : ''} — Proceed to Order`);
 
       const thumbWrap = document.createElement('div');
-      thumbWrap.className = 'relative aspect-[4/3] w-full rounded-xl overflow-hidden flex items-center justify-center p-2 bg-[#0B0C0E]';
+      thumbWrap.className = 'relative w-full rounded-xl overflow-hidden flex items-center justify-center';
       const thumbSrc = (plugItem.images && plugItem.images[0]) || 'https://iili.io/oHVNlFS.png';
       const img = document.createElement('img');
       img.src = thumbSrc;
@@ -5513,13 +5544,8 @@
       img.referrerPolicy = 'no-referrer';
       img.loading = 'eager';
       img.decoding = 'async';
-      img.className = 'max-h-full max-w-full w-auto h-auto object-contain object-center transition-transform duration-300 group-hover:scale-105 select-none';
+      img.className = 'w-full h-auto block object-contain transition-transform duration-300 group-hover:scale-105 select-none';
       thumbWrap.appendChild(img);
-      if (typeof resolveStudioBgColor === 'function') {
-        resolveStudioBgColor(thumbSrc, color => {
-          thumbWrap.style.backgroundColor = color;
-        });
-      }
 
       const info = document.createElement('div');
       info.className = 'pt-2 px-0.5 flex flex-col gap-1';
@@ -10516,12 +10542,36 @@
     }
 
     function updateSeoMetaAndSchema(validPage, payload) {
+      const pageDescriptions = {
+        home: DEFAULT_SEO_DESCRIPTION,
+        catalogue: 'Browse KASH OPTION genuine NGK, DENSO & MOBIS OEM spark plugs in Ghana with transparent GH\u20B5 pricing, 14 Long & 16 Short thread sizing, and fast nationwide delivery.',
+        fitment: 'Verify your exact Toyota, Honda, Hyundai, Kia or Nissan OEM spark plug in Ghana by 17-character VIN / chassis number or Make, Year, Model and Engine.',
+        wholesale: 'Wholesale OEM DENSO, NGK & Hyundai/Kia MOBIS spark plugs for mechanics, fleet depots, and parts shops in Abossey Okai, Tema, Kumasi Suame Magazine & all 16 regions.',
+        trust: 'Why drivers and workshops trust KASH OPTION Ghana: 100% genuine factory-sealed OEM spark plugs, ohmmeter resistor verification, and zero counterfeit risk.',
+        'how-to-order': 'Order genuine OEM spark plugs in 4 steps from KASH OPTION Ghana with instant WhatsApp fitment verification and 30-minute Accra & Tema rider dispatch.',
+        knowledge: 'Technical automotive ignition guides for Ghana: spotting counterfeit DENSO & NGK plugs, 19mm vs 26.5mm Toyota thread reach, and workshop supply.',
+        faqs: 'Answers on retail & wholesale pricing, 14 Long vs 16 Short thread verification, defect replacement, MoMo payment & Ghana delivery times at KASH OPTION.',
+        contact: 'Contact KASH OPTION in Ghana for VIN verification, retail & wholesale spark plug orders, Monday to Saturday 7:00 AM - 5:00 PM.',
+        'privacy-policy': 'KASH OPTION Ghana privacy and data protection policy covering VIN lookup data, customer delivery details, and direct WhatsApp coordination.'
+      };
       let title = pageTitles[validPage] || DEFAULT_SEO_TITLE;
-      let description = DEFAULT_SEO_DESCRIPTION;
+      let description = pageDescriptions[validPage] || DEFAULT_SEO_DESCRIPTION;
       let canonicalUrl = `${KASH_SITE_ORIGIN}/`;
       let ogType = 'website';
       let ogImage = 'https://iili.io/oHVNlFS.png';
       let dynamicSchema = null;
+
+      const ghanaAreaServed = [
+        'Accra',
+        'Tema',
+        'Abossey Okai',
+        'Kumasi',
+        'Suame Magazine',
+        'Takoradi',
+        'Cape Coast',
+        'Tamale',
+        ...KASH_GHANA_16_REGIONS
+      ];
 
       if (validPage === 'product-detail' && payload && payload.plug) {
         const plug = payload.plug;
@@ -10558,6 +10608,14 @@
             }
           }
         };
+        const orgEntity = {
+          '@type': ['AutoPartsStore', 'LocalBusiness'],
+          '@id': `${KASH_SITE_ORIGIN}/#organization`,
+          name: 'KASH OPTION',
+          url: KASH_SITE_ORIGIN,
+          telephone: '+233240118846',
+          areaServed: ghanaAreaServed
+        };
         const breadcrumbEntity = buildClientBreadcrumbJsonLd([
           { name: 'Home', path: '/' },
           { name: `${plug.brand} Spark Plugs`, path: '/#catalogue' },
@@ -10566,7 +10624,7 @@
         delete breadcrumbEntity['@context'];
         dynamicSchema = {
           '@context': 'https://schema.org',
-          '@graph': [productEntity, breadcrumbEntity]
+          '@graph': [productEntity, orgEntity, breadcrumbEntity]
         };
       } else if (validPage === 'guide-detail' && payload && payload.guide) {
         const guide = payload.guide;
@@ -10620,6 +10678,14 @@
             '@graph': [
               breadcrumbEntity,
               {
+                '@type': ['AutoPartsStore', 'LocalBusiness'],
+                '@id': `${KASH_SITE_ORIGIN}/#organization`,
+                name: 'KASH OPTION',
+                url: KASH_SITE_ORIGIN,
+                telephone: '+233240118846',
+                areaServed: ghanaAreaServed
+              },
+              {
                 '@type': 'ItemList',
                 name: brandPage.h1,
                 url: canonicalUrl,
@@ -10631,6 +10697,7 @@
                     name: plug.seoTitle || plug.detailTitle || plug.title,
                     sku: plug.sku || plug.partCode,
                     mpn: plug.bodyStamping || plug.oemNumber,
+                    image: (Array.isArray(plug.images) && plug.images[0]) || 'https://iili.io/oHVNlFS.png',
                     brand: { '@type': 'Brand', name: getSchemaBrandName(plug) },
                     url: `${KASH_SITE_ORIGIN}${getPlugCanonicalPath(plug)}`,
                     offers: {
@@ -10666,7 +10733,7 @@
                 '@id': `${KASH_SITE_ORIGIN}/#organization`,
                 name: 'KASH OPTION',
                 url: KASH_SITE_ORIGIN,
-                areaServed: KASH_GHANA_16_REGIONS
+                areaServed: ghanaAreaServed
               },
               {
                 '@type': 'ItemList',
@@ -10680,6 +10747,7 @@
                     name: plug.seoTitle || plug.detailTitle || plug.title,
                     sku: plug.sku || plug.partCode,
                     mpn: plug.bodyStamping || plug.oemNumber,
+                    image: (Array.isArray(plug.images) && plug.images[0]) || 'https://iili.io/oHVNlFS.png',
                     brand: { '@type': 'Brand', name: getSchemaBrandName(plug) },
                     url: `${KASH_SITE_ORIGIN}${getPlugCanonicalPath(plug)}`,
                     offers: {
@@ -10722,7 +10790,7 @@
       } else if (validPage === 'wholesale') {
         canonicalUrl = `${KASH_SITE_ORIGIN}/wholesale-spark-plugs-ghana`;
         title = pageTitles.wholesale;
-        description = 'Wholesale OEM DENSO, NGK & Hyundai/Kia MOBIS spark plugs for workshops in Abossey Okai, Tema, Kumasi Suame Magazine, Takoradi & all 16 regions of Ghana.';
+        description = pageDescriptions.wholesale;
         const breadcrumbEntity = buildClientBreadcrumbJsonLd([
           { name: 'Home', path: '/' },
           { name: 'Wholesale Spark Plugs Ghana', path: '/wholesale-spark-plugs-ghana' }
@@ -10737,7 +10805,9 @@
               '@id': `${canonicalUrl}#wholesale`,
               name: 'KASH OPTION \u2014 Wholesale Spark Plug Trade Portal Ghana',
               url: canonicalUrl,
-              description
+              description,
+              areaServed: ghanaAreaServed,
+              telephone: '+233240118846'
             }
           ]
         };
@@ -10803,19 +10873,28 @@
       const cardsHtml = targetPlugs.map(plug => {
         const label = getMechanicThreadLabel(plug);
         const href = getPlugHref(plug);
+        const imgSrc = (Array.isArray(plug.images) && plug.images[0]) || 'https://iili.io/oHVNlFS.png';
+        const imgAlt = typeof buildPlugSeoImageAlt === 'function' ? buildPlugSeoImageAlt(plug) : `${plug.brand} ${plug.partCode} Spark Plug`;
+        const compatLine = plug.cardCompatCars || (Array.isArray(plug.models) ? plug.models.slice(0, 5).join(', ') : '');
         return `
-          <a href="${escSeo(href)}" class="kash-interior-card p-5 rounded-2xl flex flex-col justify-between gap-3 transition-colors group">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-porscheRed">${escSeo(plug.oemNumber)}</span>
-                ${label ? `<span class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">${escSeo(label)}</span>` : ''}
+          <a href="${escSeo(href)}" class="kash-product-card rounded-2xl overflow-hidden flex flex-col justify-between transition-colors group">
+            <div class="flex flex-col">
+              <div class="w-full overflow-hidden flex items-center justify-center">
+                <img src="${escSeo(imgSrc)}" alt="${escSeo(imgAlt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-full h-auto block object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03]">
               </div>
-              <h3 class="text-sm font-extrabold uppercase text-white group-hover:text-porscheRed transition-colors">${escSeo(plug.cardTitle || plug.title)}</h3>
-              <p class="text-xs text-silverMuted leading-relaxed">${escSeo(plug.detailSummary || plug.summary)}</p>
+              <div class="px-5 pb-4 pt-2 space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-porscheRed">${escSeo(plug.oemNumber)}</span>
+                  ${label ? `<span class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">${escSeo(label)}</span>` : ''}
+                </div>
+                <h3 class="text-sm sm:text-base font-extrabold uppercase text-white group-hover:text-porscheRed transition-colors leading-snug">${escSeo(plug.cardTitle || plug.title)}</h3>
+                ${compatLine ? `<p class="text-xs font-medium text-zinc-300 leading-snug">Fits: ${escSeo(compatLine)}</p>` : ''}
+                <p class="text-xs text-silverMuted leading-relaxed">${escSeo(plug.detailSummary || plug.summary)}</p>
+              </div>
             </div>
-            <div class="pt-3 flex items-center justify-between text-xs font-bold text-white">
-              <span>${escSeo(plug.priceLabel)} &bull; ${escSeo(plug.packLabel)}</span>
-              <span class="text-[10px] uppercase tracking-wider text-zinc-400 group-hover:text-white">View Specs &rarr;</span>
+            <div class="px-5 pb-5 pt-3 flex items-center justify-between text-xs font-bold text-white">
+              <span class="text-sm sm:text-base font-black tabular-nums">${escSeo(plug.priceLabel)} <span class="text-[10px] font-mono font-medium text-zinc-400 uppercase">&bull; ${escSeo(plug.packLabel)}</span></span>
+              <span class="text-[10px] uppercase tracking-wider text-zinc-400 group-hover:text-white transition-colors">View Specs &rarr;</span>
             </div>
           </a>
         `;
@@ -10852,7 +10931,7 @@
         : (car ? `Verified OEM Stock for ${car.make} ${car.model}` : 'Fast-Moving Genuine OEM Spark Plugs in Stock');
 
       bodyEl.innerHTML = `
-        <header class="space-y-4 pb-6">
+        <header class="space-y-4 pb-8">
           <div class="flex items-center gap-2">
             <span class="accent-indicator"></span>
             <span class="text-[11px] font-bold uppercase tracking-widest text-porscheRed">${escSeo(eyebrowText)}</span>
@@ -10869,11 +10948,11 @@
             </a>
           </div>
         </header>
-        <section class="space-y-4">
+        <section class="space-y-6">
           <h2 class="text-lg sm:text-2xl font-extrabold uppercase text-white tracking-tight">${escSeo(sectionHeading)}</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">${cardsHtml}</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">${cardsHtml}</div>
         </section>
-        <section class="pt-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <section class="pt-8 grid grid-cols-1 md:grid-cols-3 gap-8">
           <div class="space-y-3">
             <h3 class="text-xs font-bold uppercase tracking-widest text-silverMuted">Shop by Brand &amp; Category</h3>
             <div class="flex flex-wrap gap-x-4 gap-y-2">${quickBrandsHtml}</div>
@@ -11200,7 +11279,12 @@
       }
 
       const isSamePage = currentActivePage === validPage;
+      const returningToHomeFromOtherPage = validPage === 'home' && currentActivePage !== null && currentActivePage !== 'home';
       currentActivePage = validPage;
+
+      if (returningToHomeFromOtherPage && typeof refreshDynamicHomeShowcase === 'function') {
+        refreshDynamicHomeShowcase();
+      }
 
       const fixedOrderBar = document.getElementById('kashProductOrderBar');
       if (fixedOrderBar) {
@@ -11565,14 +11649,14 @@
           });
 
           const thumbWrap = document.createElement('div');
-          thumbWrap.className = 'w-16 h-16 rounded-lg bg-[#050505] flex items-center justify-center p-1.5 shrink-0 overflow-hidden';
+          thumbWrap.className = 'w-16 rounded-lg flex items-center justify-center shrink-0 overflow-hidden';
           const img = document.createElement('img');
           img.src = (plug.images && plug.images[0]) || 'https://iili.io/oHVNlFS.png';
           img.alt = `${plug.brand || ''} ${cleanCode} Spark Plug`;
           img.referrerPolicy = 'no-referrer';
           img.loading = 'eager';
           img.decoding = 'async';
-          img.className = 'max-w-full max-h-full object-contain transition-transform duration-300 group-hover:scale-105';
+          img.className = 'w-full h-auto block object-contain transition-transform duration-300 group-hover:scale-105';
           thumbWrap.appendChild(img);
 
           const body = document.createElement('div');
@@ -13320,7 +13404,8 @@
       const safeIdx = ((lightboxActiveIndex % total) + total) % total;
       lightboxActiveIndex = safeIdx;
 
-      imgEl.src = lightboxImages[safeIdx];
+      const lbSrc = lightboxImages[safeIdx];
+      imgEl.src = lbSrc;
       imgEl.alt = `${lightboxTitle || 'OEM Spark Plug'} (${safeIdx + 1} of ${total})`;
       if (counterEl) counterEl.textContent = `${safeIdx + 1} / ${total}`;
       if (captionEl) captionEl.textContent = lightboxTitle || '';
@@ -13495,109 +13580,6 @@
       });
     }
 
-    const studioBgColorCache = new Map();
-    const studioBgFallback = '#F5F5F7';
-
-    function sampleCornerStudioColor(img) {
-      try {
-        const w = Math.min(64, Math.max(8, img.naturalWidth || 64));
-        const h = Math.min(64, Math.max(8, img.naturalHeight || 64));
-        const canvas = document.createElement('canvas');
-        canvas.width = w;
-        canvas.height = h;
-        const ctx = canvas.getContext('2d', { willReadFrequently: true });
-        if (!ctx) return studioBgFallback;
-        ctx.drawImage(img, 0, 0, w, h);
-
-        const coords = [
-          [1, 1],
-          [w - 2, 1],
-          [1, h - 2],
-          [w - 2, h - 2],
-          [2, 2],
-          [w - 3, 2],
-          [2, h - 3],
-          [w - 3, h - 3]
-        ];
-        const samples = [];
-        for (let i = 0; i < coords.length; i++) {
-          const [cx, cy] = coords[i];
-          const data = ctx.getImageData(cx, cy, 1, 1).data;
-          if (data[3] >= 220) {
-            samples.push([data[0], data[1], data[2]]);
-          }
-        }
-        if (samples.length === 0) return studioBgFallback;
-
-        const rList = samples.map(s => s[0]).sort((a, b) => a - b);
-        const gList = samples.map(s => s[1]).sort((a, b) => a - b);
-        const bList = samples.map(s => s[2]).sort((a, b) => a - b);
-        const mid = Math.floor(samples.length / 2);
-        return `rgb(${rList[mid]}, ${gList[mid]}, ${bList[mid]})`;
-      } catch (e) {
-        return studioBgFallback;
-      }
-    }
-
-    const studioBgProbeQueue = [];
-    const studioBgProbeCallbacks = new Map();
-    let studioBgActiveProbes = 0;
-    const STUDIO_BG_MAX_CONCURRENCY = 3;
-
-    function drainStudioBgQueue() {
-      while (studioBgActiveProbes < STUDIO_BG_MAX_CONCURRENCY && studioBgProbeQueue.length > 0) {
-        const src = studioBgProbeQueue.shift();
-        if (!src || studioBgColorCache.has(src)) {
-          const cbs = studioBgProbeCallbacks.get(src);
-          studioBgProbeCallbacks.delete(src);
-          if (cbs) {
-            const cached = studioBgColorCache.get(src) || studioBgFallback;
-            cbs.forEach(fn => fn(cached));
-          }
-          continue;
-        }
-        studioBgActiveProbes++;
-        const probe = new Image();
-        probe.crossOrigin = 'anonymous';
-        probe.decoding = 'async';
-        probe.referrerPolicy = 'no-referrer';
-        let settled = false;
-        const finalize = color => {
-          if (settled) return;
-          settled = true;
-          studioBgActiveProbes = Math.max(0, studioBgActiveProbes - 1);
-          const resolved = color || studioBgFallback;
-          studioBgColorCache.set(src, resolved);
-          const cbs = studioBgProbeCallbacks.get(src);
-          studioBgProbeCallbacks.delete(src);
-          if (cbs) cbs.forEach(fn => fn(resolved));
-          drainStudioBgQueue();
-        };
-        probe.onload = () => finalize(sampleCornerStudioColor(probe));
-        probe.onerror = () => finalize(studioBgFallback);
-        probe.src = src;
-      }
-    }
-
-    function resolveStudioBgColor(src, onColor) {
-      if (!src) {
-        onColor(studioBgFallback);
-        return;
-      }
-      if (studioBgColorCache.has(src)) {
-        onColor(studioBgColorCache.get(src));
-        return;
-      }
-      onColor(studioBgFallback);
-      if (studioBgProbeCallbacks.has(src)) {
-        studioBgProbeCallbacks.get(src).push(onColor);
-        return;
-      }
-      studioBgProbeCallbacks.set(src, [onColor]);
-      studioBgProbeQueue.push(src);
-      drainStudioBgQueue();
-    }
-
     function createSwipeGallery(images, altText, options) {
       const opts = options || {};
       const imgs = Array.isArray(images) && images.length > 0 ? images : ['https://iili.io/oHVNlFS.png'];
@@ -13606,8 +13588,7 @@
       if (!opts.isDetail) {
         const singleWrap = document.createElement('div');
         const gallery = document.createElement('div');
-        gallery.className = 'kash-gallery aspect-[5/4] rounded-t-2xl overflow-hidden p-3 flex items-center justify-center';
-        gallery.style.backgroundColor = studioBgFallback;
+        gallery.className = 'kash-gallery rounded-t-2xl overflow-hidden flex items-center justify-center';
 
         const img = document.createElement('img');
         img.src = imgs[0];
@@ -13619,12 +13600,8 @@
           img.fetchPriority = 'high';
         }
         img.referrerPolicy = 'no-referrer';
-        img.className = 'max-h-full max-w-full w-auto h-auto object-contain object-center transition-transform duration-500 ease-out group-hover:scale-[1.03] select-none';
+        img.className = 'w-full h-auto block object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] select-none';
         gallery.appendChild(img);
-
-        resolveStudioBgColor(imgs[0], color => {
-          gallery.style.backgroundColor = color;
-        });
 
         singleWrap.appendChild(gallery);
         return singleWrap;
@@ -13632,18 +13609,16 @@
 
       preloadPlugImages(imgs);
       let activeIndex = 0;
-      const slideColors = imgs.map(() => studioBgFallback);
       const slideRefs = [];
 
       const wrapper = document.createElement('div');
       wrapper.className = 'space-y-2';
 
       const gallery = document.createElement('div');
-      gallery.className = 'kash-gallery kash-gallery-detail aspect-[4/3] sm:aspect-[14/10] rounded-2xl overflow-hidden p-3 sm:p-4';
-      gallery.style.backgroundColor = slideColors[0];
+      gallery.className = 'kash-gallery kash-gallery-detail rounded-2xl overflow-hidden';
 
       const viewport = document.createElement('div');
-      viewport.className = 'w-full h-full overflow-hidden';
+      viewport.className = 'w-full overflow-hidden';
 
       const track = document.createElement('div');
       track.className = 'kash-gallery-track';
@@ -13655,19 +13630,11 @@
         if (!ref.img.getAttribute('src')) {
           ref.img.src = ref.src;
         }
-        resolveStudioBgColor(ref.src, color => {
-          slideColors[idx] = color;
-          ref.slide.style.backgroundColor = color;
-          if (activeIndex === idx) {
-            gallery.style.backgroundColor = color;
-          }
-        });
       }
 
       imgs.forEach((src, idx) => {
         const slide = document.createElement('div');
         slide.className = 'kash-gallery-slide';
-        slide.style.backgroundColor = slideColors[idx];
         const img = document.createElement('img');
         img.src = src;
         img.alt = idx === 0 ? altText : `${altText} (${idx + 1} of ${imgs.length})`;
@@ -13683,13 +13650,6 @@
 
         const ref = { slide, img, src, hydrated: true };
         slideRefs.push(ref);
-        resolveStudioBgColor(src, color => {
-          slideColors[idx] = color;
-          slide.style.backgroundColor = color;
-          if (activeIndex === idx) {
-            gallery.style.backgroundColor = color;
-          }
-        });
       });
       viewport.appendChild(track);
       gallery.appendChild(viewport);
@@ -13709,7 +13669,6 @@
           hydrateSlide((activeIndex + 1) % imgs.length);
         }
         track.style.transform = `translate3d(-${activeIndex * 100}%, 0, 0)`;
-        gallery.style.backgroundColor = slideColors[activeIndex] || studioBgFallback;
         counter.textContent = `${activeIndex + 1}/${imgs.length}`;
         dotButtons.forEach((dot, i) => dot.classList.toggle('is-active', i === activeIndex));
         thumbButtons.forEach((thumb, i) => thumb.classList.toggle('is-active', i === activeIndex));
@@ -13822,7 +13781,6 @@
           const thumbBtn = document.createElement('button');
           thumbBtn.type = 'button';
           thumbBtn.className = `kash-gallery-thumb${i === 0 ? ' is-active' : ''}`;
-          thumbBtn.style.backgroundColor = slideColors[i] || studioBgFallback;
           thumbBtn.setAttribute('aria-label', `Select thumbnail ${i + 1}`);
           const tImg = document.createElement('img');
           tImg.src = src;
@@ -13831,9 +13789,6 @@
           tImg.loading = 'eager';
           tImg.referrerPolicy = 'no-referrer';
           thumbBtn.appendChild(tImg);
-          resolveStudioBgColor(src, color => {
-            thumbBtn.style.backgroundColor = color;
-          });
           thumbBtn.addEventListener('click', e => {
             e.preventDefault();
             goToSlide(i);
@@ -13894,7 +13849,12 @@
       const topBlock = document.createElement('div');
       topBlock.className = 'flex flex-col';
 
-      const galleryEl = createSwipeGallery(plug.images, seoImgAlt, {
+      const rawImgs = Array.isArray(plug.images) && plug.images.length > 0 ? plug.images : ['https://iili.io/oHVNlFS.png'];
+      const cardImgs = origin === 'home' && rawImgs.length > 1
+        ? [rawImgs[Math.floor(Math.random() * rawImgs.length)]]
+        : rawImgs;
+
+      const galleryEl = createSwipeGallery(cardImgs, seoImgAlt, {
         isDetail: false,
         isPriority: origin === 'home' && HOME_FEATURED_PLUG_IDS.has(plug.id)
       });
@@ -14050,6 +14010,26 @@
       cachedKashKnowledgeIndex = null;
     }
 
+    function refreshDynamicHomeShowcase() {
+      if (typeof plugDetailCatalog === 'undefined' || !Array.isArray(plugDetailCatalog) || !plugDetailCatalog.length) return;
+      initHomeFeaturedPlugIds();
+      const homeGridEl = document.getElementById('homeProductGrid');
+      if (homeGridEl) {
+        homeGridEl.innerHTML = '';
+        const frag = document.createDocumentFragment();
+        const shuffled = fisherYatesShuffle(plugDetailCatalog);
+        const targetList = fullCatalogueHydrated
+          ? shuffled
+          : shuffled.filter(p => HOME_FEATURED_PLUG_IDS.has(p.id));
+        targetList.forEach(plug => frag.appendChild(buildCompactProductCard(plug, 'home')));
+        homeGridEl.appendChild(frag);
+      }
+      if (typeof initHeroSlideshow === 'function') {
+        initHeroSlideshow();
+      }
+      cachedKashKnowledgeIndex = null;
+    }
+
     function getPlugPrimaryOemNumber(plug) {
       if (!plug) return '';
       if (plug.sku) return String(plug.sku).trim();
@@ -14082,7 +14062,7 @@
       topBlock.className = 'flex flex-col';
 
       const thumbWrap = document.createElement('div');
-      thumbWrap.className = 'relative aspect-[4/3] w-full overflow-hidden flex items-center justify-center p-3 sm:p-4';
+      thumbWrap.className = 'relative w-full overflow-hidden flex items-center justify-center';
       const thumbSrc = (item.images && item.images[0]) || 'https://iili.io/oHVNlFS.png';
       const img = document.createElement('img');
       img.src = thumbSrc;
@@ -14090,11 +14070,8 @@
       img.referrerPolicy = 'no-referrer';
       img.loading = 'lazy';
       img.decoding = 'async';
-      img.className = 'max-h-full max-w-full w-auto h-auto object-contain object-center transition-transform duration-300 group-hover:scale-105 select-none';
+      img.className = 'w-full h-auto block object-contain transition-transform duration-300 group-hover:scale-105 select-none';
       thumbWrap.appendChild(img);
-      resolveStudioBgColor(thumbSrc, color => {
-        thumbWrap.style.backgroundColor = color;
-      });
       topBlock.appendChild(thumbWrap);
 
       const content = document.createElement('div');
@@ -14104,7 +14081,7 @@
       eyebrow.className = 'font-mono text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider text-porscheRed break-words leading-tight';
       eyebrow.textContent = item.cardPartLabel || String(item.oemNumber || '').replace(/\s*\/\s*/g, ' \u2022 ');
 
-      const partTitle = document.createElement('h4');
+      const partTitle = document.createElement('h3');
       partTitle.className = 'text-xs sm:text-sm font-extrabold uppercase text-white leading-snug tracking-tight break-words';
       const titleLink = document.createElement('a');
       titleLink.href = skuPath;
@@ -14324,7 +14301,7 @@
 
         const moreHead = document.createElement('div');
         moreHead.className = 'flex flex-wrap items-center justify-between gap-2';
-        const moreTitle = document.createElement('h4');
+        const moreTitle = document.createElement('h2');
         moreTitle.className = 'text-xs sm:text-sm font-extrabold uppercase tracking-wider text-white';
         moreTitle.textContent = 'SUGGESTED OEM SPARK PLUGS';
         const moreHint = document.createElement('span');
@@ -14572,8 +14549,8 @@
       const summaryThumbSrc = (targetPlug.images && targetPlug.images[0]) || 'https://iili.io/oHVNlFS.png';
       summaryPill.innerHTML = `
         <div class="flex items-center gap-3.5 min-w-0">
-          <div id="checkoutSummaryThumb" class="kash-studio-thumb w-14 h-14 shrink-0">
-            <img src="${escHtml(summaryThumbSrc)}" alt="${escHtml(buildPlugSeoImageAlt(targetPlug))}" referrerpolicy="no-referrer" class="w-full h-full object-contain object-center">
+          <div id="checkoutSummaryThumb" class="kash-studio-thumb w-14 shrink-0">
+            <img src="${escHtml(summaryThumbSrc)}" alt="${escHtml(buildPlugSeoImageAlt(targetPlug))}" referrerpolicy="no-referrer" class="w-full h-auto block object-contain">
           </div>
           <div class="min-w-0">
             <div class="flex flex-wrap items-center gap-2 mb-0.5">
@@ -14596,10 +14573,6 @@
           </div>
         </div>
       `;
-      resolveStudioBgColor(summaryThumbSrc, color => {
-        const thumbEl = summaryPill.querySelector('#checkoutSummaryThumb');
-        if (thumbEl) thumbEl.style.backgroundColor = color;
-      });
 
       if (topStepPillEl) {
         topStepPillEl.textContent = 'Step 1 of 2 \u2022 Express Checkout';
